@@ -22,7 +22,8 @@
     <span class="chip comp">strong regularity, |Aut| and the clique counts computer-assisted</span>
     <span class="chip hand">group, degrees and non-geometry (given the clique count) by hand</span>
     <span class="chip">Brouwer's table: “+” since 2 Nov 2026 (Kovaľ + AI, ref. Koval26q); comment “pg(7,15,3)?” kept</span>
-    <a class="chip" href="https://doi.org/10.5281/zenodo.23870797">preprint, doi:10.5281/zenodo.23870797</a>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24653571">preprint v1.1, doi:10.5281/zenodo.24653571</a>
+    <span class="chip ok">v1.1: a second, non-isomorphic graph</span>
   </div>
 </header>
 
@@ -78,6 +79,13 @@
   <p>K has exactly six faithful two-orbit actions on 288 points (orbit lengths 224 + 64) and no transitive one. An exact model returned no graph for five of them, and exactly two solutions, both isomorphic to Γ, for the action on the cosets of C₁₂. An independent enumeration confirmed five of the six verdicts; for one action, with stabiliser A₄, it was not finished, and that verdict rests on one program. So, up to isomorphism, Γ is the only srg(288,112,36,48) on which PrimitiveGroup(64,7) acts with two orbits. This is not a classification of the parameter set: how many graphs exist, and whether one of them is geometric, is open.</p>
 </section>
 
+<section aria-labelledby="sec-h">
+  <div class="eyebrow">Version 1.1</div>
+  <h2 id="sec-h">A second graph: the same frame, another 24-set</h2>
+  <p>Version 1.1 of the paper (29 November 2026) adds a second graph Γ′ with the same parameters, not isomorphic to Γ. It has the same vertex set and the same adjacencies inside V and inside the cosets; only the 24-set T of the point–coset rule is replaced by another 24-set U. Its automorphism group is K′ = 2⁶:(7:3), the subgroup of index 2 in K, of order 1344, with vertex orbits 64 + 224 (stabilisers 7:3 and C₆). Γ′ has 411,264 cliques of size 4 and independence number 21 (Γ: 413,056 and 22); its 64 cliques of size 8 are those of Γ, so it is not geometric either.</p>
+  <p>Up to isomorphism, Γ and Γ′ are the only srg(288,112,36,48) on which K′ acts with two vertex orbits of sizes 64 and 224: an exact model gives six solutions, two isomorphic to Γ and four to Γ′. Again this is not a classification. A third graph, with an automorphism group of order 192 inside K, was found on 5 November 2026; it is mentioned in one sentence of the paper and not treated there.</p>
+</section>
+
 <section aria-labelledby="how-h">
   <div class="eyebrow">How it was found</div>
   <h2 id="how-h">A two-orbit search over coset actions</h2>
@@ -100,16 +108,17 @@ data/srg288_112_36_48_e576d4d44ade6646.g6: 1/1 OK</div>
     <thead><tr><th>file</th><th>contents</th><th>SHA-256</th></tr></thead>
     <tbody>
       <tr><td class="mono"><a href="data/srg288_112_36_48_e576d4d44ade6646.g6">srg288_112_36_48_e576d4d44ade6646.g6</a></td><td>Γ, one graph6 line (6893 bytes), the file of the paper's data statement, byte-identical to the deposit</td><td class="mono" style="overflow-wrap:anywhere">ecc804b00c38ecdebc90b3590d1eca8f62ebbd7abf8eb57ab14e81e31bca39fc</td></tr>
+      <tr><td class="mono"><a href="data/srg288_112_36_48_191b9dea6ce8238a.g6">srg288_112_36_48_191b9dea6ce8238a.g6</a></td><td>Γ′ (version 1.1), one graph6 line (6893 bytes), byte-identical to the deposit</td><td class="mono" style="overflow-wrap:anywhere">180fbcb656c99ba1e3fabe976318d6a596db5ed3b8ec16b059c8a83ab3eb8f18</td></tr>
       <tr><td class="mono"><a href="data/SHA256SUMS">SHA256SUMS</a></td><td>full hashes; check with <span class="mono">sha256sum -c</span> on this line</td><td></td></tr>
       <tr><td class="mono"><a href="data/verify_srg.py">verify_srg.py</a></td><td>plain Python 3 verifier of A² = kI + λA + μ(J − I − A)</td><td></td></tr>
     </tbody>
   </table></div>
-  <p>Paper: A. Kovaľ, “A strongly regular graph with parameters (288,112,36,48)”, version 1.0, 2 November 2026 (dated 1 November 2026 in the PDF), 14 pages, CC-BY-4.0, <a href="https://doi.org/10.5281/zenodo.23870797">doi:10.5281/zenodo.23870797</a> (all versions: <a href="https://doi.org/10.5281/zenodo.23870796">doi:10.5281/zenodo.23870796</a>). The deposit also holds the second, isomorphic search solution, the construction programs in Python and GAP, the standalone checker and the verification report.</p>
+  <p>Paper: A. Kovaľ, “A strongly regular graph with parameters (288,112,36,48)”, version 1.1, 29 November 2026 (dated 5 November 2026 in the PDF), 22 pages, CC-BY-4.0, <a href="https://doi.org/10.5281/zenodo.24653571">doi:10.5281/zenodo.24653571</a>; version 1.0, 2 November 2026, 14 pages, <a href="https://doi.org/10.5281/zenodo.23870797">doi:10.5281/zenodo.23870797</a> (all versions: <a href="https://doi.org/10.5281/zenodo.23870796">doi:10.5281/zenodo.23870796</a>). The deposit also holds the second, isomorphic search solution, the construction programs in Python and GAP, the standalone checker and the verification report.</p>
 </section>
 
 <footer>
   <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
-  <div>Paper: <a href="https://doi.org/10.5281/zenodo.23870797">doi:10.5281/zenodo.23870797</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab251-300.html">A. E. Brouwer, v = 251–300</a></div>
+  <div>Paper: <a href="https://doi.org/10.5281/zenodo.24653571">doi:10.5281/zenodo.24653571</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab251-300.html">A. E. Brouwer, v = 251–300</a></div>
 </footer>
 </div>
 </body>
