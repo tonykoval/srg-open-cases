@@ -3,7 +3,8 @@
 https://tonykoval.github.io/srg-open-cases/
 
 A small static website that explains results on parameter sets of strongly regular graphs that were marked open
-("?") in A. E. Brouwer's table, settled in September–October 2026, and related uniqueness results:
+("?") in A. E. Brouwer's table, settled in September–November 2026, and related uniqueness results, restrictions on
+automorphisms, joint work and the open questions our papers state:
 
 - **No graph exists**: srg(69,20,7,5), srg(99,42,21,15), srg(105,52,21,30), srg(154,72,26,40), srg(162,69,36,24), srg(196,81,42,27),
   srg(288,105,52,30), srg(300,117,60,36), srg(405,132,63,33), srg(476,133,60,28) (one paper each).
@@ -16,8 +17,8 @@ A small static website that explains results on parameter sets of strongly regul
   (784,351,158,156), (1296,595,274,272) (Bush-type Hadamard graphs with two orthogonal spreads deleted, and a
   pseudo-GQ(5,10) on Q(4,5); marked "+" in Brouwer's table since 11 October 2026), and, in a third paper,
   (160,54,18,18), (232,63,14,18), (261,64,14,16), (280,63,14,14) (eight graphs from fusions of orbitals of PΓL(2,8)
-  and 2^4:(S3×S3), described by cross ratios over PG(1,8) and a 4×4 grid with flags; none geometric; still "?" in
-  Brouwer's table as of 12 October 2026, update pending), and, on 29 October 2026, (833,416,207,208): a conference
+  and 2^4:(S3×S3), described by cross ratios over PG(1,8) and a 4×4 grid with flags; none geometric; "+" in
+  Brouwer's table since 12 October 2026; version 1.1 of 29 November 2026: at least 21, 14, 9 and 20 graphs), and, on 29 October 2026, (833,416,207,208): a conference
   graph (17 fibres Paley(49) over Paley(17) joined by line incidences along a signed four-cycle cover; strong
   regularity by Fourier analysis over F_49; 24 classes), hence a regular two-graph on 834 points and a symmetric
   conference matrix of order 834; the first member of a family of conference graphs on p^2(2p+3) vertices for every
@@ -28,6 +29,12 @@ A small static website that explains results on parameter sets of strongly regul
   Hence srg(125,52,15,26), srg(125,72,45,36), srg(175,72,20,36) and srg(175,102,65,51) each have exactly one graph.
   By the same method, the Delsarte graph is the only srg(243,110,37,60) and the M23 graph the only
   srg(253,112,36,60) (no group assumed), so these two sets and their complements also have exactly one graph.
+- **Later constructions**: srg(217,66,15,22) (18 Oct 2026), srg(288,112,36,48) (1 Nov 2026; two graphs in
+  version 1.1), and, jointly with D. Plummer, a census of 2356 graphs with parameters (442,231,120,121) /
+  (442,210,99,100) (23 Nov 2026).
+- **Restrictions (29 Nov 2026)**: prime-order automorphism exclusions on nine open parameter sets and order 11 for
+  srg(88,27,6,9); conference graphs of non-square, non-prime-power order are never Cayley graphs; 65 generalized
+  quadrangle orders with s, t ≤ 400 excluded by published conditions of D. Djematene and D. Plummer.
 
 All results are preprints, not yet peer-reviewed. The papers are the authoritative versions; the site states nothing
 beyond them.
@@ -42,10 +49,16 @@ beyond them.
 | `bmv.html` | the uniform lattice condition: statement, parity corollary, NL_m(q) family, parity checker, sortable Table 1 of the 70 pairs, controls |
 | `twographs.html` | uniqueness of the regular two-graphs on 126 and 176 points: statement, corollary for four srg parameter sets, switching classes, proof steps, case explorer, Leech enumeration, verification |
 | `uniq243_253.html` | uniqueness of srg(243,110,37,60) (Delsarte graph) and srg(253,112,36,60) (M23 graph): statement, prior rank-3 results, proof steps, the 16 forms for 253, Leech counts, verification, controls |
+| `srg217.html`, `srg243_22.html`, `srg288_112.html`, `srg833.html` | one page per later construction paper |
+| `srg442.html` | the joint census with D. Plummer on 442 points |
+| `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
+| `open.html` | open leads: every question our public papers state as open, with paper and section |
+| `papers.html` | every deposit with version and concept DOIs |
+| `method.html` | the working method |
 | `graphs.html` | the new graphs of the three construction papers: counts, automorphism groups, sources, data files, the two-spread construction, the 306-vertex graph, the cross-ratio graphs on 160–280 vertices |
 | `about.html` | method in plain words, verification standard, use of AI, licence, how to cite |
 | `assets/site.css` | shared stylesheet (light and dark theme) |
-| `data/` | graph6 files of the new graphs (first paper: one file per set; third paper: `G160.g6` … `G280b.g6`, one graph per file, hashes in `SHA256SUMS_twoorbit`; also a fourth srg(160,54,18,18) and an srg(400,171,74,72) outside the Hadamard family, found 12–13 Oct 2026, not yet in the papers); `verma85/` contains Verma's 86 descendants, 10 class representatives and a root mapping; the verifier `verify_srg.py`, `README.txt`, `SHA256SUMS`; `bmv_table1.json` and `bmv_table1.csv` (Table 1 of the 70-pair paper) |
+| `data/` | graph6 files of the new graphs (first paper: one file per set; third paper: `G160.g6` … `G280b.g6`, one graph per file, hashes in `SHA256SUMS_twoorbit`; also a fourth srg(160,54,18,18) and an srg(400,171,74,72) outside the Hadamard family, found 12–13 Oct 2026, covered by versions 1.1 of 29 Nov 2026; later papers: srg217…, srg288_112… (two graphs), srg243_22… (three graphs), srg833…); `verma85/` contains Verma's 86 descendants, 10 class representatives and a root mapping; the verifier `verify_srg.py`, `README.txt`, `SHA256SUMS`; `bmv_table1.json` and `bmv_table1.csv` (Table 1 of the 70-pair paper) |
 | `tools/bmv_table1.mjs` | regenerates the two Table 1 files from the paper's LaTeX source and embeds the JSON in `bmv.html` (Node 18+, no packages) |
 
 ## Viewing locally
@@ -84,20 +97,28 @@ sets of the full archive that are not copied here.
 | No srg(196,81,42,27) | [10.5281/zenodo.23296112](https://doi.org/10.5281/zenodo.23296112) |
 | No srg(288,105,52,30) | [10.5281/zenodo.23263506](https://doi.org/10.5281/zenodo.23263506) |
 | No srg(300,117,60,36) | [10.5281/zenodo.24056552](https://doi.org/10.5281/zenodo.24056552) |
-| No srg(405,132,63,33) | [10.5281/zenodo.23263684](https://doi.org/10.5281/zenodo.23263684) |
+| No srg(405,132,63,33) | [10.5281/zenodo.23281574](https://doi.org/10.5281/zenodo.23281574) |
 | No srg(476,133,60,28) | [10.5281/zenodo.23295959](https://doi.org/10.5281/zenodo.23295959) |
-| The Bannai–Munemasa–Venkov lattice method for strongly regular graphs: a uniform discriminant-form condition and new nonexistence results | [10.5281/zenodo.23275433](https://doi.org/10.5281/zenodo.23275433) |
+| The Bannai–Munemasa–Venkov lattice method for strongly regular graphs: a uniform discriminant-form condition and new nonexistence results | [10.5281/zenodo.23281359](https://doi.org/10.5281/zenodo.23281359) (v1.1), [10.5281/zenodo.24449397](https://doi.org/10.5281/zenodo.24449397) (v1.2) |
 | The regular two-graphs on 126 and 176 points are unique | [10.5281/zenodo.23279444](https://doi.org/10.5281/zenodo.23279444) |
 | The strongly regular graphs with parameters (243,110,37,60) and (253,112,36,60) are unique | [10.5281/zenodo.23296040](https://doi.org/10.5281/zenodo.23296040) |
 | New strongly regular graphs on open parameter sets of Brouwer's table | [10.5281/zenodo.23210829](https://doi.org/10.5281/zenodo.23210829) |
-| Strongly regular graphs on 306, 400, 576, 784 and 1296 vertices from multi-orbit coset fusion and Bush-type Hadamard matrices | [10.5281/zenodo.23296158](https://doi.org/10.5281/zenodo.23296158) |
-| Strongly regular graphs on 160, 232, 261 and 280 vertices from fusions of orbitals of PΓL(2,8) and 2^4:(S3×S3) | [10.5281/zenodo.23313400](https://doi.org/10.5281/zenodo.23313400) |
+| Strongly regular graphs on 306, 400, 576, 784 and 1296 vertices from multi-orbit coset fusion and Bush-type Hadamard matrices | [10.5281/zenodo.23296158](https://doi.org/10.5281/zenodo.23296158), v1.1 [10.5281/zenodo.24653995](https://doi.org/10.5281/zenodo.24653995) |
+| Strongly regular graphs on 160, 232, 261 and 280 vertices from fusions of orbitals of PΓL(2,8) and 2^4:(S3×S3) | [10.5281/zenodo.23313400](https://doi.org/10.5281/zenodo.23313400), v1.1 [10.5281/zenodo.24653649](https://doi.org/10.5281/zenodo.24653649) |
+| A strongly regular graph with parameters (217,66,15,22) | [10.5281/zenodo.23454170](https://doi.org/10.5281/zenodo.23454170) |
+| A strongly regular graph with parameters (833,416,207,208) | [10.5281/zenodo.23771335](https://doi.org/10.5281/zenodo.23771335), v1.2 [10.5281/zenodo.23811118](https://doi.org/10.5281/zenodo.23811118) |
+| A strongly regular graph with parameters (288,112,36,48) | [10.5281/zenodo.23870797](https://doi.org/10.5281/zenodo.23870797), v1.1 [10.5281/zenodo.24653571](https://doi.org/10.5281/zenodo.24653571) |
+| Three strongly regular graphs with parameters (243,22,1,2) found again by subgroup lifts | [10.5281/zenodo.24653818](https://doi.org/10.5281/zenodo.24653818) |
+| Prime-order automorphisms of strongly regular graphs: an isotypic eigenlattice discriminant obstruction | [10.5281/zenodo.24653415](https://doi.org/10.5281/zenodo.24653415) |
+| Cayley conference graphs of nonsquare order have prime-power order | [10.5281/zenodo.24658580](https://doi.org/10.5281/zenodo.24658580) |
+| Generalized quadrangles excluded by two discriminant conditions | [10.5281/zenodo.24658670](https://doi.org/10.5281/zenodo.24658670) |
+| D. Plummer and A. Kovaľ, Strongly regular graphs on 442 points from line pieces in two conference two-graphs | [10.5281/zenodo.24480463](https://doi.org/10.5281/zenodo.24480463) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
 ## Author and licence
 
 Anton Kovaľ, AI Lead, VÚB banka, Bratislava. The work was done with substantial assistance from AI systems
-(Claude, Codex), coordinated and checked by the author; see `about.html`.
+(Claude, Codex, Junie), coordinated and checked by the author; see `about.html`.
 
 Text: CC BY 4.0 (see `LICENSE`). Papers, code and data: CC BY 4.0, as published in their Zenodo records.

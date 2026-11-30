@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prime-Order Automorphism Exclusions</title>
+<meta name="description" content="An isotypic eigenlattice discriminant obstruction for prime-order automorphisms of strongly regular graphs: hand proofs that nine open parameter sets on 235 to 1135 vertices admit no automorphism of the stated prime order, and that srg(88,27,6,9) has no automorphism of order 11. No nonexistence of a graph is claimed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html" aria-current="page">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
+<header>
+  <div class="eyebrow">Strongly regular graphs · automorphisms of prime order</div>
+  <h1>Prime orders that no automorphism can have</h1>
+  <p class="lead">An automorphism of prime order p of a strongly regular graph preserves two integral structures at once: the eigenlattice of its orbit quotient, and the Hermitian eigenlattice of a nontrivial character block over the cyclotomic integers ℤ[ζ<sub>p</sub>]. Reduced modulo the prime 1 − ζ<sub>p</sub>, their discriminants must agree. For nine open parameter sets on 235 to 1135 vertices they cannot: one side is forced to be a non-square modulo p, the other a square. So no graph with these parameters, if one exists, has an automorphism of that order. A separate hand proof excludes order 11 for srg(88,27,6,9).</p>
+  <div class="chips">
+    <span class="chip hand">all order exclusions proved by hand</span>
+    <span class="chip">no nonexistence of a graph is claimed</span>
+    <span class="chip">blind audit and referee: Claude Fable</span>
+    <span class="chip comp">controls on 80 graph actions, documented separately</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24653415">preprint v1.1, doi:10.5281/zenodo.24653415</a>
+    <span class="chip">19 pages · 29 Nov 2026 · CC BY 4.0</span>
+  </div>
+</header>
+
+<section aria-labelledby="st-h">
+  <div class="eyebrow">Statement</div>
+  <h2 id="st-h">Theorems 1.1 and 1.2 of the paper</h2>
+  <p><strong>Theorem 1.1.</strong> For each row below, no strongly regular graph with the indicated parameters, nor its complement, admits an automorphism of order p.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>(v, k, λ, μ)</th><th>p</th><th>n = v/p</th><th>(r, s)</th><th>freeness lemma</th><th>unique free profile (f, u, a₁)</th><th>Brouwer's table (30 Nov 2026)</th></tr></thead>
+    <tbody>
+      <tr><td class="num">(235, 42, 9, 7)</td><td class="num">47</td><td class="num">5</td><td class="num">(7, −5)</td><td>L</td><td class="num">(0, 2, 47)</td><td>“?”</td></tr>
+      <tr><td class="num">(381, 114, 29, 36)</td><td class="num">127</td><td class="num">3</td><td class="num">(6, −13)</td><td>L / E</td><td class="num">(0, 2, 127)</td><td>“?”</td></tr>
+      <tr><td class="num">(497, 240, 127, 105)</td><td class="num">71</td><td class="num">7</td><td class="num">(27, −5)</td><td>E</td><td class="num">(0, 1, 213)</td><td>“?”</td></tr>
+      <tr><td class="num">(813, 252, 71, 81)</td><td class="num">271</td><td class="num">3</td><td class="num">(9, −19)</td><td>L / E</td><td class="num">(0, 2, 271)</td><td>“?”</td></tr>
+      <tr><td class="num">(856, 95, 6, 11)</td><td class="num">107</td><td class="num">8</td><td class="num">(7, −12)</td><td>L</td><td class="num">(0, 5, 107)</td><td>“?”</td></tr>
+      <tr><td class="num">(889, 222, 35, 62)</td><td class="num">127</td><td class="num">7</td><td class="num">(5, −32)</td><td>E</td><td class="num">(0, 6, 254)</td><td>“?”</td></tr>
+      <tr><td class="num">(993, 310, 89, 100)</td><td class="num">331</td><td class="num">3</td><td class="num">(10, −21)</td><td>L / E</td><td class="num">(0, 2, 331)</td><td>“?”</td></tr>
+      <tr><td class="num">(1081, 486, 177, 252)</td><td class="num">47</td><td class="num">23</td><td class="num">(3, −78)</td><td>E</td><td class="num">(0, 22, 564)</td><td>“–” since 18–21 Nov 2026 (D. Plummer); the order statement is now vacuous</td></tr>
+      <tr><td class="num">(1135, 216, 45, 40)</td><td class="num">227</td><td class="num">5</td><td class="num">(16, −11)</td><td>L</td><td class="num">(0, 2, 227)</td><td>“?”</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Theorem 1.2.</strong> A strongly regular graph with parameters (88, 27, 6, 9), or (88, 60, 41, 40), has no automorphism of order 11. Brouwer's table marks (88,27,6,9) “?” (30 November 2026).</p>
+  <p><strong>Proposition 5.1</strong> (known; re-proved). A strongly regular graph with parameters (115, 18, 1, 3), or (115, 96, 80, 80), has no automorphism of order 23. This was announced by M. Mačaj in a seminar abstract (University of Haifa, 2014); the paper re-proves it as a consistency check of the method and does not count it among its new results.</p>
+  <p class="muted">The columns are those of Table 1 of the paper: the eigenvalues r &gt; s, the lemma that forces a fixed-point-free action, and the only character profile that a free action can have (f fixed vertices, u the multiplicity of each nontrivial character on the r-eigenspace, a₁ the number of vertices x with x ∼ gx). By Cauchy's theorem the excluded prime cannot divide |Aut| of any such graph; this does not determine the rest of the group. The status column was read from Brouwer's pages on 30 November 2026; the paper used a retrieval of 14 October 2026, when all nine rows were open.</p>
+</section>
+
+<section aria-labelledby="m-h">
+  <div class="eyebrow">Method</div>
+  <h2 id="m-h">Two eigenlattices and one residue</h2>
+  <p>Let g have odd prime order p with f fixed vertices, and put a = (v − f)/p. For an eigenvalue θ ∈ {r, s}, write θ₀ for the multiplicity of the trivial character of ⟨g⟩ on the θ-eigenspace and θ₁ for the multiplicity of each nontrivial character; since the eigenspaces are rational, all nontrivial characters have the same multiplicity. Then m<sub>θ</sub> = θ₀ + (p − 1)θ₁, r₁ + s₁ = a and r₀ + s₀ = f + a − 1, and the trace of A times the permutation matrix of g gives a₁ = k + s(f − 1) + Δ(m<sub>r</sub> − pu) with Δ = r − s and u = r₁.</p>
+  <p>Two matrices carry the action. The <em>orbit quotient</em> Q (counts of neighbours between orbits) is integral and satisfies (Q − rI)(Q − sI) = μ1wᵗ. The <em>character block</em> M = Σ<sub>b</sub> ζ<sub>p</sub><sup>b</sup>A<sub>b</sub>, built from the actual circulant shifts between moving orbits, is Hermitian over K = ℚ(ζ<sub>p</sub>) with (M − rI)(M − sI) = 0, and reduces to the orbit-count block C under ζ<sub>p</sub> ↦ 1. Its entries are not determined by the orbit counts. The eigenlattices of Q are saturated integral lattices; the eigenlattice of M is a Hermitian lattice over 𝒪 = ℤ[ζ<sub>p</sub>]. The paper proves divisibility and index relations for their determinants (T1–T3 on the integer side), a residue statement for the Hermitian side (T4), and a comparison of the two after reduction modulo π = 1 − ζ<sub>p</sub> (T5–T7), including the factor contributed by fixed vertices. No assumption that 𝒪 is a principal ideal domain is made.</p>
+  <p><strong>Corollary 2.8 (A).</strong> Suppose v = pn and choose {θ, η} = {r, s}. Assume (1) p is an odd prime, p ≡ 3 (mod 4), and p ∤ n; (2) p ∤ Δ(k − θ); (3) n | k − θ; (4) every prime divisor of Δ is a quadratic residue modulo p; (5) the Legendre symbol (n/p) = −1. Then the graph has no fixed-point-free automorphism of order p.</p>
+  <p>The reason: the integer side forces the discriminant d<sub>θ</sub> to be a non-square modulo p, because (n/p) = −1; on the Hermitian side, every prime of the eigenvalue gap is a square and the squares form a subgroup of odd order (p − 1)/2, so the reduced Hermitian discriminant is a square; and T5 says the two classes agree. The mechanism, the all-ones vector lying in the invariant block but not in a nontrivial character block, is credited in the paper to D. Djematene's order-three argument for the Conway parameters (99,14,1,2); the paper replaces his Eisenstein calculation by a local cyclotomic argument valid for any odd prime not dividing the eigenvalue gap.</p>
+  <p>Two lemmas force the action to be free:</p>
+  <ul>
+    <li><strong>Lemma 2.10 (L).</strong> If p &gt; k, an automorphism of order p of a connected graph of degree k is fixed-point-free; likewise when the connected complement has degree less than p.</li>
+    <li><strong>Lemma 2.11 (E).</strong> If m<sub>η</sub> = p − 1, θ ∉ [−1, 0] and p ∤ Δ(k − θ), every automorphism of order p is fixed-point-free.</li>
+  </ul>
+  <p>Nonnegative character multiplicities then force a single free profile in every row, without enumeration, and the hypotheses of Corollary A are checked by quadratic reciprocity (Table 2 of the paper gives the residue certificates by hand). The worked case in the paper: for (235,42,9,7) and p = 47, Lemma L gives f = 0 and n = 5; (r, s) = (7, −5), m<sub>r</sub> = 94, u = 2; the integer side gives 5d = t²d<sub>W</sub> with d<sub>W</sub> | 12³, so d has an odd power of 5, and (5/47) = −1, while 2 ≡ 7² and 3 ≡ 12² modulo 47 make the Hermitian residue a square. The contradiction appears without determining a single orbit matrix.</p>
+  <p>For srg(88,27,6,9) and order 11 a fixed set must be empty: common neighbourhoods of fixed pairs have size 6 or 9 &lt; 11, so the fixed subgraph is a regular graph with λ = 6, μ = 9 (or complete), and the only arithmetic options, f = 33 with an srg(33,16,6,9) and f = 11, fail by a trace and a degree count; the free case is Corollary A with p = 11, n = 8, θ = 3, Δ = 9.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Evidence</div>
+  <h2 id="ev-h">What is proved, what is computed</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>claim</th><th>established by</th></tr></thead>
+    <tbody>
+      <tr><td>the general criterion (Section 2), the freeness lemmas, Theorem 1.1, Theorem 1.2, Proposition 5.1</td><td>hand proofs in the paper; the paper states that the proofs need no computation</td></tr>
+      <tr><td>the criterion, re-derived</td><td>a separate AI session (Claude Fable) re-derived the free and weighted identities blind and implemented the candidate and control calculations with its own Python and PARI/GP programs; a further Fable session refereed the paper</td></tr>
+      <tr><td>profiles and hypotheses for all candidate rows, both orientations, including 88/11 and 115/23</td><td>independent enumeration (<span class="mono">profiles.py</span>, <span class="mono">corollary_table.py</span>), agreeing with the hand proofs</td></tr>
+      <tr><td>no false exclusion on graphs that exist</td><td>an explicit 80-record core of controls (Table 4): triangular graphs T(2p), T(p), T(p+1), T(p+3) with symbol cycles, Paley graphs at several primes, the Hoffman–Singleton graph, the Berlekamp–van Lint–Seidel graph, and the ten (85,42,20,21) classes of H. Verma; 86 completed records in the frozen tally of 17 October 2026</td></tr>
+      <tr><td>the wider sweep of Brouwer's table</td><td>an archived author-side sweep of 2889 rows (796 replayed parity contradictions, 20 oriented whole-order candidates, 234 profile restrictions); reported as archival results, not as theorems</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">The paper documents a limitation of the archived control evaluator: its fixed-corner expression uses the positive gap Δ on both sides where the projector needs the signed difference θ − η, so the pass records do not exercise a nonzero good corner on the s side. No order exclusion depends on that branch. It also records that an earlier project zero count for free order-23 orbit matrices on (115,18,1,3) was false: an explicit 5 × 5 quotient with the required trace exists, so the exclusion there comes from the Hermitian comparison, not from the absence of quotients.</p>
+</section>
+
+<section aria-labelledby="rep-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="rep-h">The archive and how to replay it</h2>
+  <p>The data archive <span class="mono">aut_order_exclusions_data.zip</span> (46 MB, with the paper) is on the Zenodo record; it is not copied here. It holds the derivation notes, the blind audit and referee reports, both implementations, the control logs and the archived sweep, with <span class="mono">MANIFEST_SHA256.txt</span>, <span class="mono">DEPOSIT_EDITS.md</span> and <span class="mono">REPRODUCE.md</span>. The cheap checks replayed on 26 November 2026, from the archive root (Python 3 standard library, PARI/GP):</p>
+  <div class="formula">cd scripts/audit_disc_sweep_fable_2026_10_14
+python3 -B corollary_table.py   &gt; corollary_table.replay.log   # byte-identical to out/corollary_table.log
+python3 -B profiles.py candidates &gt; profiles_candidates.replay.log
+printf 'default(parisizemax, "2G");\nread("lattice.gp");\nrun("out/T10_p7.gp");\nrun("out/T5_p5_compl.gp");\n' | gp -q
+                                 # both end in "ALL CHECKS PASS"
+cd ../
+python3 -B -m unittest srg37_disc_sweep_test</div>
+  <p class="muted">Not replayed for the deposit: the full control runs (up to several hours and 6 GB of PARI/GP each; <span class="mono">sh run_controls.sh NAME out/FILE.gp …</span>) and the full sweep, which needs a snapshot of Brouwer's table. The deposit copy of the sweep stream omits the records of 29 of the 2889 parameter sets; none concerns a row of the theorems.</p>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Related work</div>
+  <h2 id="rel-h">Where this sits</h2>
+  <ul>
+    <li>D. Djematene, the order-three discriminant argument for srg(99,14,1,2), in the deposit <a href="https://doi.org/10.5281/zenodo.23305123">doi:10.5281/zenodo.23305123</a>: the mechanism generalised here.</li>
+    <li>M. Mačaj, <em>On automorphism groups of strongly regular graphs</em>, CRI seminar announcement, University of Haifa, 2014: the order-23 exclusion for (115,18,1,3).</li>
+    <li>M. Behbahani and C. Lam, <em>Strongly regular graphs with non-trivial automorphisms</em>, Discrete Math. 311 (2011), 132–144, <a href="https://doi.org/10.1016/j.disc.2010.10.005">doi:10.1016/j.disc.2010.10.005</a>: orbit matrices for v ≤ 100; the paper qualifies the secondary report that the 88/11 case was listed there as undecided.</li>
+    <li>S. De Winter, E. Kamischke and Z. Wang, <em>Automorphisms of strongly regular graphs with applications to partial difference sets</em>, Des. Codes Cryptogr. 79 (2016), 471–485, <a href="https://doi.org/10.1007/s10623-015-0109-z">doi:10.1007/s10623-015-0109-z</a>: trace congruences for fixed points.</li>
+    <li>A. E. Brouwer and H. Van Maldeghem, <em>Strongly Regular Graphs</em>, Cambridge University Press, 2022, §11.5: the Higman trace and rational character restrictions.</li>
+    <li>D. Plummer, <em>Nonexistence for certain graphs with n = f(f+1)/2</em>, public note, November 2026, <a href="https://github.com/dylan-plummer/srg-projector-nonexistence">github.com/dylan-plummer/srg-projector-nonexistence</a>: the reason the (1081,486,177,252) row is now “–”.</li>
+  </ul>
+  <p class="muted">Novelty is a bounded search result: the paper's search with the nine parameter tuples and automorphism terms, including the Makhnev–Paduchikh literature it surfaced, found no earlier complete exclusion of these orders; it is not a certificate of priority.</p>
+</section>
+
+<section aria-labelledby="no-h">
+  <div class="eyebrow">Scope</div>
+  <h2 id="no-h">What the results do not say, and what is left</h2>
+  <ul>
+    <li>An order exclusion is not a nonexistence proof. A graph on these rows may have no automorphism of order p, or no symmetry at all; the existence questions stay open and give no reason to change an entry of Brouwer's table.</li>
+    <li>The criterion needs integral eigenvalues, odd p and p ∤ Δ. Conference graphs with irrational spectra and primes dividing the eigenvalue gap are outside it.</li>
+    <li>At p = 2 the residue group has one square class, so the comparison is vacuous; the paper says a useful 2-adic refinement would need further data.</li>
+    <li>Unknown fixed-corner classes, and collisions outside the paper's Proposition 2.4, cannot be discarded to obtain an exclusion.</li>
+  </ul>
+  <p>These items are collected with the other open points of our papers on <a href="open.html">Open leads</a>.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>A. Kovaľ, <em>Prime-order automorphisms of strongly regular graphs: an isotypic eigenlattice discriminant obstruction</em>, preprint, version 1.1 (text of 17 October 2026, release edits of 26 November 2026), Zenodo, 29 November 2026, <a href="https://doi.org/10.5281/zenodo.24653415">doi:10.5281/zenodo.24653415</a> (all versions: <a href="https://doi.org/10.5281/zenodo.24653414">doi:10.5281/zenodo.24653414</a>), CC BY 4.0.</p>
+  <p class="muted">As stated in the paper: the work was done with substantial assistance from AI systems, which are not authors; the author is responsible for all content. Junie (JetBrains) produced the author-side generalisation, the sweep and the hand-corollary notes and prepared the manuscript; a separate Claude session (Fable) re-derived the criterion and implemented the candidate and control calculations independently; a further Fable session refereed the paper. No step rests on the judgement of an AI system: every claim is proved in the text or is an exact finite computation that can be rerun.</p>
+</section>
+
+<footer>
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Paper: <a href="https://doi.org/10.5281/zenodo.24653415">doi:10.5281/zenodo.24653415</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/">A. E. Brouwer, Parameters of strongly regular graphs</a> · Text CC BY 4.0</div>
+</footer>
+</div>
+</body>
+</html>

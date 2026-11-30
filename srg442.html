@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SRGs on 442 Points</title>
+<meta name="description" content="Joint paper of D. Plummer and A. Kovaľ: a complete census of the line-piece regular members of two conference two-graphs on 442 points, 2356 pairwise non-isomorphic strongly regular graphs with parameters (442,231,120,121) or (442,210,99,100), and the sporadicity of line pieces in Mathon's family.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html" aria-current="page">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
+<header>
+  <div class="eyebrow">Strongly regular graphs · joint work with D. Plummer</div>
+  <h1>Strongly regular graphs on 442 points from line pieces in two conference two-graphs</h1>
+  <p class="lead">A regular graph in a regular two-graph on 442 points with Seidel eigenvalues ±21 is a strongly regular graph with parameters (442,231,120,121), or its complement (442,210,99,100). The joint paper of Dylan Plummer and Anton Kovaľ finds all such graphs whose switching set meets every fibre in a union of parallel lines, in Mathon's conference two-graph Ω<sub>M</sub> and in a second two-graph Ω<sub>P</sub> with Paley(49) fibres: 2356 pairwise non-isomorphic graphs. It also shows that this line-piece structure does not continue in Mathon's family beyond q = 7 for standard line pieces, and proves non-existence statements at q = 23, on 13226 points.</p>
+  <div class="chips">
+    <span class="chip ok">2356 pairwise non-isomorphic graphs</span>
+    <span class="chip">the first srg(442,210,99,100) is due to D. Plummer</span>
+    <span class="chip comp">census by exact computation, two independent sides</span>
+    <span class="chip">Brouwer's table: “+” (Plummer; 2-graph)</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24480463">paper and data v1.0.1, doi:10.5281/zenodo.24480463</a>
+    <span class="chip">17 pages · 19 Nov 2026 (deposited 23 Nov) · CC BY 4.0</span>
+  </div>
+</header>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">The row</div>
+  <h2 id="row-h">Brouwer's entry</h2>
+  <div class="formula">+   442   210   99   100    10^221   -11^220    Plummer; 2-graph
+       (complement)  231  120  121    10^220   -11^221</div>
+  <p>The parameter sets (442,231,120,121) and (442,210,99,100) were open in Brouwer's table until D. Plummer's preprint <em>Strongly regular graphs with parameters (442,231,120,121) from Mathon's conference two-graph</em> (<a href="https://github.com/dylan-plummer/srg442">github.com/dylan-plummer/srg442</a>), which found 14 regular graphs in the switching class of Mathon's two-graph; the row cites him. No such graph is a Cayley graph (Nelson and Swartz, <a href="https://arxiv.org/abs/2507.23039">arXiv:2507.23039</a>, Appendix B). Since 442 = 9 · 7² + 1, Mathon's construction of symmetric conference matrices of order pq² + 1 applies.</p>
+</section>
+
+<section aria-labelledby="t-h">
+  <div class="eyebrow">Construction</div>
+  <h2 id="t-h">A template for conference two-graphs on pq² + 1 points</h2>
+  <p>Let q ≡ 3 (mod 4) be a prime and p = q + 2, so n = pq² + 1. Template data consist of a conference graph Δ on a set B of p base vertices (signs ε<sub>ab</sub> = ±1 on edges and non-edges), for each i ∈ B a set L<sub>i</sub> of (q + 1)/2 lines of the affine plane V = 𝔽<sub>q</sub>², whose fibre Φ<sub>i</sub> is the Cayley graph on (V, +) with connection set ⋃<sub>L∈L<sub>i</sub></sub> L ∖ {0} (a strongly regular graph of Latin square type); a regular tournament on B; for each arc a → b a non-zero linear form at the tail and one at the head, such that at every fibre the kernels of the out-arc forms are exactly the lines not in L<sub>i</sub> and the kernels of the in-arc forms exactly the lines in L<sub>i</sub>, each once; and for each arc an intercept set T<sub>ab</sub> = αQ + β or α({0} ∪ N) + β (α ∈ 𝔽<sub>q</sub><sup>×</sup>, β ∈ 𝔽<sub>q</sub>) according to the sign (Q, N the squares and non-squares of 𝔽<sub>q</sub>). Two vertices (a, u), (b, v) on fibres joined by an arc are adjacent when f<sub>a→b</sub><sup>+</sup>(u) − f<sub>a→b</sub><sup>−</sup>(v) ∈ T<sub>ab</sub>. With an isolated point ∞ the Seidel matrix S satisfies S² = pq²·I, so the template always gives a regular two-graph (Definition 2.1 and Lemma 2.2 of the paper).</p>
+  <p>For q = 7, p = 9 and Δ = Paley(9) the template gives a conference graph srg(441,220,109,110) and a regular two-graph on 442 points with Seidel eigenvalues ±21. Mathon's two-graph Ω<sub>M</sub> is an instance (net directions {0} ∪ Q); Ω<sub>P</sub> has a Paley(49) graph on every fibre, and its base graph is the conference graph on 441 vertices of our <a href="srg833.html">833 paper</a> (Computation 6.7 there). The template on 442 points contains at least 21 further two-graphs, not treated in the census.</p>
+  <p>A member of the switching class is regular of degree k when Sx = ρx with ρ = n − 1 − 2k, here ρ = −21 for degree 231 and ρ = +21 for degree 210; it is then strongly regular. A <em>line piece</em> is a switching set that meets every fibre in a union of parallel lines (or the whole fibre, or nothing). The fibres met non-trivially occur in decoupled pairs, which makes complete enumeration possible.</p>
+</section>
+
+<section aria-labelledby="c-h">
+  <div class="eyebrow">Results</div>
+  <h2 id="c-h">The census, and why it stops at q = 7</h2>
+  <p><strong>Theorem 3.3.</strong> The line-piece regular members of Ω<sub>M</sub> fall into 575 isomorphism classes of degree 231 and 603 of degree 210, and the same holds for Ω<sub>P</sub>. After complementing the members of degree 210, this gives 2 · (575 + 603) = 2356 strongly regular graphs with parameters (442,231,120,121). They are pairwise non-isomorphic, and 2256 of them have trivial automorphism group.</p>
+  <p>For each two-graph and degree the 5145 line-piece members fall into 15 frames of 7³ members each, and each frame contains exactly one member invariant under the subgroup of order 3 fixing every fibre (its <em>centred</em> member; the centred members of Ω<sub>M</sub> are the graphs of Plummer's earlier preprint). Aut Ω ≅ C₃ × C₃ permutes the frames. 29 of the 2356 graphs were known before the census. No census graph has a 22-clique (the Delsarte bound): the clique number is 13 for 2192 graphs and 14 for 164, so none is geometric, none is the block graph of a Steiner system S(2,11,221), whose existence remains open, and none is a halved graph of a bipartite distance-regular graph with intersection array {22,21,20,11; 1,2,11,22}.</p>
+  <ul>
+    <li><strong>Sporadicity (Theorem 4.4).</strong> A regular graph in a template two-graph requires p = s², so q = s² − 2, and q = 7 is the first case. A line piece whose intercept set is a translate of a union of {0}, Q, N can occur in a line-piece regular member only if a character sum takes exactly two values differing by s ± 1, which happens only for s = 3, i.e. q = 7. For arbitrary intercept sets this rests on Conjecture 6.3, proved at q = 23.</li>
+    <li><strong>q = 23, 13226 points (Propositions 4.8 and 4.10).</strong> No two-graph of the template has a regular member whose switching set meets every fibre in a union of parallel lines, and Mathon's two-graph on 13226 points (base Paley(25), circulant skew Latin square) has no regular member invariant under its scalar automorphism.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">Two sides, written independently</h2>
+  <p>Table 5 of the paper lists, for every computational statement, the programs that check it; where both authors' programs are named they were written independently. The census: A. Kovaľ's <span class="mono">P3_members.py</span>, <span class="mono">gcanon.c</span> and <span class="mono">members.py</span>, and D. Plummer's <span class="mono">census_props.py</span> (bliss through igraph) and <span class="mono">frames.py</span> (5145 = 15 · 7³). Pairwise non-isomorphism is confirmed by two independent canonical labelings; as a control, the enumeration reproduces the 15 solutions per degree on Ω<sub>M</sub> of Plummer's earlier preprint with their graphs. Every graph of the census is certified by exact integer arithmetic. Clique numbers: <span class="mono">dcliq.c</span> with Steiner-block-graph controls, and an independent check of the 14 earlier graphs.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files and how to rerun</h2>
+  <p>Paper, data and programs are in the public repository <a href="https://github.com/dylan-plummer/srg442-line-pieces">github.com/dylan-plummer/srg442-line-pieces</a>, archived on Zenodo as release v1.0.1. The census is stored as four graph6 files in <span class="mono">koval/data/koval442_linepiece_2356.zip</span>; they are not copied here.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>file in the zip</th><th>graphs</th><th>two-graph, degree</th><th>SHA-256</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">koval442_ours_deg231_575.g6</td><td class="num">575</td><td>Ω<sub>P</sub>, 231</td><td class="mono" style="overflow-wrap:anywhere">46fe141c53a83fffb633659c5b7a6c0c0d68d4c1e980324a15a7d483c68ebed4</td></tr>
+      <tr><td class="mono">koval442_ours_deg210_complemented_603.g6</td><td class="num">603</td><td>Ω<sub>P</sub>, 210, complemented</td><td class="mono" style="overflow-wrap:anywhere">8f91dba6aa6ac3930a3ffb8f334be4e59983fa08840888c1d71de7bda3829751</td></tr>
+      <tr><td class="mono">koval442_mathon_deg231_575.g6</td><td class="num">575</td><td>Ω<sub>M</sub>, 231</td><td class="mono" style="overflow-wrap:anywhere">ab384ab8bf074ddf4b819db90e1fc39e9fc0fdab4751f301186c0473d232f163</td></tr>
+      <tr><td class="mono">koval442_mathon_deg210_complemented_603.g6</td><td class="num">603</td><td>Ω<sub>M</sub>, 210, complemented</td><td class="mono" style="overflow-wrap:anywhere">7e1207a4f8b8735176954fc2726a74cef7da5c438dfd6e9686d6e933d58bfde2</td></tr>
+    </tbody>
+  </table></div>
+  <p>From the repository README:</p>
+  <div class="formula">cd paper &amp;&amp; pdflatex main &amp;&amp; pdflatex main
+bash plummer/reproduce.sh /path/to/scratch          # D. Plummer's checks, about 10 minutes; add "q23" for the q = 23 Seidel matrix
+python3 -I koval/scripts/checks/check_numbers.py   # A. Kovaľ's number checks (input paths in koval/README.md)</div>
+  <p class="muted">Requirements: TeX Live; Python 3 with numpy, python-igraph, matplotlib and pynauty (OR-Tools for the CP-SAT programs); gcc for the C programs. Paper and data CC BY 4.0, programs MIT. The base graph srg(441,220,109,110) of Ω<sub>P</sub> is also in this site's <a href="data/srg441_220_109_110_lines_z9.g6"><span class="mono">data/</span></a> folder, from the 833 deposit.</p>
+</section>
+
+<section aria-labelledby="q-h">
+  <div class="eyebrow">Open</div>
+  <h2 id="q-h">Open questions of the paper (Section 6)</h2>
+  <ul>
+    <li><strong>Question 6.1.</strong> Does any template two-graph on 13226 points, or any two-graph from Mathon's Theorem 4.2, have a regular member? By Proposition 4.10, the switching set of such a member of a template two-graph is not a union of parallel lines on some fibre.</li>
+    <li><strong>Question 6.2.</strong> Is the template two-graph with Paley(529) fibres on 13226 points also free of regular members invariant under the scalar automorphism?</li>
+    <li><strong>Conjecture 6.3.</strong> For every prime q ≡ 3 (mod 4), the subsets T ⊆ 𝔽<sub>q</sub> for which the character sum χ ∗ 1<sub>T</sub> is two-valued are exactly the translates of {0}, N, {0} ∪ Q and 𝔽<sub>q</sub><sup>×</sup> (checked for q ∈ {7, 11, 19, 23, 31}).</li>
+    <li><strong>Question 6.4.</strong> Can an exact search reach members of Ω<sub>23</sub> with less symmetry, or other bases and skew Latin squares at q = 23?</li>
+    <li>The paper does not know whether the two two-graphs on 442 points have regular members outside the line-piece model.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>D. Plummer and A. Kovaľ, <em>Strongly regular graphs on 442 points from line pieces in two conference two-graphs</em>, 19 November 2026; paper, data and programs v1.0.1, Zenodo, 23 November 2026, <a href="https://doi.org/10.5281/zenodo.24480463">doi:10.5281/zenodo.24480463</a> (all versions: <a href="https://doi.org/10.5281/zenodo.24479238">doi:10.5281/zenodo.24479238</a>).</p>
+  <p class="muted">As stated in the paper: the work was done with substantial assistance from AI systems, which are not authors; the authors are responsible for all content. On the first author's side, programs, figures, the integration of the material and a first draft were produced with Claude Opus 5.5 (Anthropic) under his direction, and separate AI sessions reviewed the draft. On the second author's side, the template and its analysis, the census programs, the comparison of the two-graphs, the q = 23 statements and the first version of that text were produced by AI coding agents under his direction, mainly Claude (Fable and Opus), with Codex and Junie as independent checkers. No result is accepted on the word of such a system.</p>
+</section>
+
+<footer>
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint paper: <a href="https://doi.org/10.5281/zenodo.24480463">doi:10.5281/zenodo.24480463</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab401-450.html">A. E. Brouwer, v = 401–450</a> · Text CC BY 4.0</div>
+</footer>
+</div>
+</body>
+</html>

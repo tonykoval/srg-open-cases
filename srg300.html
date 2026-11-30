@@ -26,7 +26,7 @@
 </head>
 <body>
 <div class="wrap">
-<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html" aria-current="page">300</a><a href="srg405.html">405</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="graphs.html">New graphs</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html" aria-current="page">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
 <header>
   <div class="eyebrow">Strongly regular graphs · open case from Brouwer's table</div>
   <h1>There is no strongly regular graph with parameters (300, 117, 60, 36)</h1>
@@ -37,7 +37,7 @@
     <span class="chip comp">Computer-assisted</span>
     <span class="chip hand">Eight forms by hand</span>
     <a class="chip ok" href="#lean-h">Finite core checked by the Lean 4 kernel</a>
-    <span class="chip">Brouwer's table: “?” (not yet updated)</span>
+    <span class="chip">Brouwer's table: “–” (seen 30 Nov 2026; “Kovaľ + AI”, ref. Koval26r)</span>
     <span class="chip">Not yet refereed by an independent human reader</span>
   </div>
 </header>
@@ -45,8 +45,8 @@
 <section aria-labelledby="row-h">
   <div class="eyebrow">The row</div>
   <h2 id="row-h">The parameter set in Brouwer's table</h2>
-  <p>The parameters (300,117,60,36) satisfy the integrality conditions, the absolute bound 300 ≤ f(f+3)/2 = 377 and both Krein conditions, so they are feasible in the usual sense. When the paper was deposited on 8 November 2026, the row of <a href="https://aeb.win.tue.nl/graphs/srg/srgtab251-300.html">Brouwer's table for v = 251–300</a> was marked “?” (existence unknown), with spectrum 27²⁶, (−3)²⁷³ and no comment. The table will show “?” until Brouwer updates it; this page and the paper are a preprint, not a change of the table.</p>
-  <div class="formula">?   300   117   60   36    27^26   -3^273
+  <p>The parameters (300,117,60,36) satisfy the integrality conditions, the absolute bound 300 ≤ f(f+3)/2 = 377 and both Krein conditions, so they are feasible in the usual sense. When the paper was deposited on 8 November 2026, the row of <a href="https://aeb.win.tue.nl/graphs/srg/srgtab251-300.html">Brouwer's table for v = 251–300</a> was marked “?” (existence unknown), with spectrum 27²⁶, (−3)²⁷³ and no comment. On 30 November 2026 the row reads “–” (does not exist), citing the paper (“Kovaľ + AI”, reference Koval26r: “There is no strongly regular graph with parameters (300,117,60,36), preprint, Nov. 2026”), verified in the raw table HTML. The paper is a preprint; it has not been refereed by an independent human reader.</p>
+  <div class="formula">?   300   117   60   36    27^26   -3^273          (8 November 2026; “–” since, seen 30 November 2026)
        (complement)  182  100  126   2^273   -28^26</div>
   <div class="spec">
     <div class="cell"><span class="eyebrow">eigenvalue of A</span><span class="big">117</span><span class="muted">multiplicity 1 &nbsp;<span class="arrow">→ G: 420</span></span></div>
@@ -192,7 +192,7 @@ python3 -I verify_all.py --quick    # about 4 minutes; skips the paper-number ch
 </section>
 
 <footer>
-  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava · page added 8 November 2026</div>
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava · page added 8 November 2026, Brouwer status updated 30 November 2026</div>
   <div>Paper, certificates, code and Lean project: <a href="https://doi.org/10.5281/zenodo.24056552">doi:10.5281/zenodo.24056552</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab251-300.html">A. E. Brouwer, strongly regular graphs v = 251–300</a> · <a href="https://tonykoval.github.io/srg-database/library.html#row=300-117-60-36">SRG Library row</a></div>
 </footer>
 </div>

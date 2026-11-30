@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Generalized Quadrangles Excluded</title>
+<meta name="description" content="A uniform statement for generalized quadrangle parameters: if s+t = 2^a U with a ≤ 1, all primes of U ≡ 1 (mod 4), and s or t ≡ 3 (mod 4), no strongly regular graph has the parameters of the point graph of a GQ(s,t). Each case is an instance of a published condition of D. Djematene or D. Plummer; 65 feasible orders with s, t ≤ 400 are excluded, the smallest on 1661 points.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html" aria-current="page">GQ</a><a href="graphs.html">New graphs</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
+<header>
+  <div class="eyebrow">Generalized quadrangles · pseudo-geometric graphs</div>
+  <h1>Generalized quadrangles excluded by two discriminant conditions</h1>
+  <p class="lead">The point graph of a generalized quadrangle of order (s, t) is an srg((s+1)(st+1), s(t+1), s−1, t+1). A short note observes that whenever s + t is odd or twice an odd number, every odd prime of s + t is ≡ 1 (mod 4), and s or t is ≡ 3 (mod 4), no strongly regular graph has these parameters, so there is no quadrangle of order (s, t) or (t, s). This is not a new criterion: each case is an instance of a published condition of D. Djematene or of D. Plummer. What the note adds is the uniform statement, an infinite family, the list of the 65 excluded feasible orders with s, t ≤ 400, and the check that no known quadrangle is affected. All excluded orders lie beyond Brouwer's table: the smallest has 1661 points.</p>
+  <div class="chips">
+    <span class="chip hand">proof by hand from the published statements</span>
+    <span class="chip comp">census s, t ≤ 400 by two programs</span>
+    <span class="chip">blind audit: GPT-6.2 Astra (OpenAI) through JetBrains Junie</span>
+    <span class="chip">the conditions are Djematene's and Plummer's</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24658670">note v1.0, doi:10.5281/zenodo.24658670</a>
+    <span class="chip">6 pages · 29 Nov 2026 · CC BY 4.0</span>
+  </div>
+</header>
+
+<section aria-labelledby="st-h">
+  <div class="eyebrow">Statement</div>
+  <h2 id="st-h">Theorem 1.1 of the note</h2>
+  <p><strong>Theorem 1.1.</strong> Let s, t ≥ 1 and write s + t = 2<sup>a</sup>U with U odd. Suppose that (H1) a ≤ 1; (H2) every prime factor of U is congruent to 1 modulo 4; (H3) s ≡ 3 (mod 4) or t ≡ 3 (mod 4). Then there is no strongly regular graph with the parameters ((s+1)(st+1), s(t+1), s−1, t+1). In particular there is no generalized quadrangle of order (s, t) and none of order (t, s).</p>
+  <p>Under (H1) and (H2), (H3) holds in exactly two ways: <strong>(O)</strong> a = 0 and {s, t} ≡ {2, 3} (mod 4); <strong>(E)</strong> a = 1 and s ≡ t ≡ 3 (mod 4), so {s, t} ≡ {3, 7} (mod 8). In both branches s, t ≥ 2 and s ≠ t.</p>
+  <p><strong>Proposition 3.3 (an infinite family).</strong> If m &gt; 1 has all prime factors ≡ 1 (mod 4), then (s, t) = (2m, m(m − 2)) satisfies (H1)–(H3), is feasible and satisfies the further inequalities t ≤ s² − s and s ≤ t² − t; so there is no generalized quadrangle of order (2m, m(m−2)) or its dual. The first members are (10, 15), (26, 143), (34, 255), (50, 575), with 1661, 100413, 303485 and 1466301 points.</p>
+  <p><strong>Example 3.2.</strong> The order (10, 15): srg(1661, 160, 9, 16), eigenvalues 9 and −16 with multiplicities 1056 and 604, v = 11 · 151, eigenvalue gap 25. Djematene's condition fails for both eigenvalues, and Plummer's second-moment test fails for the graph and for its complement srg(1661, 1500, 1355, 1350). The dual order (15, 10), srg(2416, 165, 14, 11), is excluded in the same way.</p>
+</section>
+
+<section aria-labelledby="pr-h">
+  <div class="eyebrow">Proof</div>
+  <h2 id="pr-h">The two published conditions</h2>
+  <p>For an srg with integral eigenvalues k &gt; r &gt; s (here s is an eigenvalue) the note quotes:</p>
+  <ul>
+    <li><strong>[Dj]</strong> D. Djematene, <em>A 2-adic nonexistence condition for strongly regular graphs</em>, Theorem 1(a),(b) and Corollary 2: with d = r − s odd, v₂(k − θ′) ≥ v₂(v) and every prime of d ≡ 1 (mod 4), the multiplicity m<sub>θ</sub> is even and (−1)<sup>m<sub>θ</sub>/2</sup>P<sub>θ</sub> ≡ 1 (mod 4), where P<sub>θ</sub> is the product of the prime powers q<sup>v<sub>q</sub>(v)</sup> over q | v, q ∤ d with v<sub>q</sub>(k − θ′) &lt; v<sub>q</sub>(v).</li>
+    <li><strong>[Pl1]</strong> D. Plummer, <em>Characteristic vectors and strongly regular graphs at Krein equality</em>, Proposition 4.4 (a second-moment test), applicable to a graph or to its complement.</li>
+    <li><strong>[Pl2]</strong> the same paper, Corollary 7.1: if 4 | v and r − s = 2q with every prime of q ≡ 1 (mod 4), then each odd number among (k − s)/gcd(k − s, μ) and (k − r)/gcd(k − r, μ) is ≡ 1 (mod 4).</li>
+  </ul>
+  <p>With N = st + 1 the eigenvalues are s − 1 and −t − 1 and the gap is s + t. One elementary fact, gcd(N, t + 1) and gcd(N, s + 1) divide s + t, does the work. In branch (O), [Dj] with θ = s − 1 gives P<sub>θ</sub> ≡ N ≡ 3 (mod 4) and 8 | f, against [Dj]. In branch (E), [Pl2] applies (4 | s + 1 | v) and (k − r)/gcd(k − r, μ) = N/δ is odd and ≡ 3 (mod 4). Proposition 3.1 shows that both branches are also instances of [Pl1] applied to the complement. The proof is two paragraphs in the note.</p>
+  <p class="muted">Not enough here: the parity corollary of our <a href="bmv.html">BMV paper</a> (Corollary 4.1, whose case with an odd eigenvalue difference was found independently and earlier by D. Obata and independently by D. Djematene) excludes none of the 7843 feasible orders with s, t ≤ 400.</p>
+</section>
+
+<section aria-labelledby="tb-h">
+  <div class="eyebrow">Census</div>
+  <h2 id="tb-h">The 65 excluded orders with s, t ≤ 400</h2>
+  <p>For 2 ≤ s, t ≤ 400 there are 7843 feasible ordered pairs (s + t divides st(s+1)(t+1), and Higman's inequality); 321 of them are orders of known quadrangles. (H1)–(H3) hold for exactly 130 ordered pairs, 65 orders up to duality (45 in branch O, 20 in branch E), and some published condition fires for exactly these 130 pairs and for no other feasible pair, in particular for no known quadrangle. Table 1 of the note, ordered by the smaller of the two point counts:</p>
+  <div class="formula">(10,15) O    (15,35) E    (14,51) O    (26,39) O    (34,51) O    (35,50) O    (26,143) O
+(30,115) O   (39,91) E    (35,135) E   (50,75) O    (39,130) O   (51,79) E    (26,299) O
+(34,255) O   (59,86) O    (51,119) E   (51,170) O   (39,299) E   (35,390) O   (78,91) O
+(74,111) O   (54,211) O   (75,110) O   (51,238) O   (51,274) O   (59,231) E   (50,375) O
+(51,374) O   (75,175) E   (51,391) E   (103,118) O  (74,291) O   (75,295) E   (106,159) O
+(90,235) O   (102,187) O  (91,247) E   (115,175) E  (119,170) O  (90,355) O   (111,259) E
+(130,195) O  (103,339) E  (143,195) E  (155,170) O  (146,219) O  (135,290) O  (170,255) O
+(179,266) O  (159,371) E  (194,291) O  (195,290) O  (203,290) O  (222,259) O  (187,391) E
+(211,319) E  (219,326) O  (226,339) O  (246,287) O  (247,286) O  (255,323) E  (250,375) O
+(275,350) O  (299,351) E</div>
+  <p class="muted">Both the order and its dual are excluded. The counts for s, t ≤ 64, 128, 200 are 6, 16 and 28 orders up to duality. If s or t exceeds 400 then v &gt; 1661, so (10, 15) on 1661 points is the smallest excluded feasible order overall. The conditions say nothing about the smallest feasible orders without a known quadrangle; the note lists the ones it checked, which pass all three conditions. Remark 3.4 shows that none of the hypotheses can be dropped: GQ(3,5), GQ(5,3) and GQ(7,9) exist (U = 1, (H2) and (H3) hold), and GQ(q,q), q ≡ 3 (mod 4), satisfies (H1) and (H3).</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Evidence and data</div>
+  <h2 id="ev-h">Two programs, controls, a blind audit</h2>
+  <p>Two programs evaluate [Dj] (both eigenvalues), [Pl1] (graph and complement), [Pl2] and the predicate (H1)–(H3) on all feasible orders: one written while the note was compared with the sources, one written afterwards from the published statements alone. They agree on every pair. Before the scan each program was run on controls: all 35 open parameter sets of Djematene's Table 1 and (289,54,1,12) are excluded by [Dj]; the four sets of Plummer's Table 1 by [Pl1]; (352,26,0,2), (176,25,0,4) and (4732,166,0,6) by [Pl2]; and none of 507 existing parameter sets with integral eigenvalues (triangular and lattice graphs, Paley graphs of square order, all known quadrangle orders with s, t ≤ 400, fourteen sporadic graphs), nor any complement, is excluded.</p>
+  <p>On 29 November 2026 the statements were audited blind by GPT-6.2 Astra (OpenAI) through JetBrains Junie, a different model family, working from the statements, the two cited manuscripts and the parameters, and sealing its derivations before reading the proofs or the scans: it proved both branches, Proposition 3.1 and Example 3.2, recomputed the census with its own program and matched all 130 ordered records and all 65 table entries. Its corrections are incorporated. No human referee has checked the proofs.</p>
+  <p>The data archive <span class="mono">gq_quadrangles_short_data.zip</span> (370 KB, on the Zenodo record) is exact integer arithmetic in Python 3, standard library only. From its README, run in <span class="mono">programs/</span>:</p>
+  <div class="formula">python3 -I scan2.py 400               # second implementation, controls + scan  -&gt; outputs/scan2_400.txt
+python3 -I gqcmp.py 400               # first implementation                    -&gt; outputs/gqcmp_400.txt
+python3 -I compare.py gqcmp.py 400    # pair-by-pair comparison: 0 disagreements on 7843 pairs
+python3 -I k41_gq.py                  # the BMV parity corollary excludes none of the GQ parameter sets
+python3 -I mktable.py                 # builds Table 1 from outputs/scan2_400.txt</div>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Credits and references</div>
+  <h2 id="rel-h">Whose conditions these are</h2>
+  <ul>
+    <li>D. Djematene, <em>A 2-adic nonexistence condition for strongly regular graphs</em>, manuscript of 7 October 2026 in the deposit <a href="https://doi.org/10.5281/zenodo.23305123">doi:10.5281/zenodo.23305123</a>.</li>
+    <li>D. Plummer, <em>Characteristic vectors and strongly regular graphs at Krein equality</em>, preprint, version of 24 November 2026, <a href="https://github.com/dylan-plummer/srg-krein-equality-nonexistence">github.com/dylan-plummer/srg-krein-equality-nonexistence</a> (commit 1d1ea29).</li>
+    <li>D. Obata, <em>srg-eigenlattice-obstruction</em> v0.1.1, Zenodo, 9 September 2026, <a href="https://doi.org/10.5281/zenodo.22682072">doi:10.5281/zenodo.22682072</a>.</li>
+    <li>E. Bannai, A. Munemasa and B. Venkov, <em>The nonexistence of certain tight spherical designs</em>, St. Petersburg Math. J. 16 (2005), 609–625; and our extension, <a href="bmv.html">the BMV lattice method</a>, version 1.2, <a href="https://doi.org/10.5281/zenodo.24449397">doi:10.5281/zenodo.24449397</a>.</li>
+    <li>I. Guo, J. H. Koolen, G. Markowsky and J. Park, <em>On the nonexistence of pseudo-generalized quadrangles</em>, <a href="https://arxiv.org/abs/1909.07609">arXiv:1909.07609</a>.</li>
+    <li>S. E. Payne and J. A. Thas, <em>Finite Generalized Quadrangles</em>, 2nd ed., EMS, 2009, <a href="https://doi.org/10.4171/066">doi:10.4171/066</a>.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Note</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>A. Kovaľ, <em>Generalized quadrangles excluded by two discriminant conditions</em>, note, version 1.0, Zenodo, 29 November 2026, <a href="https://doi.org/10.5281/zenodo.24658670">doi:10.5281/zenodo.24658670</a> (all versions: <a href="https://doi.org/10.5281/zenodo.24658669">doi:10.5281/zenodo.24658669</a>), CC BY 4.0.</p>
+  <p class="muted">As stated in the note: the work was done with substantial assistance from AI systems, which are not authors; the author is responsible for all content. Claude (Anthropic) derived a special case on 11 October 2026; GPT-6.2 Astra (through JetBrains Junie) and a Claude Fable session derived Theorem 1.1 in blind audits on 25 November 2026 by different routes; on 29 November 2026 a Claude session found that both branches are instances of the published conditions, and a Claude Opus session wrote the second program, the proof from the published statements and the text. Every claim is proved in the text from the cited statements or is an exact finite computation that can be rerun.</p>
+</section>
+
+<footer>
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Note: <a href="https://doi.org/10.5281/zenodo.24658670">doi:10.5281/zenodo.24658670</a> · Text CC BY 4.0</div>
+</footer>
+</div>
+</body>
+</html>

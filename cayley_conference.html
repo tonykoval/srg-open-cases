@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cayley Conference Graphs</title>
+<meta name="description" content="A conference graph on a non-square number v of vertices is a Cayley graph of some group only if v is a prime power: a Galois parity lemma for the permutation character of any group of automorphisms, consequences for the 64 open nonsquare conference rows of Brouwer's table, a two-graph form of the lemma, and complete searches showing that no srg(171,60,15,24) and no srg(100,33,8,12) is a Cayley graph.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html" aria-current="page">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
+<header>
+  <div class="eyebrow">Strongly regular graphs · conference graphs and regular groups</div>
+  <h1>Cayley conference graphs of nonsquare order have prime-power order</h1>
+  <p class="lead">A conference graph is an srg(v, (v−1)/2, (v−5)/4, (v−1)/4). When v is not a square its two restricted eigenvalues (−1 ± √v)/2 are irrational and Galois conjugate, so the two eigenspaces carry conjugate characters of every group of automorphisms. From this one gets a parity condition on the permutation character, and from that: if such a graph is a Cayley graph of any group, abelian or not, with any connection set, then v is a prime power p<sup>2a+1</sup> with p ≡ 1 (mod 4). The Paley graphs show that these orders do occur.</p>
+  <div class="chips">
+    <span class="chip hand">Sections 2, 3 and 6 proved by hand</span>
+    <span class="chip comp">Section 7: complete computer searches, two or three independent methods per group</span>
+    <span class="chip">no existence question is decided</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24658580">preprint v1.0, doi:10.5281/zenodo.24658580</a>
+    <span class="chip">13 pages · 29 Nov 2026 · CC BY 4.0</span>
+  </div>
+</header>
+
+<section aria-labelledby="st-h">
+  <div class="eyebrow">Statements</div>
+  <h2 id="st-h">The parity lemma and what follows</h2>
+  <p>Throughout, v is not a square and v = s·m² with s &gt; 1 squarefree; then s ≡ 1 (mod 4). For H ≤ Aut Γ let π be the permutation character (π(h) = number of fixed vertices of h), and for a character χ let ℚ(χ) be its field of values.</p>
+  <p><strong>Lemma 2.1 (Galois parity).</strong> Let Γ be a conference graph on v vertices, v not a square, let H ≤ Aut Γ with permutation character π, and let χ ∈ Irr(H) with √v ∉ ℚ(χ). Then ⟨π, χ⟩ − [χ = 1] is even.</p>
+  <p class="muted">Proof idea: the eigenspace projections E<sub>±</sub> have entries in ℚ(√v) and are swapped by its Galois automorphism; π = 1 + π<sub>+</sub> + π<sub>−</sub>; an automorphism σ fixing ℚ(χ) and moving √v gives ⟨π<sub>+</sub>, χ⟩ = ⟨π<sub>−</sub>, χ⟩.</p>
+  <ul>
+    <li><strong>Corollary 2.2.</strong> Every group of automorphisms of a conference graph on a non-square number of vertices has an odd number of vertex orbits.</li>
+    <li><strong>Theorem 3.1.</strong> If g ∈ Aut Γ has prime order r ≠ s and f fixed vertices, then the number (v − f)/r of r-cycles is even and f is odd: f ≡ v (mod 2r). For r = 2: f ≡ 1 (mod 4).</li>
+    <li><strong>Corollary 3.3.</strong> A fixed-point-free automorphism of prime order r forces r = s; in particular s is prime and r ≡ 1 (mod 4).</li>
+    <li><strong>Theorem 1.1 (= Corollary 3.4).</strong> A conference graph on v vertices, v neither a square nor a prime power, is not a Cayley graph: no group of automorphisms acts regularly. Equivalently, a conference Cayley graph Cay(G, D) with |G| not a square has |G| = q<sup>2a+1</sup>, q ≡ 1 (mod 4) prime. Proof: a regular group contains, by Cauchy's theorem, a fixed-point-free element of every prime order dividing v.</li>
+    <li><strong>Corollary 3.5.</strong> Every semiregular subgroup of Aut Γ is an s-group if s is prime, and trivial if s is not prime.</li>
+  </ul>
+  <p>Remark 3.6 of the paper gives a second, character-theoretic proof (via solvability of groups of odd order and the Clifford correspondence) and mentions a third, by Gauss sums and Brauer's permutation lemma. Remark 3.7 states what is not covered: vertex-transitive conference graphs on these orders are not excluded, and nothing is said for square v.</p>
+</section>
+
+<section aria-labelledby="tb-h">
+  <div class="eyebrow">Consequences for Brouwer's table</div>
+  <h2 id="tb-h">64 open conference rows with no Cayley graph</h2>
+  <p>Brouwer's pages for v ≤ 1300, fetched on 25 November 2026, mark 65 conference rows as open; one, v = 1089 = 33², is a square, which leaves 64 rows with v not a square. None of these v is a prime power, so on every one of them no graph is a Cayley graph. Moreover, on every row every group of automorphisms has an odd number of orbits, and an automorphism of prime order r ≠ s has f ≡ v (mod 2r) fixed points (an involution has f ≡ 1 mod 4). On the 41 rows with composite s no automorphism of prime order is fixed-point-free and Aut Γ has no non-trivial semiregular subgroup; on the 23 rows with s prime a fixed-point-free automorphism of prime order has order s.</p>
+  <p>The 64 rows (v; s marked * when composite), Table 1 of the paper:</p>
+  <div class="formula">145*  205*  221*  245 (5)  261 (29)  265*  305*  325 (13)  333 (37)  365*  369 (41)  377*  425 (17)  445*
+477 (53)  481*  485*  493*  505*  533*  545*  549 (61)  565*  585*  605 (5)  629*  637 (13)  657 (73)
+685*  689*  697*  725 (29)  745*  765*  785*  793*  801 (89)  845 (5)  865*  873 (97)  901*  905*
+909 (101)  925 (37)  949*  965*  981 (109)  985*  1017 (113)  1025 (41)  1037*  1053 (13)  1073*
+1105*  1125 (5)  1145*  1157*  1165*  1189*  1205*  1233 (137)  1241*  1261*  1285*</div>
+  <p class="muted">Five further nonsquare conference rows with v ≤ 1300 were open in October 2026 and have been realised since: v = 117, 153, 185, 405 and 833 (the last is <a href="srg833.html">ours</a>); none of these v is a prime power, so no graph on them is a Cayley graph either. The theorem decides no existence question. The row list is computed by <span class="mono">rows/conf_rows_brouwer.py</span> of the archive from Brouwer's pages.</p>
+</section>
+
+<section aria-labelledby="tg-h">
+  <div class="eyebrow">Regular two-graphs</div>
+  <h2 id="tg-h">The same parity for signed permutations</h2>
+  <p><strong>Lemma 6.1 (two-graph parity).</strong> Let S be a Seidel matrix of order N with S² = (N − 1)I, where N − 1 is not a square. Let H be a finite group and M : H → GL<sub>N</sub>(ℚ) a homomorphism such that every M(h) is a signed permutation matrix commuting with S, and let ψ(h) = tr M(h). If χ ∈ Irr(H) and √(N−1) ∉ ℚ(χ), then ⟨ψ, χ⟩ is even.</p>
+  <p>Consequences (Corollaries 6.3 and 6.4): for every homomorphism ε : H → {±1}, the number of orbits whose sign character λ<sub>i</sub> on the stabiliser equals ε is even; a group acting with trivial signs has an even number of orbits on the N points; and for a group with two orbits a “mixed twist” (one orbit twisted, the other not) is impossible. Remark 6.5 turns this into a filter for searches for regular two-graphs with a prescribed two-orbit group, decided from the stabilisers, their signs and the character table before any matrix is searched. For square N − 1 mixed twists must not be discarded: the paper gives the Paley two-graph on 10 points as an example.</p>
+</section>
+
+<section aria-labelledby="cm-h">
+  <div class="eyebrow">Computation</div>
+  <h2 id="cm-h">Three non-conference rows with no Cayley graph</h2>
+  <p>Section 7 is computational and independent of the rest. The three parameter sets are open in Brouwer's table.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>row</th><th>result</th><th>how</th></tr></thead>
+    <tbody>
+      <tr><td class="num">(171, 60, 15, 24)</td><td>no Cayley graph (Computation 7.1)</td><td>groups with non-trivial centre (both abelian groups, SmallGroup(171,1) and (171,4)) by a central-trace congruence by hand: tr(AL<sub>z</sub>) ∈ {0, 171} but ≡ 72 (mod 15); SmallGroup(171,3) = C₁₉:C₉, the case left open by Nelson and Swartz, by two ACMITM implementations (34,075,512 and 306,679,608 concrete sets, none a partial difference set) and by the independent search AFFINE, with an exact GAP replay over ℚ(ζ₁₉)</td></tr>
+      <tr><td class="num">(100, 33, 8, 12)</td><td>no Cayley graph (Computation 7.2)</td><td>the four abelian groups by De Winter, Kamischke and Wang; SmallGroup(100,i), i = 1, 6, 7, 9, 14, by a SAT encoding with LRAT proofs checked by cake_lpr, and ACMITM; i = 3, 4, 10, 11, 12, 13, 15 by two independent complete searches, ACMITM and CLASS, whose verdicts were written before comparison</td></tr>
+      <tr><td class="num">(111, 30, 5, 9)</td><td>no Cayley graph; confirmation of Nelson and Swartz (Computation 7.3)</td><td>C₁₁₁ by the circulant theorem (or the central trace); C₃₇:C₃ by two ACMITM implementations and AFFINE</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Method.</strong> A Cayley srg on G is a set D ⊆ G ∖ {1}, D = D⁻¹, |D| = k, with DD⁻¹ = k·1 + λD + μ(G ∖ (D ∪ {1})) in ℤ[G]. With N an abelian normal Sylow subgroup and D<sub>i</sub> = D ∩ C<sub>i</sub> on its cosets, the block sizes satisfy the image of this identity in ℤ[G/N], and for g ∈ N ∖ {1} the autocorrelations of the blocks sum to λ or μ; each term depends on one block, which allows a meet-in-the-middle enumeration (ACMITM). CLASS starts instead from an exhaustive class filter given by the trace of A times a left translation; AFFINE uses the affine groups u ↦ a<sup>j</sup>u + x and rank conditions on Hermitian fibre matrices.</p>
+  <p><strong>Controls.</strong> Unseeded, the same engines find T(7) on C₇:C₃, T(19) = srg(171,34,17,4) on SmallGroup(171,3) (the group of the target), the rook graph srg(100,18,8,2) and an srg(100,27,10,6) on D₁₀ × D₁₀; they find no srg(100,33,14,9) on SmallGroup(100,11) and (100,13), in agreement with certified SAT results; with the symmetry reductions switched off they find exactly the Aut(G)-orbits of the sets found with them on; planted wrong sets are rejected. The verdicts exclude the stated regular actions only; they are not certificates that the graphs do not exist.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Evidence</div>
+  <h2 id="ev-h">Status of the claims</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>claim</th><th>established by</th></tr></thead>
+    <tbody>
+      <tr><td>Lemma 2.1, Corollary 2.2, Theorems 1.1 and 3.1, Corollaries 3.3–3.5</td><td>hand proofs; two sessions re-derived Lemma 2.1 and the non-Cayley conclusion independently (Claude Fable, blind; GPT-6.2 Astra through JetBrains Junie, blind)</td></tr>
+      <tr><td>Section 6 (two-graphs)</td><td>hand proofs; checked blind by a Claude Fable session and audited blind by Junie (GPT-6.2 Astra) on 27 November 2026, with one repair applied</td></tr>
+      <tr><td>Tables 1 and 2</td><td>computed from Brouwer's pages of 25 November 2026; an earlier version recomputed independently by the referee</td></tr>
+      <tr><td>Computations 7.1–7.3</td><td>computer results for the stated groups; two independent methods for every non-abelian group of order 100, two or three for orders 171 and 111</td></tr>
+      <tr><td>no error of statement</td><td>Section 8: Lemma 2.1, Corollary 2.2 and Corollary 3.3 tested on 122 public conference graphs with non-square v (Paley graphs, 83 graphs from Spence's lists on 29 and 37 vertices, the 24 graphs on 833 vertices of our deposit): no violation; the checks are not vacuous, since for square v the conclusions fail often</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">The author has read the proofs; they have not been checked line by line by a human referee.</p>
+</section>
+
+<section aria-labelledby="rep-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="rep-h">The archive and how to rerun it</h2>
+  <p>The data archive <span class="mono">galois_conference_note_data.zip</span> (about 1 MB, on the Zenodo record) holds the row list program, the three searches with their group exports and JSON results, the SAT result records with the cake_lpr verdicts (not the solver sources or the LRAT proofs, 1.7 to 291 MB each), the Paley two-graph check and the checks of Section 8, with <span class="mono">MANIFEST_SHA256.txt</span>. From the archive's README:</p>
+  <div class="formula">python3 -I rows/conf_rows_brouwer.py DIR        # DIR = Brouwer's pages srgtab1-50.html … srgtab1251-1300.html
+                                                # prints the counts 65 / 64 / 23 / 41
+python3 -I checks/extract_public.py SPENCE_DIR KOV833_DIR   # rebuilds checks/conference_public.g6 (SHA-256 30bd4ef2…7c18a)
+# checks/control.py and checks/controls_second.py need pynauty; the .g files need GAP 4</div>
+  <p class="muted">The input graphs of Section 8 are all public; Spence's graphs are not redistributed in the archive, and the program rebuilds the input file from his lists and from our 833 deposit.</p>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Related work</div>
+  <h2 id="rel-h">What was known</h2>
+  <ul>
+    <li>S. L. Ma, <em>Partial difference sets</em>, Discrete Math. 52 (1984), 75–89, <a href="https://doi.org/10.1016/0012-365X(84)90105-5">doi:10.1016/0012-365X(84)90105-5</a>: for abelian groups with Δ = (λ − μ)² + 4(k − μ) not a square the set is of Paley type with |G| = p<sup>2t+1</sup> (Corollary 5.5), which contains Theorem 1.1 for abelian groups; for arbitrary groups v = u²p with |G/G′| a power of p (Theorem 5.3). The note sharpens this: u is a power of p.</li>
+    <li>S. R. Nelson and E. Swartz, <em>Character theoretic techniques for nonabelian partial difference sets</em>, <a href="https://arxiv.org/abs/2507.23039">arXiv:2507.23039</a>: SmallGroup(171,3) for (171,60,15,24) was listed as undecided there; (111,30,5,9) in C₃₇:C₃ is theirs.</li>
+    <li>S. De Winter, E. Kamischke and Z. Wang, Des. Codes Cryptogr. 79 (2016), 471–485, <a href="https://doi.org/10.1007/s10623-015-0109-z">doi:10.1007/s10623-015-0109-z</a>: the abelian groups of order 100, and a fixed-point congruence for integral spectra of which Theorem 3.1 is a conference analogue.</li>
+    <li>X. Liu and S. Zhou, <em>Eigenvalues of Cayley graphs</em>, Electron. J. Combin. 29(2) (2022), P2.9: primitive strongly regular circulants are Paley graphs of prime order (crediting Bridges and Mena, Ma and Marušič).</li>
+    <li>W. Feit, <em>Automorphisms of symmetric balanced incomplete block designs</em>, Math. Z. 118 (1970): the same use of the quadratic subfield of ℚ(ζ<sub>p</sub>), for designs.</li>
+    <li>M. Maksimović and S. Rukavina, Math. Commun. 27 (2022): their complete orbit-matrix computation for srg(41,20,9,10) agrees with the pattern of Theorem 3.1, as a consistency check.</li>
+  </ul>
+  <p class="muted">The paper could not find Lemma 2.1, Corollary 2.2, Theorem 3.1 or Theorem 1.1 for non-abelian groups stated in the literature it read, and says the lemma may well be known as folklore.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>A. Kovaľ, <em>Cayley conference graphs of nonsquare order have prime-power order</em>, preprint, version 1.0, Zenodo, 29 November 2026, <a href="https://doi.org/10.5281/zenodo.24658580">doi:10.5281/zenodo.24658580</a> (all versions: <a href="https://doi.org/10.5281/zenodo.24658579">doi:10.5281/zenodo.24658579</a>), CC BY 4.0. Open points are collected on <a href="open.html#cay">Open leads</a>.</p>
+  <p class="muted">As stated in the paper: the work was done with substantial assistance from AI systems, which are not authors; the author is responsible for all content. Claude (Anthropic; Opus and Fable model families) derived Lemma 2.1 and Lemma 6.1, the theorem and its extension to all connection sets, ran the ACMITM searches with their controls and the literature search, and wrote the text; Claude Fable and GPT-6.2 Astra (OpenAI, through JetBrains Junie) audited the main statements blind; Junie wrote and ran CLASS and AFFINE without using the ACMITM code; Junie and Fable refereed the drafts. No step rests on the judgement of an AI system.</p>
+</section>
+
+<footer>
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Paper: <a href="https://doi.org/10.5281/zenodo.24658580">doi:10.5281/zenodo.24658580</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/">A. E. Brouwer, Parameters of strongly regular graphs</a> · Text CC BY 4.0</div>
+</footer>
+</div>
+</body>
+</html>
