@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
 <style>
 /* page-specific: about */
 .prose{display:grid;gap:12px}
@@ -21,11 +22,11 @@
 </head>
 <body>
 <div class="wrap">
-<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg232.html">232 (k = 77)</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="drg.html">DRG</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html" aria-current="page">About</a><a href="method.html">Method</a></nav>
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg232.html">232 (k = 77)</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="drg.html">DRG</a><a href="open.html">Open leads</a><a href="map.html">Map</a><a href="timeline.html">Timeline</a><a href="verify.html">Verify</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html" aria-current="page">About</a><a href="method.html">Method</a><a href="how.html">How we work</a></nav>
 <header>
   <div class="eyebrow">About this site</div>
   <h1>Method, standards and credits</h1>
-  <p class="lead">This site explains, for a general mathematical reader, results on parameter sets that were open in A. E. Brouwer's table of strongly regular graphs, and related uniqueness results. The papers are the authoritative versions; nothing here goes beyond them. The site shows only our own results and joint work that has been released; results of other authors are listed in the <a href="https://tonykoval.github.io/srg-database/">SRG Library</a>. Last updated 30 November 2026.</p>
+  <p class="lead">This site explains, for a general mathematical reader, results on parameter sets that were open in A. E. Brouwer's table of strongly regular graphs, and related uniqueness results. The papers are the authoritative versions; nothing here goes beyond them. The site shows only our own results and joint work that has been released; results of other authors are listed in the <a href="https://tonykoval.github.io/srg-database/">SRG Library</a>. Last updated 2 December 2026.</p>
 </header>
 
 <section aria-labelledby="srg-h">
@@ -81,6 +82,31 @@
     </ul>
     <p>The working method — roles, the pipeline from idea to deposit, the standing rules, controls and gates, record keeping and the lessons from failures — is described in detail on the <a href="method.html">Method</a> page.</p>
     <p>No step of the proofs rests on the judgement of an AI system: every claim is either proved in the text or reduced to a named computation that can be rerun. The author coordinated the work and checked it. The papers record who did what and where independent review was incomplete. This site was also drafted with AI assistance and checked against the papers.</p>
+  </div>
+</section>
+
+<!-- pres:collab -->
+<section aria-labelledby="col-h">
+  <div class="eyebrow">Collaborations</div>
+  <h2 id="col-h">Joint work, and credit to others</h2>
+  <p>This site shows our own results and joint work that has been released. Results of other authors are listed in the <a href="https://tonykoval.github.io/srg-database/">SRG Library</a>.</p>
+  <div class="collab">
+    <div class="box"><h3>Joint papers with Dylan Plummer</h3>
+      <ul>
+        <li><a href="srg442.html">Strongly regular graphs on 442 points</a> (D. Plummer and A. Kovaľ, 23 November 2026): a census of 2356 graphs. The first srg(442,210,99,100) is due to D. Plummer.</li>
+        <li><a href="srg232.html">There is no srg(232,77,36,20)</a> (A. Kovaľ and D. Plummer, public since 2 December 2026). The paper states that the nonexistence is the result of D. Plummer.</li>
+        <li><a href="drg.html">Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test</a> (D. Plummer and A. Kovaľ, public note, 2 December 2026).</li>
+      </ul>
+    </div>
+    <div class="box"><h3>Credit recorded in our papers</h3>
+      <ul>
+        <li><strong>D. Obata</strong> and <strong>D. Djematene</strong>: the parity case of the <a href="bmv.html">uniform lattice condition</a> was found first by D. Obata (Zenodo, 9 September 2026) and independently by D. Djematene; version 1.2 of our paper records this.</li>
+        <li><strong>D. Djematene</strong>: seven graphs with parameters <a href="srg243_22.html">(243,22,1,2)</a>, three of which we found again later; the order-three argument that our <a href="aut_orders.html">automorphism note</a> generalises; a 2-adic condition used in the <a href="gq.html">quadrangle note</a>.</li>
+        <li><strong>J. Yip</strong>: the template behind the graph on <a href="srg833.html">833 vertices</a>.</li>
+        <li><strong>H. Verma</strong>: the existence of <a href="srg85_42.html">srg(85,42,20,21)</a>, which we confirmed independently.</li>
+        <li><strong>A. E. Brouwer</strong> maintains the table of parameters and enters the results.</li>
+      </ul>
+    </div>
   </div>
 </section>
 

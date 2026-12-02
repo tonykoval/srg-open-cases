@@ -1,0 +1,974 @@
+{
+ "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
+ "updated": "2026-12-02",
+ "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
+ "types": [
+  "construction",
+  "nonexistence",
+  "classification",
+  "joint",
+  "restriction"
+ ],
+ "badge_labels": {
+  "hand-proof": "proof by hand",
+  "hand-proof-part": "parts by hand",
+  "computer-assisted": "computer-assisted",
+  "farkas": "exact Farkas certificates",
+  "lrat": "LRAT proofs",
+  "two-checkers": "two proof checkers",
+  "checked-unsat-proofs": "UNSAT proofs checked",
+  "lean": "core checked in Lean 4",
+  "two-programs": "two independent programs",
+  "three-programs": "three independent programs",
+  "two-generators": "two independent generators",
+  "two-derivations": "derived twice",
+  "blind-audit": "blind audit",
+  "two-audits": "two audits",
+  "independent-audit": "independent audit",
+  "blind-referee": "blind referee",
+  "blind-rederivation": "blind re-derivation",
+  "ai-referee": "referee session, own code",
+  "same-model-control": "controls on graphs that exist",
+  "graph6-verifier": "graph6 + verifier",
+  "second-build": "rebuilt from the definition",
+  "two-canonicalisers": "two canonical-labelling programs",
+  "standalone-checker": "standalone checker",
+  "replayed-by-both-authors": "replayed by both authors",
+  "two-sides-independent-programs": "independent programs on two sides",
+  "both-authors-independent-programs": "computed independently by both authors",
+  "blind-recount": "blind recount",
+  "two-or-three-methods": "two or three methods per group",
+  "correction-published": "correction published"
+ },
+ "results": [
+  {
+   "id": "srg232_77",
+   "title": "No srg(232,77,36,20)",
+   "type": "joint",
+   "kind": "nonexistence",
+   "authors": [
+    "A. Kovaľ",
+    "D. Plummer"
+   ],
+   "rows": [
+    [232,77,36,20]
+   ],
+   "parameters": "srg(232,77,36,20)",
+   "date": "2026-12-02",
+   "date_precision": "public since",
+   "doi": "10.5281/zenodo.24731839",
+   "concept_doi": null,
+   "method_tag": "lattice-theta-series",
+   "badges": [
+    "computer-assisted",
+    "hand-proof-part",
+    "farkas",
+    "lrat",
+    "two-checkers",
+    "blind-rederivation",
+    "same-model-control",
+    "ai-referee",
+    "replayed-by-both-authors"
+   ],
+   "status_current": "joint",
+   "map_status": "joint",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-02",
+    "note": "“?” at deposit; reported to A. E. Brouwer on 2 Dec 2026"
+   },
+   "page": "srg232.html",
+   "flagship": true,
+   "credit": "The paper states that the nonexistence is the result of D. Plummer: the step that decides the row, a reduction of the coupled equations of all gluings by a stabiliser, is his.",
+   "summary": "Two discriminant forms by hand; the theta-series equations of all gluings are coupled and reduced by the stabiliser of the class of the vertex sum; both systems are infeasible by exact Farkas certificates, and every vanishing condition has an LRAT proof accepted by two checkers."
+  },
+  {
+   "id": "drg_frame_test",
+   "title": "Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test",
+   "type": "joint",
+   "kind": "nonexistence (beyond strongly regular graphs)",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "distance-regular arrays and Q-polynomial schemes",
+   "date": "2026-12-02",
+   "date_precision": "public since (note dated 1 Dec 2026)",
+   "doi": null,
+   "url": "https://github.com/dylan-plummer/2-adic-frame-test",
+   "concept_doi": null,
+   "method_tag": "2-adic-frame-test",
+   "badges": [
+    "both-authors-independent-programs",
+    "blind-recount",
+    "computer-assisted"
+   ],
+   "status_current": "joint",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "outside Brouwer’s table of strongly regular graphs"
+   },
+   "page": "drg.html",
+   "summary": "No distance-regular graph with intersection array {50,42,9; 1,2,42}; 101 antipodal covers of Kₙ with n ≤ 1300 fail the test, 63 of them new as far as known; six open entries of Williford’s tables fail."
+  },
+  {
+   "id": "aut_orders",
+   "title": "Prime-order automorphisms: an isotypic eigenlattice discriminant obstruction",
+   "type": "restriction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "nine open sets and (88,27,6,9)",
+   "date": "2026-11-29",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.24653415",
+   "concept_doi": "10.5281/zenodo.24653414",
+   "method_tag": "eigenlattice-discriminant",
+   "badges": [
+    "hand-proof",
+    "blind-audit",
+    "ai-referee",
+    "same-model-control"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a statement about existence; the rows stay as they are"
+   },
+   "page": "aut_orders.html",
+   "summary": "One large prime order of automorphisms is excluded for each of nine open parameter sets and their complements, and order 11 for srg(88,27,6,9). No nonexistence is claimed."
+  },
+  {
+   "id": "cayley_conference",
+   "title": "Cayley conference graphs of nonsquare order have prime-power order",
+   "type": "restriction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "64 open conference rows",
+   "date": "2026-11-29",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.24658580",
+   "concept_doi": "10.5281/zenodo.24658579",
+   "method_tag": "galois-parity",
+   "badges": [
+    "hand-proof",
+    "two-or-three-methods",
+    "checked-unsat-proofs"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a statement about existence; the rows stay “?”"
+   },
+   "page": "cayley_conference.html",
+   "summary": "None of the 64 open nonsquare conference rows up to 1300 vertices has a Cayley graph; no srg(171,60,15,24) and no srg(100,33,8,12) is a Cayley graph."
+  },
+  {
+   "id": "gq65",
+   "title": "Generalized quadrangles excluded by two discriminant conditions",
+   "type": "restriction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "65 GQ orders (s,t), s, t ≤ 400",
+   "date": "2026-11-29",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.24658670",
+   "concept_doi": "10.5281/zenodo.24658669",
+   "method_tag": "discriminant-conditions",
+   "badges": [
+    "hand-proof",
+    "two-programs",
+    "blind-audit"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "outside the range of Brouwer’s table"
+   },
+   "page": "gq.html",
+   "summary": "65 generalized quadrangle orders with s, t ≤ 400 excluded by a uniform statement; each case is an instance of published conditions of D. Djematene and D. Plummer."
+  },
+  {
+   "id": "srg442",
+   "title": "Strongly regular graphs on 442 points from line pieces in two conference two-graphs",
+   "type": "joint",
+   "kind": "classification",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [442,210,99,100]
+   ],
+   "parameters": "(442,210,99,100) and (442,231,120,121)",
+   "date": "2026-11-23",
+   "date_precision": "deposit (paper dated 19 Nov 2026)",
+   "doi": "10.5281/zenodo.24480463",
+   "concept_doi": "10.5281/zenodo.24479238",
+   "method_tag": "two-graph-line-pieces",
+   "badges": [
+    "two-sides-independent-programs",
+    "two-canonicalisers",
+    "computer-assisted"
+   ],
+   "status_current": "joint",
+   "map_status": "joint",
+   "brouwer": {
+    "mark": "+",
+    "date": null,
+    "note": "“+” (Plummer; 2-graph)"
+   },
+   "page": "srg442.html",
+   "flagship": true,
+   "code_url": "https://github.com/dylan-plummer/srg442-line-pieces",
+   "credit": "The first srg(442,210,99,100) is due to D. Plummer; the census is joint.",
+   "summary": "A complete census of the line-piece regular members of two conference two-graphs on 442 points: 2356 pairwise non-isomorphic strongly regular graphs."
+  },
+  {
+   "id": "srg300_117",
+   "title": "No srg(300,117,60,36)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [300,117,60,36]
+   ],
+   "parameters": "srg(300,117,60,36)",
+   "date": "2026-11-08",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.24056552",
+   "concept_doi": "10.5281/zenodo.24056551",
+   "method_tag": "lattice-theta-series",
+   "badges": [
+    "computer-assisted",
+    "hand-proof-part",
+    "farkas",
+    "two-generators",
+    "blind-referee",
+    "lean",
+    "same-model-control"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-11-30",
+    "note": "“–” (ref. Koval26r, Kovaľ + AI), seen 30 Nov 2026"
+   },
+   "page": "srg300.html",
+   "summary": "Exactly eight discriminant forms, found by hand; each glues to an even unimodular lattice of rank 32, and every theta-series system is infeasible by exact Farkas certificates from two independent generators. The finite core is checked by the Lean 4 kernel.",
+   "flagship": true
+  },
+  {
+   "id": "srg288_112",
+   "title": "A strongly regular graph with parameters (288,112,36,48)",
+   "type": "construction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [288,112,36,48]
+   ],
+   "parameters": "(288,112,36,48)",
+   "date": "2026-11-02",
+   "date_precision": "deposit (graph found 1 Nov 2026); v1.1 of 29 Nov 2026 cited",
+   "doi": "10.5281/zenodo.24653571",
+   "concept_doi": "10.5281/zenodo.23870796",
+   "method_tag": "two-orbit-fusion",
+   "badges": [
+    "graph6-verifier",
+    "computer-assisted",
+    "second-build",
+    "two-canonicalisers",
+    "blind-referee"
+   ],
+   "status_current": "realised-by-us",
+   "brouwer": {
+    "mark": "+",
+    "date": "2026-11-02",
+    "note": "“+” since 2 Nov 2026 (ref. Koval26q, Kovaľ + AI); comment “pg(7,15,3)?” remains"
+   },
+   "page": "srg288_112.html",
+   "summary": "The first graph on its row: the 64 points of 𝔽₈² and 224 cosets of a cyclic subgroup of order 12 in the affine group 2⁶:(7:6), the full automorphism group. Version 1.1 adds a second graph.",
+   "flagship": true,
+   "other_dois": {
+    "v1.0": "10.5281/zenodo.23870797"
+   }
+  },
+  {
+   "id": "srg833",
+   "title": "A strongly regular graph with parameters (833,416,207,208)",
+   "type": "construction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [833,416,207,208]
+   ],
+   "parameters": "(833,416,207,208)",
+   "date": "2026-10-29",
+   "date_precision": "deposit (v1.0); v1.2 of 30 Oct 2026",
+   "doi": "10.5281/zenodo.23771335",
+   "concept_doi": "10.5281/zenodo.23771334",
+   "method_tag": "signed-cover-fibres",
+   "badges": [
+    "hand-proof",
+    "graph6-verifier",
+    "second-build",
+    "two-canonicalisers",
+    "blind-audit",
+    "ai-referee"
+   ],
+   "status_current": "realised-by-us",
+   "brouwer": {
+    "mark": "+",
+    "date": "2026-10-30",
+    "note": "“+” since 30 Oct 2026 (ref. Koval26p, Kovaľ + AI)"
+   },
+   "page": "srg833.html",
+   "summary": "The first graph on its row, a conference graph: 17 fibres Paley(49) over Paley(17), joined by line incidences along a signed four-cycle cover of K₁₇; hence a symmetric conference matrix of order 834.",
+   "flagship": true,
+   "other_dois": {
+    "v1.2": "10.5281/zenodo.23811118"
+   },
+   "credit": "The template is due to J. Yip."
+  },
+  {
+   "id": "srg243_22",
+   "title": "Three graphs with parameters (243,22,1,2) found again by subgroup lifts",
+   "type": "construction",
+   "kind": "independent rediscovery",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "(243,22,1,2)",
+   "date": "2026-10-20",
+   "date_precision": "deposit (v1.0); corrected v1.1 of 29 Nov 2026 cited",
+   "doi": "10.5281/zenodo.24653818",
+   "concept_doi": "10.5281/zenodo.23491894",
+   "other_dois": {
+    "v1.0": "10.5281/zenodo.23491895"
+   },
+   "method_tag": "orbit-matrix-lift",
+   "badges": [
+    "graph6-verifier",
+    "computer-assisted",
+    "correction-published"
+   ],
+   "status_current": "realised-by-others",
+   "brouwer": {
+    "mark": "+",
+    "date": null,
+    "note": "the row was already “+”"
+   },
+   "page": "srg243_22.html",
+   "credit": "The three graphs were found earlier by D. Djematene (public repository, 13 Oct 2026); the note is an independent rediscovery, as its corrected version 1.1 says.",
+   "summary": "Three of the eight known graphs on this row, found again independently by lifting orbit matrices under prescribed subgroups. No new row and no new graph."
+  },
+  {
+   "id": "srg217",
+   "title": "A strongly regular graph with parameters (217,66,15,22)",
+   "type": "construction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [217,66,15,22]
+   ],
+   "parameters": "(217,66,15,22)",
+   "date": "2026-10-18",
+   "date_precision": "paper and deposit",
+   "doi": "10.5281/zenodo.23454170",
+   "concept_doi": "10.5281/zenodo.23454169",
+   "method_tag": "block-cyclotomy",
+   "badges": [
+    "hand-proof",
+    "graph6-verifier",
+    "second-build",
+    "two-canonicalisers",
+    "ai-referee"
+   ],
+   "status_current": "realised-by-us",
+   "brouwer": {
+    "mark": "+",
+    "date": "2026-10-18",
+    "note": "“+” since 18 Oct 2026 (ref. Koval26o); comment “pg(6,10,2)?” kept"
+   },
+   "page": "srg217.html",
+   "summary": "The first graph on its row: a 7 × 7 block-circulant graph over ℤ₃₁ whose connection sets are unions of {0} and cosets of the index-6 subgroup of 𝔽₃₁*; strong regularity from the cyclotomic numbers of order 6.",
+   "flagship": true
+  },
+  {
+   "id": "srg196",
+   "title": "No srg(196,81,42,27)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [196,81,42,27]
+   ],
+   "parameters": "srg(196,81,42,27)",
+   "date": "2026-10-12",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23296112",
+   "concept_doi": "10.5281/zenodo.23296111",
+   "method_tag": "lattice-theta-series",
+   "badges": [
+    "computer-assisted",
+    "hand-proof-part",
+    "farkas",
+    "blind-audit",
+    "ai-referee"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-12",
+    "note": "“–” (Kovaľ + AI)"
+   },
+   "page": "srg196.html",
+   "summary": "Four discriminant forms by hand; odd unimodular lattices of rank 27 and 28 with their shadows give theta-series equations that are infeasible by exact Farkas certificates. Hence no partial geometry pg(6,18,4)."
+  },
+  {
+   "id": "srg476",
+   "title": "No srg(476,133,60,28)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [476,133,60,28]
+   ],
+   "parameters": "srg(476,133,60,28)",
+   "date": "2026-10-12",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23295959",
+   "concept_doi": "10.5281/zenodo.23295958",
+   "method_tag": "lattice-theta-series",
+   "badges": [
+    "computer-assisted",
+    "hand-proof-part",
+    "farkas",
+    "blind-audit",
+    "ai-referee"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-12",
+    "note": "“–” (Kovaľ + AI)"
+   },
+   "page": "srg476.html",
+   "summary": "Two discriminant forms and a counting lemma by hand; with the theta series of even unimodular lattices of rank 40 the systems are infeasible by two exact Farkas certificates."
+  },
+  {
+   "id": "uniq243_253",
+   "title": "srg(243,110,37,60) and srg(253,112,36,60) are unique",
+   "type": "classification",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [243,110,37,60],
+    [253,112,36,60]
+   ],
+   "parameters": "srg(243,110,37,60), srg(253,112,36,60) and complements",
+   "date": "2026-10-12",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23296040",
+   "concept_doi": "10.5281/zenodo.23296039",
+   "method_tag": "lattice-leech-enumeration",
+   "badges": [
+    "computer-assisted",
+    "two-audits",
+    "ai-referee",
+    "standalone-checker"
+   ],
+   "status_current": "unique-by-us",
+   "map_status": "unique-by-us",
+   "brouwer": {
+    "mark": "!",
+    "date": "2026-10-11",
+    "note": "“!” (unique by Kovaľ + AI) since 11 Oct 2026, as the site states"
+   },
+   "page": "uniq243_253.html",
+   "summary": "The Delsarte graph and the M₂₃ graph are the only graphs with their parameters, with no symmetry assumed: the lines are forced into the 276-line system of a norm-6 Leech vector, where a group-free enumeration gives only the known graph."
+  },
+  {
+   "id": "multiorbit5",
+   "title": "Graphs on 306, 400, 576, 784 and 1296 vertices",
+   "type": "construction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [306,55,4,11],
+    [400,171,74,72],
+    [576,253,112,110],
+    [784,351,158,156],
+    [1296,595,274,272]
+   ],
+   "parameters": "(306,55,4,11), (400,171,74,72), (576,253,112,110), (784,351,158,156), (1296,595,274,272)",
+   "date": "2026-10-12",
+   "date_precision": "deposit (v1.0); v1.1 of 29 Nov 2026 cited",
+   "doi": "10.5281/zenodo.24653995",
+   "concept_doi": "10.5281/zenodo.23296157",
+   "method_tag": "two-orbit-fusion+bush-hadamard",
+   "badges": [
+    "graph6-verifier",
+    "computer-assisted",
+    "hand-proof-part"
+   ],
+   "status_current": "realised-by-us",
+   "brouwer": {
+    "mark": "+",
+    "date": "2026-10-11",
+    "note": "“+” since 11 Oct 2026; comments “OA(n, n/2−1)?” remain"
+   },
+   "page": "graphs.html#two-h",
+   "summary": "A Bush-type Hadamard graph with two orthogonal spreads of Delsarte cliques deleted (an infinite family), and a pseudo-GQ(5,10) graph on the non-square points of Q(4,5).",
+   "other_dois": {
+    "v1.0": "10.5281/zenodo.23296158"
+   }
+  },
+  {
+   "id": "twoorbit4",
+   "title": "Graphs on 160, 232, 261 and 280 vertices",
+   "type": "construction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [160,54,18,18],
+    [232,63,14,18],
+    [261,64,14,16],
+    [280,63,14,14]
+   ],
+   "parameters": "(160,54,18,18), (232,63,14,18), (261,64,14,16), (280,63,14,14)",
+   "date": "2026-10-12",
+   "date_precision": "deposit (v1.0); v1.1 of 29 Nov 2026 cited",
+   "doi": "10.5281/zenodo.24653649",
+   "concept_doi": "10.5281/zenodo.23313399",
+   "method_tag": "multi-orbit-fusion",
+   "badges": [
+    "graph6-verifier",
+    "computer-assisted",
+    "ai-referee"
+   ],
+   "status_current": "realised-by-us",
+   "brouwer": {
+    "mark": "+",
+    "date": "2026-10-12",
+    "note": "“?” until 12 Oct 2026, “+” since (Kovaľ + AI); comments on partial geometries remain"
+   },
+   "page": "graphs.html#three-h",
+   "summary": "Fusions of orbitals of PΓL(2,8) and 2⁴:(S₃×S₃) with two or three orbits; short descriptions by cross ratios over PG(1,8). None is geometric.",
+   "other_dois": {
+    "v1.0": "10.5281/zenodo.23313400"
+   }
+  },
+  {
+   "id": "twographs126_176",
+   "title": "The regular two-graphs on 126 and 176 points are unique",
+   "type": "classification",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [125,52,15,26],
+    [175,72,20,36]
+   ],
+   "parameters": "srg(125,52,15,26), srg(175,72,20,36) and complements",
+   "date": "2026-10-11",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23279444",
+   "concept_doi": "10.5281/zenodo.23279443",
+   "method_tag": "lattice-leech-enumeration",
+   "badges": [
+    "computer-assisted",
+    "ai-referee"
+   ],
+   "status_current": "unique-by-us",
+   "map_status": "unique-by-us",
+   "brouwer": {
+    "mark": "!",
+    "date": "2026-10-11",
+    "note": "“!” (unique by Kovaľ + AI) since 11 Oct 2026"
+   },
+   "page": "twographs.html",
+   "summary": "Milgram’s formula leaves eight discriminant forms; gluing excludes five or forces the Leech lattice, where an exhaustive enumeration finds only the two known two-graphs. Four parameter sets have exactly one graph."
+  },
+  {
+   "id": "bmv70",
+   "title": "70 open pairs excluded by one lattice condition",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [96,35,10,14],
+    [105,40,15,15],
+    [112,36,10,12],
+    [120,34,8,10],
+    [120,35,10,10],
+    [133,32,6,8],
+    [169,42,5,12],
+    [169,70,27,30],
+    [176,25,0,4],
+    [209,52,15,12],
+    [235,52,9,12],
+    [289,90,23,30],
+    [289,126,53,56],
+    [300,26,4,2],
+    [352,26,0,2],
+    [375,154,53,70],
+    [375,170,85,70],
+    [391,140,39,56],
+    [391,182,93,77],
+    [430,39,8,3],
+    [441,190,89,76],
+    [456,130,24,42],
+    [456,195,74,90],
+    [494,85,12,15],
+    [507,44,1,4],
+    [507,138,49,33],
+    [507,240,106,120],
+    [508,234,100,114],
+    [508,247,126,114],
+    [560,247,102,114],
+    [616,205,90,57],
+    [625,130,15,30],
+    [625,182,45,56],
+    [625,234,83,90],
+    [625,286,129,132],
+    [630,68,1,8],
+    [664,170,24,50],
+    [690,260,94,100],
+    [690,318,121,168],
+    [715,272,102,104],
+    [721,220,69,66],
+    [732,238,92,70],
+    [741,260,91,91],
+    [750,210,55,60],
+    [750,214,63,60],
+    [760,252,82,84],
+    [780,246,76,78],
+    [780,247,78,78],
+    [780,369,158,189],
+    [836,375,190,150],
+    [841,150,11,30],
+    [841,210,41,56],
+    [841,270,79,90],
+    [841,330,125,132],
+    [841,390,179,182],
+    [871,348,137,140],
+    [875,184,33,40],
+    [875,304,78,120],
+    [931,180,29,36],
+    [1026,451,212,187],
+    [1072,391,150,138],
+    [1140,391,126,138],
+    [1148,481,210,195],
+    [1183,192,26,32],
+    [1190,492,202,204],
+    [1190,493,204,204],
+    [1236,195,34,30],
+    [1248,203,22,35],
+    [1276,204,14,36],
+    [1288,195,26,30]
+   ],
+   "parameters": "70 complementary pairs, v = 96 … 1288",
+   "date": "2026-10-10",
+   "date_precision": "paper date (v1.1 deposited 11 Oct 2026; v1.2 of 22 Nov 2026)",
+   "doi": "10.5281/zenodo.24449397",
+   "concept_doi": "10.5281/zenodo.23275432",
+   "other_dois": {
+    "v1.1": "10.5281/zenodo.23281359"
+   },
+   "method_tag": "lattice-discriminant-form",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "two-programs",
+    "lean",
+    "same-model-control"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-11",
+    "note": "all 70 pairs “–” (11 Oct 2026)"
+   },
+   "page": "bmv.html",
+   "flagship": true,
+   "credit": "Version 1.2 records that the odd-determinant (parity) case was found first by D. Obata (Zenodo, 9 September 2026) and independently by D. Djematene.",
+   "code_url": "https://github.com/tonykoval/srg-parity-lean",
+   "summary": "The Bannai–Munemasa–Venkov lattice method, extended to every strongly regular graph with integral eigenvalues, gives a test on the parameters alone; 70 open complementary pairs fail it: 28 by hand, 42 by enumerations repeated by at least two programs."
+  },
+  {
+   "id": "srg288_105",
+   "title": "No srg(288,105,52,30)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [288,105,52,30]
+   ],
+   "parameters": "srg(288,105,52,30)",
+   "date": "2026-10-09",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23263506",
+   "concept_doi": "10.5281/zenodo.23263505",
+   "method_tag": "lattice-theta-series",
+   "badges": [
+    "computer-assisted",
+    "farkas",
+    "independent-audit",
+    "ai-referee"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-11",
+    "note": "seen “–” on 11 Oct 2026"
+   },
+   "page": "srg288.html",
+   "summary": "Four discriminant forms, each glued to an even unimodular lattice of rank 32; 1,297 exact theta-series equations force a negative root count or too few norm-4 vectors. Hence no pg(7,25,5)."
+  },
+  {
+   "id": "srg405",
+   "title": "No srg(405,132,63,33)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [405,132,63,33]
+   ],
+   "parameters": "srg(405,132,63,33)",
+   "date": "2026-10-09",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23281574",
+   "concept_doi": "10.5281/zenodo.23263683",
+   "method_tag": "lattice-theta-series",
+   "badges": [
+    "computer-assisted",
+    "hand-proof-part",
+    "farkas",
+    "blind-audit",
+    "ai-referee"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-11",
+    "note": "seen “–” on 11 Oct 2026"
+   },
+   "page": "srg405.html",
+   "summary": "A new elementary counting lemma contradicts six printed theta-series equations for the main form; three further forms fall to exact certificates. Hence no pg(8,33,6).",
+   "versions": "v1.0 of 9 Oct 2026; v1.1 of 11 Oct 2026 (cited)"
+  },
+  {
+   "id": "srg69",
+   "title": "No srg(69,20,7,5)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [69,20,7,5]
+   ],
+   "parameters": "srg(69,20,7,5)",
+   "date": "2026-10-07",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23209705",
+   "concept_doi": "10.5281/zenodo.23209704",
+   "method_tag": "lattice-classification",
+   "badges": [
+    "computer-assisted",
+    "two-programs",
+    "checked-unsat-proofs",
+    "ai-referee"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-07",
+    "note": "seen “–” on 7 Oct 2026"
+   },
+   "page": "srg69.html",
+   "summary": "The vertices span an even lattice of rank 24; its hosts are the Niemeier lattices and one genus of determinant 8, and the finite cases that remain are decided by two independent programs."
+  },
+  {
+   "id": "srg99_42",
+   "title": "No srg(99,42,21,15)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [99,42,21,15]
+   ],
+   "parameters": "srg(99,42,21,15)",
+   "date": "2026-10-07",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23210773",
+   "concept_doi": "10.5281/zenodo.23210772",
+   "method_tag": "lattice-classification",
+   "badges": [
+    "computer-assisted",
+    "three-programs"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-07",
+    "note": "seen “–” on 7 Oct 2026"
+   },
+   "page": "srg99_42.html",
+   "summary": "Four discriminant forms; gluing leaves two unimodular hosts, and a certified enumeration of their norm-11 vectors finds no candidate."
+  },
+  {
+   "id": "srg105",
+   "title": "No srg(105,52,21,30)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [105,52,21,30]
+   ],
+   "parameters": "srg(105,52,21,30)",
+   "date": "2026-10-07",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23210908",
+   "concept_doi": "10.5281/zenodo.23210907",
+   "method_tag": "lattice-classification",
+   "badges": [
+    "computer-assisted",
+    "two-derivations",
+    "ai-referee"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-07",
+    "note": "“–” since 7 Oct 2026"
+   },
+   "page": "srg105.html",
+   "summary": "Two genera: 291 hosts each with a forbidden dual vector, and 49 glue lattices excluded by a frame identity, two enumerations and a Leech-lattice argument."
+  },
+  {
+   "id": "srg154",
+   "title": "No srg(154,72,26,40)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [154,72,26,40]
+   ],
+   "parameters": "srg(154,72,26,40)",
+   "date": "2026-10-07",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23210954",
+   "concept_doi": "10.5281/zenodo.23210953",
+   "method_tag": "lattice-classification",
+   "badges": [
+    "hand-proof",
+    "two-derivations",
+    "lean"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-07",
+    "note": "“–” since 7 Oct 2026"
+   },
+   "page": "srg154.html",
+   "summary": "By hand, plus a printed table: one genus dies on a dodecad of the Niemeier lattice A₁²⁴, the other on the frame identity or a spherical 7-design. The arithmetic core is checked in Lean 4.",
+   "code_url": "https://github.com/tonykoval/srg154-lean"
+  },
+  {
+   "id": "srg162",
+   "title": "No srg(162,69,36,24)",
+   "type": "nonexistence",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [162,69,36,24]
+   ],
+   "parameters": "srg(162,69,36,24)",
+   "date": "2026-10-07",
+   "date_precision": "deposit",
+   "doi": "10.5281/zenodo.23211005",
+   "concept_doi": "10.5281/zenodo.23211004",
+   "method_tag": "lattice-classification",
+   "badges": [
+    "computer-assisted",
+    "independent-audit",
+    "standalone-checker"
+   ],
+   "status_current": "excluded-by-us",
+   "brouwer": {
+    "mark": "–",
+    "date": "2026-10-07",
+    "note": "seen “–” on 7 Oct 2026"
+   },
+   "page": "srg162.html",
+   "summary": "Two forms of determinant 12: 2,968 hosts with a forbidden dual vector, 7,795 hosts where a certified enumeration finds no candidate."
+  },
+  {
+   "id": "newgraphs9",
+   "title": "New graphs on nine open parameter sets (250, 300, 320, 324, 486 vertices)",
+   "type": "construction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [250,81,24,27],
+    [300,69,18,15],
+    [320,87,22,24],
+    [320,88,24,24],
+    [324,114,36,42],
+    [324,133,52,56],
+    [324,136,58,56],
+    [486,97,16,20],
+    [486,100,22,20]
+   ],
+   "parameters": "(250,81,24,27), (300,69,18,15), (320,87,22,24), (320,88,24,24), (324,114,36,42), (324,133,52,56), (324,136,58,56), (486,97,16,20), (486,100,22,20)",
+   "date": "2026-10-07",
+   "date_precision": "deposit (rows reported from 29 Sep 2026)",
+   "doi": "10.5281/zenodo.23210829",
+   "concept_doi": "10.5281/zenodo.23210828",
+   "method_tag": "orbital-fusion",
+   "badges": [
+    "graph6-verifier",
+    "computer-assisted",
+    "hand-proof-part"
+   ],
+   "status_current": "realised-by-us",
+   "brouwer": {
+    "mark": "+",
+    "date": "2026-09-30",
+    "note": "250, 300, 320, 486: “+” since 30 Sep 2026; 324: “+” seen 6 Oct 2026; (324,136,58,56) was already listed as existing"
+   },
+   "page": "graphs.html",
+   "summary": "Unions of orbitals of coset actions, and exact searches for partial difference sets on 324 vertices; several graphs have a proof of strong regularity by hand."
+  }
+ ]
+}

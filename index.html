@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
 <style>
 /* page-specific: landing */
 .stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
@@ -48,8 +49,9 @@ a.card:hover{border-color:var(--hand)}
 </head>
 <body>
 <div class="wrap">
-<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html" aria-current="page">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg232.html">232 (k = 77)</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="drg.html">DRG</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
-<header>
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html" aria-current="page">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg232.html">232 (k = 77)</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="drg.html">DRG</a><a href="open.html">Open leads</a><a href="map.html">Map</a><a href="timeline.html">Timeline</a><a href="verify.html">Verify</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a><a href="how.html">How we work</a></nav>
+<header class="has-art">
+  <figure class="graph-art hero" aria-hidden="true"><img class="art-light" src="img/graphs/srg217-light.webp" alt="" width="760" height="760" loading="lazy" decoding="async"><img class="art-dark" src="img/graphs/srg217-dark.webp" alt="" width="760" height="760" loading="lazy" decoding="async"></figure>
   <div class="eyebrow">Strongly regular graphs · September–December 2026</div>
   <h1>Open cases of Brouwer's table, settled</h1>
   <p class="lead">A. E. Brouwer's table lists every feasible parameter set of strongly regular graphs and marks with “?” those for which nobody knows whether a graph exists. From September to November 2026 we proved that ten of these graphs do not exist, one paper for each, the latest, srg(300,117,60,36), on 8 November 2026; excluded an eleventh, srg(232,77,36,20), in a joint paper with D. Plummer, public since 2 December 2026, in which the deciding step is his (<a href="srg232.html">details</a>); showed with one uniform lattice condition that no graph exists for 70 further open complementary pairs; and constructed graphs for twenty-one further parameter sets, four of them (on 160, 232, 261 and 280 vertices) on 12 October 2026, srg(217,66,15,22) on 18 October 2026, srg(833,416,207,208) on 29 October 2026 and the latest, srg(288,112,36,48), on 1 November 2026. We also proved that the regular two-graphs on 126 and 176 points are unique, a question Brouwer and Van Maldeghem list as open; as a consequence four parameter sets of the table each have exactly one graph. By the same method, the Delsarte graph and the M₂₃ graph are the only graphs with their parameters, (243,110,37,60) and (253,112,36,60), with no group assumed; with the complements, four more sets have exactly one graph. On 29 November 2026 we added a discriminant obstruction for prime-order automorphisms, which excludes one large prime order for each of nine parameter sets and their complements (<a href="aut_orders.html">details</a>); a proof that a conference graph on a non-square, non-prime-power number of vertices is never a Cayley graph (<a href="cayley_conference.html">details</a>); a uniform exclusion of 65 generalized quadrangle orders with s, t ≤ 400 by published conditions of D. Djematene and D. Plummer (<a href="gq.html">details</a>); and new versions of four earlier papers with more graphs. All results are preprints with open code and data; the questions they leave open are collected on <a href="open.html">Open leads</a>.</p>
@@ -75,10 +77,32 @@ a.card:hover{border-color:var(--hand)}
     <span class="chip">Preprints, not yet peer-reviewed</span>
     <span class="chip">AI-assisted; author coordinated and checked</span>
   </div>
+  <p class="art-cap">Background: srg(217,66,15,22) (<a href="srg217.html">page</a>), the 7 orbits of its cyclic automorphism group C<sub>31</sub> as 7 rings of 31 vertices, all 7161 edges; <a href="tools/graph_art.py">drawn from the graph6 file</a>.</p>
 </header>
 
+<!-- pres:glance -->
+<section aria-labelledby="glance-h">
+  <div class="eyebrow">Results at a glance</div>
+  <h2 id="glance-h">What has been settled</h2>
+  <div class="glance">
+    <a class="g gn" href="#no-h"><b>81</b><span class="k">open pairs with no graph</span><span class="d">10 proofs of our own, 1 joint proof, and 70 pairs by one lattice condition</span></a>
+    <a class="g gy" href="#yes-h"><b>21</b><span class="k">parameter sets realised</span><span class="d">new graphs on 160 to 1296 vertices; every graph can be checked from its file</span></a>
+    <a class="g gy" href="#uq-h"><b>8</b><span class="k">sets with exactly one graph</span><span class="d">two regular two-graphs and two classical graphs proved unique</span></a>
+    <a class="g" href="papers.html"><b>27</b><span class="k">preprints and notes</span><span class="d">each with a DOI or a public repository, data and programs; not yet peer-reviewed</span></a>
+  </div>
+  <div class="fl">
+    <a class="fy" href="srg833.html"><span class="tag">new graph · 29 Oct 2026</span><span class="p">srg(833, 416, 207, 208)</span><span class="w">The first graph on its row, and a symmetric conference matrix of order 834. First member of an infinite family.</span><span class="meta"><span class="chip hand">proof by hand</span><span class="chip">Brouwer: “+”</span></span><span class="go">Read the construction →</span></a>
+    <a class="fy" href="srg288_112.html"><span class="tag">new graph · 1 Nov 2026</span><span class="p">srg(288, 112, 36, 48)</span><span class="w">The first graph on its row: 64 points of a plane over 𝔽₈ and 224 cosets, under a group of order 2688.</span><span class="meta"><span class="chip comp">computer-assisted</span><span class="chip">Brouwer: “+”</span></span><span class="go">Read the construction →</span></a>
+    <a class="fn" href="srg300.html"><span class="tag">no graph · 8 Nov 2026</span><span class="p">srg(300, 117, 60, 36)</span><span class="w">Excluded by lattices and theta series, with exact certificates from two generators and a finite core checked in Lean 4.</span><span class="meta"><span class="chip ok">Farkas certificates</span><span class="chip ok">Lean 4</span><span class="chip">Brouwer: “–”</span></span><span class="go">Read the proof →</span></a>
+    <a class="fn" href="bmv.html"><span class="tag">no graph · 70 pairs</span><span class="p">v = 96 … 1288</span><span class="w">One test on the parameters alone excludes 70 open pairs: 28 by hand, 42 by enumerations repeated by at least two programs.</span><span class="meta"><span class="chip hand">28 by hand</span><span class="chip ok">parity part in Lean 4</span><span class="chip">Brouwer: “–”</span></span><span class="go">See all 70 →</span></a>
+    <a class="fn" href="srg232.html"><span class="tag">no graph · joint · 2 Dec 2026</span><span class="p">srg(232, 77, 36, 20)</span><span class="w">Joint paper with D. Plummer, whose reduction decides the row. Every condition the certificates use has a machine-checked proof.</span><span class="meta"><span class="chip">joint with D. Plummer</span><span class="chip ok">1782 LRAT proofs</span></span><span class="go">Read the proof →</span></a>
+  </div>
+  <p>Also on open rows: the first <a href="srg217.html">srg(217,66,15,22)</a>, graphs on <a href="graphs.html">eighteen further parameter sets</a>, and a joint census of <a href="srg442.html">2356 graphs on 442 points</a>.</p>
+  <div class="quick"><a class="chip" href="map.html">Map: our marks on Brouwer's table</a><a class="chip" href="timeline.html">Timeline of the results</a><a class="chip" href="verify.html">Verify it yourself</a><a class="chip" href="how.html">How we work</a></div>
+</section>
+
 <section aria-labelledby="map-h">
-  <div class="eyebrow">At a glance</div>
+  <div class="eyebrow">By number of vertices</div>
   <h2 id="map-h">Where the results sit</h2>
   <div class="stats">
     <div class="stat no"><span class="eyebrow">no graph exists · one paper each</span><b>11</b><span class="muted">v = 69, 99, 105, 154, 162, 196, 232 (joint), 288, 300, 405, 476</span></div>
@@ -219,7 +243,7 @@ a.card:hover{border-color:var(--hand)}
     <div class="box"><h3>Referees</h3><p class="muted">The papers were reviewed by separate AI sessions (Claude, including a different model, Claude Fable, and Codex) acting as auditors or referees; for 288, 405, 476 and the two-graphs the referee re-implemented every computation from the text; for 300 a blind referee and an independent generator wrote their own code, and the finite core is checked by the Lean 4 kernel.</p></div>
     <div class="box"><h3>Open data</h3><p class="muted">Each paper is on Zenodo and says where its code, logs and data are archived. Every new graph is in graph6 format with a short verifier that checks A² = kI + λA + μ(J − I − A) exactly; see <a href="graphs.html">New graphs</a>. For every parameter set up to 1300 vertices, the <a href="https://tonykoval.github.io/srg-database/">SRG Library</a> collects the status in Brouwer's table, known graphs and constructions, nonexistence reasons, references and downloads.</p></div>
   </div>
-  <p class="muted">The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content. See <a href="about.html">About</a><a href="method.html">Method</a>.</p>
+  <p class="muted">The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content. See <a href="about.html">About</a>, <a href="method.html">Method</a> and <a href="how.html">How we work</a>; every result can be re-checked with the commands on <a href="verify.html">Verify it yourself</a>.</p>
 </section>
 
 <footer>

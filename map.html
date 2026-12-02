@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our marks on Brouwer's table</title>
+<meta name="description" content="An interactive map of Brouwer's table of strongly regular graphs up to 1300 vertices: every complementary pair of parameter sets placed by v and k, coloured as open, realised by our constructions, excluded by our proofs, joint work, or settled by other authors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* page-specific: map. Mark colours are a validated categorical set (light and dark chosen separately);
+   shape is the second encoding, so no status is told by colour alone. */
+:root{--m-yes:#008a17;--m-no:#ec4647;--m-joint:#f2a600;--m-open:#257de0;--m-other:#9aa3ab;--m-grid:#e4e9ec;--m-axis:#b9c2c9}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--m-yes:#00a888;--m-no:#eb6263;--m-joint:#dc9a00;--m-open:#338ced;--m-other:#5d6975;--m-grid:#232d36;--m-axis:#3a4753}}
+:root[data-theme="dark"]{--m-yes:#00a888;--m-no:#eb6263;--m-joint:#dc9a00;--m-open:#338ced;--m-other:#5d6975;--m-grid:#232d36;--m-axis:#3a4753}
+section>*,header>*{min-width:0}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;display:grid;gap:4px;min-width:0}
+.tile b{font:600 28px/1.1 var(--mono);font-variant-numeric:tabular-nums}
+.tile .k{display:flex;align-items:center;gap:6px;font:500 12px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.ctl fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;min-width:0}
+.ctl legend{float:left;padding:0;margin-right:8px;font:500 12px/2.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tog{display:inline-flex;align-items:center;gap:6px;font:500 13px/1 var(--body);padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;min-height:32px}
+.tog input{position:absolute;opacity:0;pointer-events:none}
+.tog:has(input:not(:checked)){opacity:.5;text-decoration:line-through}
+.tog:has(input:focus-visible){outline:2px solid var(--hand);outline-offset:2px}
+.rng{font:500 13px/1 var(--body);padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;min-height:32px}
+.rng[aria-pressed="true"]{background:var(--hand-soft);border-color:transparent;color:var(--hand);font-weight:600}
+.plot{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px}
+.plot-scroll{overflow-x:auto}
+.plot svg{display:block;width:100%;min-width:680px;height:auto;touch-action:pan-x pan-y}
+.plot .gl{stroke:var(--m-grid);stroke-width:1}
+.plot .ax{stroke:var(--m-axis);stroke-width:1}
+.plot text{font:12px var(--mono);fill:var(--muted)}
+.plot text.ttl{font:500 12px var(--body);letter-spacing:.04em}
+.plot .hl{fill:none;stroke:var(--fg);stroke-width:2;pointer-events:none}
+.plot a:focus{outline:none}
+.plot a:focus-visible .mk{stroke:var(--fg);stroke-width:3}
+.sw{display:inline-block;width:14px;height:14px;flex:none}
+.tip{position:absolute;z-index:2;max-width:270px;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.18);padding:10px 12px;font-size:13.5px;line-height:1.45;pointer-events:none;display:none}
+.tip.pin{pointer-events:auto}
+.tip b{font:600 14px/1.3 var(--mono);display:block}
+.tip .st{display:flex;align-items:center;gap:6px;margin-top:4px}
+.tip a{display:inline-block;margin-top:6px;font-weight:600}
+.alt{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.alt table{min-width:520px}
+.alt thead th{position:sticky;top:0;background:var(--surface)}
+.alt td .sw{vertical-align:-2px;margin-right:6px}
+select.f{font:14px var(--body);padding:6px 8px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{position:static}
+@media (max-width:860px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg232.html">232 (k = 77)</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="drg.html">DRG</a><a href="open.html">Open leads</a><a href="map.html" aria-current="page">Map</a><a href="timeline.html">Timeline</a><a href="verify.html">Verify</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a><a href="how.html">How we work</a></nav>
+<header>
+  <div class="eyebrow">Map · status of 2 December 2026</div>
+  <h1>Our marks on Brouwer's table</h1>
+  <p class="lead">A. E. Brouwer's table lists every feasible parameter set (v, k, λ, μ) of strongly regular graphs with at most 1300 vertices. A graph and its complement always come together, so the table consists of 2431 complementary pairs. Each pair is one point below, placed by its number of vertices v and its smaller degree k. Most points are still open; the large marks are the pairs settled by the papers on this site.</p>
+  <p><a class="skip" href="#alt-h">Skip the chart and go to the table of our rows</a></p>
+</header>
+
+<section aria-labelledby="sum-h">
+  <div class="eyebrow">At a glance</div>
+  <h2 id="sum-h">2431 pairs, 107 of them marked by our papers</h2>
+  <div class="tiles">
+    <div class="tile"><span class="k"><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="var(--m-yes)"/></svg>realised by us</span><b id="n1">21</b><span class="muted">pairs realised by graphs of our construction papers</span></div>
+    <div class="tile"><span class="k"><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="var(--m-no)"/></svg>excluded by us</span><b id="n2">80</b><span class="muted">10 single proofs and 70 pairs by one condition</span></div>
+    <div class="tile"><span class="k"><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5 13 12.5H1Z" fill="var(--m-joint)" stroke="var(--fg)" stroke-width="1"/></svg>joint work</span><b id="n3">2</b><span class="muted">(232,77,36,20) and 442 points, with D. Plummer</span></div>
+    <div class="tile"><span class="k"><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="var(--m-yes)" stroke-width="3"/></svg>exactly one graph</span><b id="n6">4</b><span class="muted">pairs shown unique by us</span></div>
+    <div class="tile"><span class="k"><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="3.5" fill="var(--m-open)"/></svg>still open</span><b id="n0">1338</b><span class="muted">pairs marked “?”; <span id="n45">986</span> settled by other authors</span></div>
+  </div>
+</section>
+
+<section aria-labelledby="map-h">
+  <div class="eyebrow">The map</div>
+  <h2 id="map-h">Every pair of the table, by v and k</h2>
+  <p>Move the pointer over a point, or tap it, to see its parameters and status. A click on one of our marks opens the page of the result. The same information is in the <a href="#alt-h">table below</a>.</p>
+  <div class="ctl">
+    <fieldset id="togs"><legend>Show</legend>
+      <label class="tog"><input type="checkbox" data-c="1" checked><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="var(--m-yes)"/></svg>realised by us</label>
+      <label class="tog"><input type="checkbox" data-c="2" checked><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="var(--m-no)"/></svg>excluded by us</label>
+      <label class="tog"><input type="checkbox" data-c="3" checked><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5 13 12.5H1Z" fill="var(--m-joint)" stroke="var(--fg)" stroke-width="1"/></svg>joint work</label>
+      <label class="tog"><input type="checkbox" data-c="6" checked><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="var(--m-yes)" stroke-width="3"/></svg>exactly one graph (by us)</label>
+      <label class="tog"><input type="checkbox" data-c="0" checked><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="3.5" fill="var(--m-open)"/></svg>open</label>
+      <label class="tog"><input type="checkbox" data-c="4" checked><svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="3" fill="var(--m-other)"/></svg>settled by others</label>
+    </fieldset>
+    <fieldset id="rngs"><legend>Vertices</legend>
+      <button type="button" class="rng" data-r="0,1300" aria-pressed="true">all</button>
+      <button type="button" class="rng" data-r="0,300" aria-pressed="false">up to 300</button>
+      <button type="button" class="rng" data-r="300,700" aria-pressed="false">300–700</button>
+      <button type="button" class="rng" data-r="700,1300" aria-pressed="false">700–1300</button>
+    </fieldset>
+  </div>
+  <div class="plot" id="plot">
+    <div class="plot-scroll">
+      <svg id="svg" viewBox="0 0 960 580" role="group" aria-label="Scatter plot of the complementary pairs of Brouwer's table: number of vertices v on the horizontal axis, smaller degree k on the vertical axis. Our marks are links to the result pages; the table after the chart lists them."></svg>
+    </div>
+    <div class="tip" id="tip" role="status" aria-live="polite"></div>
+  </div>
+  <p class="muted" id="msg">The points lie below the line k = (v − 1)/2, because the smaller degree of a pair is at most half the number of vertices; the points on that line are the conference graphs. The vertical stripes are the parameter sets on a common number of vertices.</p>
+  <noscript><p>The chart needs JavaScript. All results are listed on the <a href="papers.html">Papers</a> page and on the <a href="timeline.html">Timeline</a>.</p></noscript>
+</section>
+
+<section aria-labelledby="alt-h">
+  <div class="eyebrow">The same data as a table</div>
+  <h2 id="alt-h">Our rows</h2>
+  <p>One line per complementary pair that a paper on this site settles. <label>Show <select class="f" id="fsel"><option value="">all statuses</option><option value="1">realised by us</option><option value="2">excluded by us</option><option value="3">joint work</option><option value="6">exactly one graph</option></select></label> <span class="muted" id="fcount"></span></p>
+  <div class="alt" tabindex="0" role="region" aria-labelledby="alt-h"><table>
+    <thead><tr><th>v</th><th>k</th><th style="text-transform:none">λ</th><th style="text-transform:none">μ</th><th>complement</th><th>status</th><th>page</th></tr></thead>
+    <tbody id="tb"><tr><td colspan="7">Loading the data… If this line stays, open <a href="map_data.json">map_data.json</a> or the <a href="papers.html">Papers</a> page.</td></tr></tbody>
+  </table></div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>vertices</th><th>pairs</th><th>open</th><th>realised by us</th><th>excluded by us</th><th>joint</th><th>unique by us</th><th>exists (others)</th><th>no graph (others)</th></tr></thead>
+    <tbody id="tb2"></tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="src-h">
+  <div class="eyebrow">Sources and limits</div>
+  <h2 id="src-h">How the map is made</h2>
+  <p>The list of parameter sets and the marks of the rows we did not settle are taken from <a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a> as it stood on 25 November 2026: “?” is shown as open, “+” and “!” as “exists”, “–” as “no graph”. Rows that other authors settled after that date still appear as open here; the table itself is the authority. Our rows are those of the public papers listed on the <a href="papers.html">Papers</a> page, and the shared data file <a href="results.json">results.json</a> names the paper for each of them.</p>
+  <p>“Realised by us” marks the twenty-one pairs for which our construction papers give graphs; for (320,87,22,24) and (320,88,24,24) existence already followed from a 1997 difference set, and (324,136,58,56) was already listed as existing. “Excluded by us” means one of our papers proves that no graph exists. “Joint work” marks two pairs: (232,77,36,20), excluded in a joint paper with D. Plummer in which the deciding step is his, and (442,210,99,100), where the first graph is due to D. Plummer and the census of 2356 graphs is joint. “Exactly one graph” marks the four pairs whose graph we proved unique; the graphs themselves were known. All our results are preprints, not yet peer-reviewed. Data: <a href="map_data.json">map_data.json</a> (one record per pair: v, k, λ, μ and a status code).</p>
+</section>
+
+<footer>
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/">A. E. Brouwer, Parameters of strongly regular graphs</a> · Text CC BY 4.0</div>
+</footer>
+</div>
+
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg', svg=document.getElementById('svg'), tip=document.getElementById('tip'), plot=document.getElementById('plot');
+  var W=960,H=580,ML=56,MR=18,MT=16,MB=46;
+  var NAME=['open','realised by us','excluded by us','joint work','exists (other authors)','no graph (other authors)','exactly one graph (uniqueness by us)'];
+  var COL=['var(--m-open)','var(--m-yes)','var(--m-no)','var(--m-joint)','var(--m-other)','var(--m-other)','var(--m-yes)'];
+  var D=null, vr=[0,1300], show={0:1,1:1,2:1,3:1,4:1,6:1}, pts=[], hl=null, pinned=false;
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  function comp(r){var v=r[0],k=r[1],l=r[2],m=r[3];return [v,v-k-1,v-2-2*k+m,v-2*k+l];}
+  function key(r){return r[0]+'_'+r[1]+'_'+r[2]+'_'+r[3];}
+  function ours(c){return c===1||c===2||c===3||c===6;}
+  function vis(c){return show[c===5?4:c];}
+  function swatch(c){
+    if(c===1)return '<svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="var(--m-yes)"/></svg>';
+    if(c===2)return '<svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1 13 7 7 13 1 7Z" fill="var(--m-no)"/></svg>';
+    if(c===3)return '<svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5 13 12.5H1Z" fill="var(--m-joint)" stroke="var(--fg)" stroke-width="1"/></svg>';
+    if(c===6)return '<svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="var(--m-yes)" stroke-width="3"/></svg>';
+    return '<svg class="sw" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="3.5" fill="'+COL[c]+'"/></svg>';
+  }
+  function draw(){
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    pts=[];hl=null;hide(true);
+    var v0=vr[0],v1=vr[1],k1=Math.ceil(v1/2/50)*50,k0=0;
+    function X(v){return ML+(v-v0)/(v1-v0)*(W-ML-MR);}
+    function Y(k){return H-MB-(k-k0)/(k1-k0)*(H-MT-MB);}
+    var g=el('g',{'aria-hidden':'true'},svg), stepV=(v1-v0)>700?100:50, stepK=k1>400?100:50, t;
+    for(t=Math.ceil(v0/stepV)*stepV;t<=v1;t+=stepV){el('line',{x1:X(t),x2:X(t),y1:MT,y2:H-MB,'class':'gl'},g);el('text',{x:X(t),y:H-MB+18,'text-anchor':'middle'},g).textContent=t;}
+    for(t=0;t<=k1;t+=stepK){el('line',{x1:ML,x2:W-MR,y1:Y(t),y2:Y(t),'class':t===0?'ax':'gl'},g);el('text',{x:ML-8,y:Y(t)+4,'text-anchor':'end'},g).textContent=t;}
+    el('line',{x1:ML,x2:ML,y1:MT,y2:H-MB,'class':'ax'},g);
+    el('text',{x:(ML+W-MR)/2,y:H-8,'text-anchor':'middle','class':'ttl'},g).textContent='number of vertices v';
+    var yt=el('text',{x:14,y:(MT+H-MB)/2,'text-anchor':'middle','class':'ttl',transform:'rotate(-90 14 '+((MT+H-MB)/2)+')'},g);yt.textContent='smaller degree k';
+    var la=el('text',{x:ML+14,y:MT+16,'class':'ttl'},g);la.textContent='points on the upper edge, k = (v − 1)/2: conference graphs';
+    var gb=el('g',{'aria-hidden':'true'},svg), go=el('g',{},svg);
+    // background first (others, then open), our marks last and on top
+    [[4,5],[0],[2],[1,6],[3]].forEach(function(grp){
+      D.rows.forEach(function(r){
+        var c=r[4]; if(grp.indexOf(c)<0||!vis(c)||r[0]<v0||r[0]>v1)return;
+        var x=X(r[0]),y=Y(r[1]),p={x:x,y:y,r:r,c:c};
+        if(!ours(c)){el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:c===0?2.3:1.7,fill:COL[c]},gb);pts.push(p);return;}
+        var href=D.pages[key(r)]||'papers.html', a=el('a',{href:href,'aria-label':'srg('+r.slice(0,4).join(',')+'), '+NAME[c]+': open the result page'},go);
+        if(c===1)el('circle',{cx:x,cy:y,r:6,fill:COL[1],stroke:'var(--surface)','stroke-width':2,'class':'mk'},a);
+        else if(c===6)el('circle',{cx:x,cy:y,r:5.5,fill:'var(--surface)',stroke:COL[6],'stroke-width':3,'class':'mk'},a);
+        else if(c===2)el('path',{d:'M'+x+' '+(y-6)+'L'+(x+6)+' '+y+'L'+x+' '+(y+6)+'L'+(x-6)+' '+y+'Z',fill:COL[2],stroke:'var(--surface)','stroke-width':1.5,'class':'mk'},a);
+        else el('path',{d:'M'+x+' '+(y-9)+'L'+(x+8.5)+' '+(y+6)+'L'+(x-8.5)+' '+(y+6)+'Z',fill:COL[3],stroke:'var(--fg)','stroke-width':1.5,'class':'mk'},a);
+        p.href=href;p.a=a;pts.push(p);
+        a.addEventListener('focus',function(){showTip(p,false);});
+        a.addEventListener('blur',function(){hide(true);});
+      });
+    });
+    hl=el('circle',{r:10,'class':'hl',visibility:'hidden','aria-hidden':'true'},svg);
+  }
+  function near(ev){
+    var b=svg.getBoundingClientRect(), sx=(ev.clientX-b.left)*W/b.width, sy=(ev.clientY-b.top)*H/b.height, best=null, bd=1e9;
+    for(var i=0;i<pts.length;i++){var p=pts[i],dx=p.x-sx,dy=p.y-sy,d=dx*dx+dy*dy; if(ours(p.c))d=d/4-0.5; if(d<bd){bd=d;best=p;}}
+    var lim=ev.pointerType==='touch'?900:324; return bd<=lim?best:null;
+  }
+  function showTip(p,pin){
+    var r=p.r,c=comp(r),h='<b>srg('+r.slice(0,4).join(', ')+')</b><span class="muted">complement ('+c.join(', ')+')</span><span class="st">'+swatch(p.c)+NAME[p.c]+'</span>';
+    if(p.href)h+='<a href="'+p.href+'">Open the result page</a>';
+    tip.innerHTML=h;tip.style.display='block';tip.className='tip'+(pin?' pin':'');pinned=!!pin;
+    var b=svg.getBoundingClientRect(),pb=plot.getBoundingClientRect(),px=b.left-pb.left+p.x*b.width/W,py=b.top-pb.top+p.y*b.height/H;
+    var tw=tip.offsetWidth,th=tip.offsetHeight,x=px+14,y=py-th-10;
+    if(x+tw>pb.width-6)x=px-tw-14; if(x<6)x=6; if(y<6)y=py+14;
+    tip.style.left=x+'px';tip.style.top=y+'px';
+    hl.setAttribute('cx',p.x);hl.setAttribute('cy',p.y);hl.setAttribute('r',ours(p.c)?11:6);hl.setAttribute('visibility','visible');
+  }
+  function hide(force){if(pinned&&!force)return;pinned=false;tip.style.display='none';if(hl)hl.setAttribute('visibility','hidden');}
+  svg.addEventListener('pointermove',function(ev){if(pinned||ev.pointerType==='touch')return;var p=near(ev);if(p){showTip(p,false);svg.style.cursor=p.href?'pointer':'default';}else{hide();svg.style.cursor='default';}});
+  svg.addEventListener('pointerleave',function(){hide();});
+  svg.addEventListener('click',function(ev){
+    var p=near(ev); if(!p){hide(true);return;}
+    if(p.href&&ev.pointerType!=='touch'&&!(ev.target.closest&&ev.target.closest('a'))){location.href=p.href;return;}
+    if(ev.pointerType==='touch'||!p.href){ev.preventDefault();showTip(p,true);}
+  });
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')hide(true);});
+  document.getElementById('togs').addEventListener('change',function(ev){var c=+ev.target.getAttribute('data-c');show[c]=ev.target.checked?1:0;draw();});
+  document.getElementById('rngs').addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;vr=b.getAttribute('data-r').split(',').map(Number);
+    [].forEach.call(this.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});draw();});
+  function tables(){
+    var tb=document.getElementById('tb'),sel=document.getElementById('fsel'),cnt=document.getElementById('fcount');
+    function fill(){var f=sel.value,h='',n=0;
+      D.rows.forEach(function(r){var c=r[4];if(!ours(c)||(f&&+f!==c))return;n++;var cp=comp(r),pg=D.pages[key(r)]||'papers.html';
+        h+='<tr><td class="num">'+r[0]+'</td><td class="num">'+r[1]+'</td><td class="num">'+r[2]+'</td><td class="num">'+r[3]+'</td><td class="num">('+cp.join(',')+')</td><td>'+swatch(c)+NAME[c]+'</td><td><a href="'+pg+'">'+pg.replace(/\.html.*$/,'')+'</a></td></tr>';});
+      tb.innerHTML=h;cnt.textContent=n+' pairs';}
+    sel.addEventListener('change',fill);fill();
+    var bins=[[1,100],[101,200],[201,300],[301,500],[501,700],[701,1000],[1001,1300]],h2='';
+    bins.forEach(function(b){var c=[0,0,0,0,0,0,0],n=0;D.rows.forEach(function(r){if(r[0]>=b[0]&&r[0]<=b[1]){c[r[4]]++;n++;}});
+      h2+='<tr><td class="num">'+b[0]+'–'+b[1]+'</td><td class="num">'+n+'</td><td class="num">'+c[0]+'</td><td class="num">'+c[1]+'</td><td class="num">'+c[2]+'</td><td class="num">'+c[3]+'</td><td class="num">'+c[6]+'</td><td class="num">'+c[4]+'</td><td class="num">'+c[5]+'</td></tr>';});
+    var t=D.counts;h2+='<tr><th>all</th><td class="num">'+D.rows.length+'</td><td class="num">'+t[0]+'</td><td class="num">'+t[1]+'</td><td class="num">'+t[2]+'</td><td class="num">'+t[3]+'</td><td class="num">'+t[6]+'</td><td class="num">'+t[4]+'</td><td class="num">'+t[5]+'</td></tr>';
+    document.getElementById('tb2').innerHTML=h2;
+    [0,1,2,3,6].forEach(function(i){document.getElementById('n'+i).textContent=t[i];});document.getElementById('n45').textContent=t[4]+t[5];
+  }
+  fetch('map_data.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){D=d;draw();tables();})
+  .catch(function(){document.getElementById('msg').textContent='The data file map_data.json could not be loaded. If you opened this page from a local folder, serve the folder (python3 -m http.server) and open it through http://localhost.';});
+})();
+</script>
+</body>
+</html>

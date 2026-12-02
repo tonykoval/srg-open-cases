@@ -89,3 +89,18 @@ footer{padding-block:28px 0;border-top:1px solid var(--line);display:grid;gap:8p
 .site-nav a{color:var(--muted);text-decoration:none}
 .site-nav a[aria-current="page"]{color:var(--hand);font-weight:600}
 .site-nav a:hover{color:var(--hand)}
+/* graph drawings behind page headers (img/graphs/, drawn from data/ by tools/graph_art.py).
+   Wide screens: the drawing sits right of the 68ch text column, faded at its rim by a mask.
+   Narrow screens: it lies under the text, so it is faint enough that every text colour keeps >= 4.5:1. */
+header.has-art{position:relative;isolation:isolate}
+.graph-art{position:absolute;z-index:-1;top:0;right:0;width:min(380px,40%);aspect-ratio:1;margin:0;pointer-events:none;opacity:.32;
+  -webkit-mask-image:radial-gradient(closest-side,#000 60%,transparent);mask-image:radial-gradient(closest-side,#000 60%,transparent)}
+.graph-art.hero{width:min(440px,46%);opacity:.24}
+.graph-art img{display:block;width:100%;height:100%}
+.graph-art .art-dark{display:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .graph-art .art-light{display:none}:root:not([data-theme="light"]) .graph-art .art-dark{display:block}}
+:root[data-theme="dark"] .graph-art .art-light{display:none}
+:root[data-theme="dark"] .graph-art .art-dark{display:block}
+.art-cap{font-size:12.5px;line-height:1.45;color:var(--muted)}
+@media (max-width:900px){.graph-art,.graph-art.hero{width:min(92%,520px);opacity:.12}:root[data-theme="dark"] .graph-art{opacity:.17}}
+@media (max-width:900px) and (prefers-color-scheme: dark){:root:not([data-theme="light"]) .graph-art{opacity:.17}}
