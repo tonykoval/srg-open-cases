@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SRGs of Type NL₁₃(36)</title>
+<meta name="description" content="Joint note of D. Plummer and A. Kovaľ: 38 pairwise non-isomorphic strongly regular graphs with parameters (1296,481,172,182), the negative Latin square type NL13(36), a row that was open in Brouwer's table with its complement (1296,814,514,506). A new spread of twelve 12-cliques in the M12:2 graph srg(144,66,30,30) gives an amorphic scheme of type (1,1,1,5,5), lifted to 1296 points with the four parallel classes of AG(2,3).">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg1296_nl13.html" aria-current="page"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Strongly regular graphs · new graphs · joint work with D. Plummer</div>
+<h1>New strongly regular graphs of negative Latin square type NL<sub>13</sub>(36)</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">The parameter set (1296,481,172,182), the negative Latin square type NL<sub>13</sub>(36), and its complement (1296,814,514,506) were marked “?” in Brouwer's table. The joint note of Dylan Plummer and Anton Kovaľ constructs 38 pairwise non-isomorphic strongly regular graphs with these parameters, none of them vertex-transitive. The construction and the enumeration of the family are D. Plummer's, found with GPT-6.2 Astra on his side; A. Kovaľ verified them independently from the text and searched the analogous routes to NL<sub>11</sub>(36) and NL<sub>12</sub>(36).</p>
+  <div class="chips">
+    <span class="chip ok">38 pairwise non-isomorphic srg(1296,481,172,182)</span>
+    <span class="chip">construction: D. Plummer, found with GPT-6.2 Astra</span>
+    <span class="chip">verification and NL<sub>11</sub>/NL<sub>12</sub> searches: A. Kovaľ</span>
+    <span class="chip hand">existence proved by hand</span>
+    <span class="chip comp">count and groups by computation</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24760712">doi:10.5281/zenodo.24760712</a>
+    <span class="chip">note, data and programs v1.0 · 2 Dec 2026 · CC BY 4.0</span>
+    <span class="chip">Brouwer's table: “?” when the note was deposited (checked 2 Dec 2026)</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">(1296,481,172,182) and (1296,814,514,506)</dd></div>
+<div><dt>Result</dt><dd>Joint work · construction</dd></div>
+<div><dt>Authors</dt><dd>D. Plummer, A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>2 December 2026 <span class="muted">· public since</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.24760712">10.5281/zenodo.24760712</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>“?” when the note was deposited (checked 2 Dec 2026)</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">parts by hand</span><span class="chip">computer-assisted</span><span class="chip">rebuilt from the definition</span><span class="chip">independent programs on two sides</span><span class="chip">two canonical-labelling programs</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.24760712">Paper and data</a><a href="papers.html#joint-h">Cite</a><a href="verify.html#v1296nl">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">38 graphs on 1296 vertices from a new spread on 144 points</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Result</dt><dd>At least 38 pairwise non-isomorphic strongly regular graphs with parameters (1296,481,172,182), and so also with the complementary parameters (1296,814,514,506). None is vertex-transitive. Joint note of D. Plummer and A. Kovaľ; the construction is D. Plummer's.</dd></div><div><dt>Idea</dt><dd>On 144 points, a known graph of the Mathieu group M<sub>12</sub> gets a new partition into twelve 12-cliques. This splits a known rank-4 scheme into a finer scheme whose classes are all of Latin square type, and any such scheme can be copied over the nine points of the affine plane AG(2,3), one class per direction, to give a graph on 1296 points.</dd></div><div><dt>Check</dt><dd>The existence is proved by hand in the note. The 38 graphs are verified exactly on all pairs of vertices; the count, the groups and the family were recomputed with programs written from the text alone: <a href="verify.html#v1296nl">verify it yourself</a>.</dd></div></dl></div>
+    <figure><div class="fig"><svg viewBox="0 0 960 96" role="img" aria-label="Flow of the construction: the M12:2 graph srg(144,66,30,30); a new spread of twelve 12-cliques with stabiliser PSL(2,11); an amorphic scheme of type (1,1,1,5,5) on 144 points; a lift with the four directions of AG(2,3) to 1296 points; net closure gives 38 graphs, none vertex-transitive."><rect class="bx" x="8.0" y="12" width="174.4" height="72" rx="8"/><text x="95.2" y="36" text-anchor="middle">M₁₂:2 graph</text><text class="s" x="95.2" y="54" text-anchor="middle">srg(144,66,30,30),</text><text class="s" x="95.2" y="70" text-anchor="middle">rank-4 scheme</text><path class="ln" d="M184.4 48h9"/><path class="ah" d="M199.4 48l-7 -4v8z"/><rect class="bh" x="200.4" y="12" width="174.4" height="72" rx="8"/><text x="287.6" y="36" text-anchor="middle">New spread</text><text class="s" x="287.6" y="54" text-anchor="middle">twelve 12-cliques,</text><text class="s" x="287.6" y="70" text-anchor="middle">stabiliser PSL(2,11)</text><path class="ln" d="M376.8 48h9"/><path class="ah" d="M391.8 48l-7 -4v8z"/><rect class="bh" x="392.8" y="12" width="174.4" height="72" rx="8"/><text x="480.0" y="36" text-anchor="middle">Amorphic scheme</text><text class="s" x="480.0" y="54" text-anchor="middle">type (1,1,1,5,5)</text><text class="s" x="480.0" y="70" text-anchor="middle">on 144 points</text><path class="ln" d="M569.2 48h9"/><path class="ah" d="M584.2 48l-7 -4v8z"/><rect class="bh" x="585.2" y="12" width="174.4" height="72" rx="8"/><text x="672.4" y="36" text-anchor="middle">Lift</text><text class="s" x="672.4" y="54" text-anchor="middle">4 directions of</text><text class="s" x="672.4" y="70" text-anchor="middle">AG(2,3): 1296 points</text><path class="ln" d="M761.6 48h9"/><path class="ah" d="M776.6 48l-7 -4v8z"/><rect class="bc" x="777.6" y="12" width="174.4" height="72" rx="8"/><text x="864.8" y="36" text-anchor="middle">38 graphs</text><text class="s" x="864.8" y="54" text-anchor="middle">by net closure;</text><text class="s" x="864.8" y="70" text-anchor="middle">none vertex-transitive</text></svg></div><figcaption>Teal steps are proved by hand in the note (Lemmas 3.1 and 3.2, Proposition 3.3, Theorem 4.1, Corollary 4.2); the amber step, the family of 38 and its groups, is computation (Propositions 5.1 and 5.2).</figcaption></figure>
+  </div>
+</section>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">The row</div>
+  <h2 id="row-h">Brouwer's entry</h2>
+  <div class="formula">?   1296   481   172   182    13^814   -23^481
+          (complement)  814   514   506    22^481   -14^814</div>
+  <p>A graph of <em>negative Latin square type</em> NL<sub>m</sub>(n) is a strongly regular graph with parameters (n², m(n+1), m² + 3m − n, m² + m) and eigenvalues m and m − n on the vectors orthogonal to the all-one vector. For n = 36 and m = 13 this is (1296,481,172,182), with spectrum 481¹ 13⁸¹⁴ (−23)⁴⁸¹. Brouwer's table listed the row and its complement as open (“?”); the note checked this on 2 December 2026 (<a href="https://aeb.win.tue.nl/graphs/srg/srgtab1251-1300.html">table for v = 1251–1300</a>). This is a different row from (1296,595,274,272), of Latin square type LS<sub>17</sub>(36), on which we <a href="graphs.html#two-h">constructed graphs</a> in October 2026.</p>
+</section>
+
+<section aria-labelledby="c-h">
+  <div class="eyebrow">Construction</div>
+  <h2 id="c-h">The construction in plain words</h2>
+  <p><strong>Schemes of Latin square type.</strong> A graph of Latin square type LS<sub>m</sub>(n) is a regular graph of degree m(n − 1) on n² vertices with eigenvalues n − m and −m on the vectors orthogonal to the all-one vector. If several such graphs split the edges of the complete graph on n² points, then their weights m<sub>i</sub> add up to n + 1 and together they form an <em>amorphic</em> association scheme: every union of classes is again of Latin square type (van Dam, Theorem 3). The list of weights is the <em>type</em> of the scheme.</p>
+  <p><strong>The local scheme on 144 points (Section 3).</strong> The 144 points are the cells of a 12 × 12 array whose rows and columns are labelled by 𝔽<sub>11</sub> ∪ {∞}. A 1-factorization of K<sub>12</sub> built from the squares of 𝔽<sub>11</sub>, together with ±1 vectors from the (11,5,2) difference set of squares, gives a symmetric ±1 matrix H with H² = 144I, and from it a graph D = srg(144,66,30,30) of type LS<sub>6</sub>(12). The rows and the columns of the array are two spreads of 12-cocliques of D. A permutation f of 𝔽<sub>11</sub> ∪ {∞} gives a third spread 𝒯, of twelve transversals that are 12-<em>cliques</em> of D. With R, C, T the graphs of the three spreads, X = D − T and Y = J − I − D − R − C, the classes I, R, C, T, X, Y form an amorphic scheme of type (1,1,1,5,5); X and Y are srg(144,55,22,20) of type LS<sub>5</sub>(12), and F = R + C + T is of type LS<sub>3</sub>(12) (Proposition 3.3).</p>
+  <p><strong>In terms of M<sub>12</sub>.</strong> X is an orbital graph of the known rank-4 action of M<sub>12</sub>:2 on 144 points, whose other orbital graphs are the 12 × 12 grid R ∪ T and the srg(144,66,30,30) C ∪ Y. The new ingredient is the column spread: twelve 12-cliques of C ∪ Y transversal to the grid. Its stabiliser is PSL(2,11), of order 660. The note knows of no earlier mention of this spread, or of a scheme of type (1,1,1,5,5) or (3,5,5) on 144 points. The matrix H is a Bush-type Hadamard matrix with rank-one blocks; the note says the construction was motivated by our <a href="graphs.html#two-h">Bush-type Hadamard construction</a>, which deletes two spreads of cocliques, whereas here a spread of cliques is used.</p>
+  <p><strong>The lift to 1296 points (Section 4).</strong> The affine plane AG(2,3) has nine points and four directions (parallel classes); let L<sub>d</sub> join two points on a common line of direction d. If F is a graph on 144 points with the spectrum of LS<sub>3</sub>(12), N = J − I − F, and K<sub>1</sub>, …, K<sub>4</sub> have the spectrum of LS<sub>5</sub>(12) with K<sub>1</sub> + K<sub>2</sub> + K<sub>3</sub> + K<sub>4</sub> = 2N, then</p>
+  <div class="formula">A = F ⊗ I₉ + Σ_d (I₁₄₄ + K_d) ⊗ L_d</div>
+  <p>is an srg(1296,481,172,182) (Theorem 4.1). The proof only computes the eigenvalues on the constant vectors of the plane and on the eigenspace of each direction; the K<sub>d</sub> need not commute or lie in one scheme. Taking K<sub>d</sub> = X for two directions and Y for the other two gives the seed graph (Corollary 4.2). Testing all 2<sup>29</sup> colourings of the 29 non-identity relations of the product scheme shows that these six choices of directions, all isomorphic, are the only fusions of the product scheme that give NL<sub>13</sub>(36). No group is needed.</p>
+  <p><strong>The family (Section 5).</strong> A <em>net</em> of a graph B of type LS<sub>5</sub>(12) is a set of three pairwise orthogonal spreads of 12-cocliques of B; the union F′ of their graphs has type LS<sub>3</sub>(12), and B′ = J − I − F′ − B is again of type LS<sub>5</sub>(12), so the lift applies to F′ with B and B′. Iterating this net closure from X or Y gives exactly five such graphs (“hosts”) up to isomorphism, with automorphism groups of orders 190080, 660, 120, 96 and 480. Over the 27 classes of net graphs F′ and all balanced quadruples of hosts, the lifts give exactly 38 isomorphism classes: 28 from one pair (B, B′) and 10 from two pairs with the same F′.</p>
+</section>
+
+<section aria-labelledby="r-h">
+  <div class="eyebrow">Results</div>
+  <h2 id="r-h">What the note proves</h2>
+  <p><strong>Theorem 1.1.</strong> There are at least 38 pairwise non-isomorphic strongly regular graphs with parameters (1296,481,172,182), none of them vertex-transitive. The seed graph has automorphism group PSL(2,11) × (S<sub>3</sub> wr C<sub>2</sub>) of order 47520, with vertex orbits of sizes 108 and 1188.</p>
+  <p>Existence is proved by hand (Corollary 4.2); the count, the groups and the absence of vertex-transitivity are computations. The orders of the 38 automorphism groups (Proposition 5.2):</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>|Aut|</th><th class="num">144</th><th class="num">216</th><th class="num">288</th><th class="num">432</th><th class="num">720</th><th class="num">864</th><th class="num">1080</th><th class="num">2160</th><th class="num">4320</th><th class="num">23760</th><th class="num">47520</th></tr></thead>
+    <tbody><tr><td>graphs</td><td class="num">6</td><td class="num">2</td><td class="num">6</td><td class="num">7</td><td class="num">3</td><td class="num">6</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num">1</td><td class="num">1</td></tr></tbody>
+  </table></div>
+  <p>No order is divisible by 1296, so no graph is vertex-transitive. The 38 graphs are already told apart by the distribution of 4-cliques through a vertex. The enumeration is complete for the five hosts and this lift; splits of J − I − F′ into other graphs of type LS<sub>5</sub>(12) were not searched, so 38 is a lower bound for the parameter set. The repository also holds 121 local graphs on 144 points: 27 of type LS<sub>3</sub>(12), the 5 hosts, and 89 of type LS<sub>6</sub>(12); these rows were already known.</p>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Who did what</h2>
+  <p>The construction and the family enumeration are D. Plummer's result. As the note states, they were proposed by GPT-6.2 Astra (OpenAI) on his side; Claude Opus 5.5 (Anthropic) audited them, wrote the check programs and drafted the note under his direction.</p>
+  <p>A. Kovaľ's part is the independent verification described below, done with programs written from the text, without running any of the construction code (programs in <span class="mono">deposit/verification/koval_nl13_checks/</span>), and the searches for the analogous routes to NL<sub>11</sub>(36) and NL<sub>12</sub>(36): the (3,4,4) search with Brady's graph as a host, and the full (4,4,5) split search on all five hosts (<span class="mono">deposit/search/koval_split445_full/</span>).</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <p>On D. Plummer's side, programs written separately from the construction code rebuild the seed from the written description, check the scheme and every graph on all pairs, and recompute the automorphism groups (nauty and bliss) and the fusion count (<span class="mono">deposit/audit/</span>). A. Kovaľ's independent verification, with programs written from the text of the note:</p>
+  <ul>
+    <li><strong>The seed.</strong> Rebuilt from Sections 3 and 4 alone, with every identity of Lemmas 3.1 and 3.2 and Proposition 3.3 checked exactly.</li>
+    <li><strong>The 38 graphs.</strong> Each file is an srg(1296,481,172,182) by an exact check on all pairs of vertices; Traces gives the 38 automorphism groups, and the 4-clique distributions are pairwise different.</li>
+    <li><strong>The groups.</strong> GAP 4.12.1 confirms Aut X = M<sub>12</sub>:2, the spread stabiliser PSL(2,11), and the group of Theorem 1.1.</li>
+    <li><strong>The fusion count.</strong> Repeated over all 2<sup>29</sup> colourings of the product scheme.</li>
+    <li><strong>The family.</strong> Propositions 5.1 and 5.2 recomputed from the rebuilt X and Y: the same five hosts, the same net counts and the same 38 graphs.</li>
+  </ul>
+  <p class="muted">Both sides used models of the same families, so the checks are independent in authorship, session and code, not in model family. The note is a preprint and has not been refereed by a journal.</p>
+</section>
+
+<section aria-labelledby="q-h">
+  <div class="eyebrow">Open</div>
+  <h2 id="q-h">Routes to NL<sub>11</sub>(36) and NL<sub>12</sub>(36) (Section 6)</h2>
+  <p>A lift of the same kind would reach NL<sub>11</sub>(36) = (1296,407,118,132) and NL<sub>12</sub>(36) = (1296,444,144,156), (both rows have since been realised by a different construction: M. P. Golubyatnikov, <a href="https://arxiv.org/abs/2611.39547">arXiv:2611.39547</a>), from a local scheme of type (4,4,5): a split of the complement of an LS<sub>5</sub>(12) graph B into two LS<sub>4</sub>(12) graphs. A scheme of type (3,4,4) with classes of negative Latin square type NL<sub>3</sub>(12) and NL<sub>4</sub>(12) would also do. The note records:</p>
+  <ul>
+    <li><strong>(4,4,5) on the five hosts.</strong> For B ∈ {X, Y, Z<sub>2</sub>, Z<sub>3</sub>, Z<sub>4</sub>} no such split exists, with no symmetry assumed. Each case was decided by at least two solvers that agree (A. Kovaľ) and rechecked with a separately written model (D. Plummer); the verdicts carry no proof certificate.</li>
+    <li><strong>(3,4,4) with Brady's graph.</strong> No scheme of type (3,4,4) has Brady's srg(144,52,16,20) as a class: no symmetry assumed, two constraint solvers, no certificate (A. Kovaľ); repeated by D. Plummer with a separately written model, with the same result. The rank-8 scheme of PSL(3,3) on 144 points has no fusion of type (3,4,4) (A. Kovaľ).</li>
+    <li><strong>Still open.</strong> Schemes containing the PSL(3,3) graph srg(144,39,6,12), and (4,4,5) splits for LS<sub>5</sub>(12) graphs other than the five hosts.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files and how to rerun</h2>
+  <p>The note, the 38 graphs, the 121 local graphs and the programs and logs of every computation are in the repository <a href="https://github.com/dylan-plummer/nl13-36">github.com/dylan-plummer/nl13-36</a>, archived on Zenodo as version 1.0, <a href="https://doi.org/10.5281/zenodo.24760712">doi:10.5281/zenodo.24760712</a> (files <span class="mono">nl13.pdf</span> and <span class="mono">nl13-36-v1.0.zip</span>). Nothing is copied to this site.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>path</th><th>content</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">paper/</td><td>the note, <span class="mono">nl13.tex</span> and <span class="mono">nl13.pdf</span></td></tr>
+      <tr><td class="mono">deposit/seed/</td><td>the seed construction and its graph6 file</td></tr>
+      <tr><td class="mono">deposit/family/</td><td>the 38 graphs <span class="mono">nl13_0.g6</span> … <span class="mono">nl13_37.g6</span> and the 121 local graphs, with replay programs and SHA-256 sums</td></tr>
+      <tr><td class="mono">deposit/audit/</td><td>D. Plummer's independent checks</td></tr>
+      <tr><td class="mono">deposit/verification/koval_nl13_checks/</td><td>A. Kovaľ's verification programs, with logs and a README that maps each program to the statement it checks</td></tr>
+      <tr><td class="mono">deposit/search/</td><td>the searches for the NL<sub>11</sub>/NL<sub>12</sub> routes, among them A. Kovaľ's full (4,4,5) split search (<span class="mono">koval_split445_full/</span>) and his (3,4,4) Brady-host search</td></tr>
+    </tbody>
+  </table></div>
+  <p>From the repository README:</p>
+  <div class="formula">cd paper &amp;&amp; pdflatex nl13 &amp;&amp; pdflatex nl13
+cd deposit &amp;&amp; sha256sum -c SHA256SUMS &amp;&amp; (cd family &amp;&amp; sha256sum -c SHA256SUMS)
+cd deposit/seed &amp;&amp; python construct.py &amp;&amp; python audit.py          # the seed graph: NumPy, then the standard library only
+cd deposit/family &amp;&amp; python construct_family.py /tmp/nl13-rebuilt   # rebuilds all 159 graph6 files and checks their SHA-256
+cd deposit/family &amp;&amp; python audit_catalog.py                       # standard library only: every pair of every file</div>
+  <p class="muted">Further requirements for the other programs are listed in <span class="mono">deposit/README.md</span>: igraph, pynauty, NetworkX, SciPy, OR-Tools and GAP. Note, data and programs: CC BY 4.0.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>D. Plummer and A. Kovaľ, <em>New strongly regular graphs of negative Latin square type NL<sub>13</sub>(36)</em>, preprint, version 1.0, Zenodo, 2 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.24760712">doi:10.5281/zenodo.24760712</a> (all versions: <a href="https://doi.org/10.5281/zenodo.24760711">doi:10.5281/zenodo.24760711</a>). Repository: <a href="https://github.com/dylan-plummer/nl13-36">github.com/dylan-plummer/nl13-36</a>.</p>
+  <p class="muted">As stated in the note: the construction and the family enumeration were proposed by GPT-6.2 Astra (OpenAI). On D. Plummer's side Claude Opus 5.5 (Anthropic) audited them, wrote the check programs and drafted the note. On A. Kovaľ's side Claude Opus and Claude Fable (Anthropic) wrote and ran the verification programs and the searches of Section 6 and refereed the text; one further reading was by JetBrains Junie running GPT-6.2 Astra. Both sides therefore used models of the same families; the checks are independent in authorship, session and code, not in model family. The authors have verified and take responsibility for all results.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint note: <a href="https://doi.org/10.5281/zenodo.24760712">doi:10.5281/zenodo.24760712</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab1251-1300.html">A. E. Brouwer, v = 1251–1300</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 2 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

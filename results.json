@@ -114,6 +114,44 @@
    "summary": "No distance-regular graph with intersection array {50,42,9; 1,2,42}; 101 antipodal covers of Kₙ with n ≤ 1300 fail the test, 63 of them new as far as known; six open entries of Williford’s tables fail."
   },
   {
+   "id": "srg1296_nl13",
+   "title": "New strongly regular graphs of negative Latin square type NL₁₃(36)",
+   "type": "joint",
+   "kind": "construction",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [1296,481,172,182]
+   ],
+   "parameters": "(1296,481,172,182) and (1296,814,514,506)",
+   "date": "2026-12-02",
+   "date_precision": "public since",
+   "doi": "10.5281/zenodo.24760712",
+   "concept_doi": "10.5281/zenodo.24760711",
+   "method_tag": "amorphic-scheme-lift",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "second-build",
+    "two-sides-independent-programs",
+    "two-canonicalisers"
+   ],
+   "status_current": "joint",
+   "map_status": "joint",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-02",
+    "note": "“?” when the note was deposited (checked 2 Dec 2026)"
+   },
+   "page": "srg1296_nl13.html",
+   "flagship": true,
+   "code_url": "https://github.com/dylan-plummer/nl13-36",
+   "credit": "The construction and the family enumeration are D. Plummer’s result, proposed by GPT-6.2 Astra on his side; A. Kovaľ verified them independently from the text, without running the construction code, and searched the analogous routes to NL₁₁(36) and NL₁₂(36).",
+   "summary": "38 pairwise non-isomorphic srg(1296,481,172,182), none vertex-transitive: a new spread of twelve 12-cliques in the M₁₂:2 graph srg(144,66,30,30) gives an amorphic scheme of type (1,1,1,5,5) on 144 points, which lifts to 1296 points with the four parallel classes of AG(2,3)."
+  },
+  {
    "id": "aut_orders",
    "title": "Prime-order automorphisms: an isotypic eigenlattice discriminant obstruction",
    "type": "restriction",

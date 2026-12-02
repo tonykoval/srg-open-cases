@@ -13,6 +13,11 @@ automorphisms, joint work and the open questions our papers state:
   of D. Plummer (page `srg232.html`).
 - **Related joint results**: distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test
   (D. Plummer and A. Kovaľ, public note, https://github.com/dylan-plummer/2-adic-frame-test; page `drg.html`).
+- **New graphs, joint work**: 38 pairwise non-isomorphic srg(1296,481,172,182) of negative Latin square type
+  NL_13(36), hence also graphs on the complementary row (1296,814,514,506): D. Plummer and A. Kovaľ, public since
+  2 December 2026 (doi:10.5281/zenodo.24760712, https://github.com/dylan-plummer/nl13-36). The construction and the
+  family enumeration are D. Plummer's, proposed by GPT-6.2 Astra on his side; A. Kovaľ's part is the independent
+  verification from the text and the searches for the routes to NL_11(36) and NL_12(36) (page `srg1296_nl13.html`).
 - **No graph exists, by one uniform condition**: 70 further open complementary pairs with 96 ≤ v ≤ 1288 (the
   Bannai–Munemasa–Venkov lattice method extended to all strongly regular graphs with integral eigenvalues; 28 pairs
   by hand, 42 by enumerations repeated by at least two independent programs), and every parameter set of
@@ -56,6 +61,7 @@ beyond them.
 | `uniq243_253.html` | uniqueness of srg(243,110,37,60) (Delsarte graph) and srg(253,112,36,60) (M23 graph): statement, prior rank-3 results, proof steps, the 16 forms for 253, Leech counts, verification, controls |
 | `srg217.html`, `srg243_22.html`, `srg288_112.html`, `srg833.html` | one page per later construction paper |
 | `srg442.html` | the joint census with D. Plummer on 442 points |
+| `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
 | `open.html` | open leads: every question our public papers state as open, with paper and section |
 | `papers.html` | every deposit with version and concept DOIs |
@@ -159,6 +165,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, Strongly regular graphs on 442 points from line pieces in two conference two-graphs | [10.5281/zenodo.24480463](https://doi.org/10.5281/zenodo.24480463) |
 | A. Kovaľ and D. Plummer, There is no strongly regular graph with parameters (232,77,36,20) | [10.5281/zenodo.24731839](https://doi.org/10.5281/zenodo.24731839) |
 | D. Plummer and A. Kovaľ, Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test (note) | [github.com/dylan-plummer/2-adic-frame-test](https://github.com/dylan-plummer/2-adic-frame-test) |
+| D. Plummer and A. Kovaľ, New strongly regular graphs of negative Latin square type NL_13(36) | [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
