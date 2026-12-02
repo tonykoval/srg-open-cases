@@ -41,7 +41,7 @@ const MENU = [
 const LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg>';
 const link = (it, cur) => { const [h, t, small, mono] = it; return `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${mono ? `<span class="pm">${t}</span>` : t}${small ? `<small>${small}</small>` : ''}</a>`; };
 const TOP = cur => {
-  let h = `<a class="skip-link" href="#main">Skip to content</a>\n<header class="site-header">\n<div class="bar">\n<a class="brand" href="index.html"${cur === 'index.html' ? ' aria-current="page"' : ''}>${LOGO}<span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ · Brouwer's table</small></span></a>\n`;
+  let h = `<a class="skip-link" href="#main">Skip to content</a>\n<header class="site-header">\n<div class="bar">\n<a class="brand" href="index.html"${cur === 'index.html' ? ' aria-current="page"' : ''}>${LOGO}<span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>\n`;
   h += '<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>\n';
   h += '<nav class="site-nav" id="site-nav" aria-label="Site">\n';
   for (const m of MENU) {
