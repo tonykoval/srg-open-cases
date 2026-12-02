@@ -3,11 +3,16 @@
 https://tonykoval.github.io/srg-open-cases/
 
 A small static website that explains results on parameter sets of strongly regular graphs that were marked open
-("?") in A. E. Brouwer's table, settled in September–November 2026, and related uniqueness results, restrictions on
+("?") in A. E. Brouwer's table, settled in September–December 2026, and related uniqueness results, restrictions on
 automorphisms, joint work and the open questions our papers state:
 
 - **No graph exists**: srg(69,20,7,5), srg(99,42,21,15), srg(105,52,21,30), srg(154,72,26,40), srg(162,69,36,24), srg(196,81,42,27),
   srg(288,105,52,30), srg(300,117,60,36), srg(405,132,63,33), srg(476,133,60,28) (one paper each).
+- **No graph exists, joint work**: srg(232,77,36,20), and hence srg(232,154,96,114): A. Kovaľ and D. Plummer,
+  public since 2 December 2026 (doi:10.5281/zenodo.24731839); the paper states that the nonexistence is the result
+  of D. Plummer (page `srg232.html`).
+- **Related joint results**: distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test
+  (D. Plummer and A. Kovaľ, public note, https://github.com/dylan-plummer/2-adic-frame-test; page `drg.html`).
 - **No graph exists, by one uniform condition**: 70 further open complementary pairs with 96 ≤ v ≤ 1288 (the
   Bannai–Munemasa–Venkov lattice method extended to all strongly regular graphs with integral eigenvalues; 28 pairs
   by hand, 42 by enumerations repeated by at least two independent programs), and every parameter set of
@@ -113,6 +118,8 @@ sets of the full archive that are not copied here.
 | Cayley conference graphs of nonsquare order have prime-power order | [10.5281/zenodo.24658580](https://doi.org/10.5281/zenodo.24658580) |
 | Generalized quadrangles excluded by two discriminant conditions | [10.5281/zenodo.24658670](https://doi.org/10.5281/zenodo.24658670) |
 | D. Plummer and A. Kovaľ, Strongly regular graphs on 442 points from line pieces in two conference two-graphs | [10.5281/zenodo.24480463](https://doi.org/10.5281/zenodo.24480463) |
+| A. Kovaľ and D. Plummer, There is no strongly regular graph with parameters (232,77,36,20) | [10.5281/zenodo.24731839](https://doi.org/10.5281/zenodo.24731839) |
+| D. Plummer and A. Kovaľ, Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test (note) | [github.com/dylan-plummer/2-adic-frame-test](https://github.com/dylan-plummer/2-adic-frame-test) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

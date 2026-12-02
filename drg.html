@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DRGs and Q-polynomial Schemes</title>
+<meta name="description" content="Related joint results of D. Plummer and A. Kovaľ: distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test, among them the array {50,42,9;1,2,42} on 1326 vertices, 101 antipodal covers of complete graphs, two infinite families and six open entries of Williford's tables.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg232.html">232 (k = 77)</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="drg.html" aria-current="page">DRG</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
+<header>
+  <div class="eyebrow">Related joint results · with D. Plummer</div>
+  <h1>Related joint results: distance-regular graphs and Q-polynomial schemes</h1>
+  <p class="lead">A strongly regular graph is a distance-regular graph of diameter 2, and the lattice conditions used on this site apply to every symmetric association scheme. The public note <em>Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test</em> by D. Plummer and A. Kovaľ (1 December 2026) collects the distance-regular and Q-polynomial parameter sets that fail one such test: an intersection array on 1326 vertices from a problem on locally Hoffman–Singleton graphs, 101 antipodal covers of complete graphs, two infinite families of covers, and six open entries of Williford's tables. The tables, scripts and data are in the repository of the note; this page summarises them.</p>
+  <div class="chips">
+    <span class="chip kill">no distance-regular graph with array {50,42,9; 1,2,42}</span>
+    <span class="chip kill">101 antipodal covers of K<sub>n</sub>, n ≤ 1300, excluded; 63 new as far as known</span>
+    <span class="chip kill">two infinite families of covers</span>
+    <span class="chip kill">six open entries of Williford's tables</span>
+    <span class="chip comp">computed independently by both authors; a third, blind recount</span>
+    <a class="chip" href="https://github.com/dylan-plummer/2-adic-frame-test">github.com/dylan-plummer/2-adic-frame-test</a>
+    <span class="chip">note of 1 Dec 2026, public since 2 Dec 2026 · CC BY 4.0</span>
+  </div>
+</header>
+
+<section aria-labelledby="test-h">
+  <div class="eyebrow">Method</div>
+  <h2 id="test-h">The test</h2>
+  <p>Let E be a sum of primitive idempotents of a symmetric association scheme on n points that is closed under the Galois action, so that E = (1/L) Σ γ<sub>i</sub>A<sub>i</sub> with a primitive integral vector γ; then G = Σ γ<sub>i</sub>A<sub>i</sub> is the Gram matrix of an integral tight frame in dimension m = rank E, with frame constant F = (1/γ<sub>0</sub>) Σ k<sub>i</sub>γ<sub>i</sub>². A characteristic vector w of a maximal integral overlattice satisfies F·w² ≡ n (mod 8) when γ<sub>0</sub> is odd and F·w² ≡ 0 (mod 8) when γ<sub>0</sub> is even; when the 2-adic valuation of F is small the lattice is unimodular at 2, and van der Blij's congruence turns this into a congruence modulo 4 between m and the square class of the determinant, which a lemma computes from the numbers γ<sub>i</sub> − γ<sub>0</sub>. A parameter set fails the test when the two residues disagree.</p>
+  <p class="muted">This is Theorem 3.1 with Lemma 3.2 of D. Plummer's preprint <em>Characteristic vectors and strongly regular graphs at Krein equality</em> (<a href="https://github.com/dylan-plummer/srg-krein-equality-nonexistence">github.com/dylan-plummer/srg-krein-equality-nonexistence</a>). If the cubic moment Σ k<sub>i</sub>γ<sub>i</sub>³ vanishes and γ<sub>0</sub> is odd, the congruence lifts to modulus 16. The test needs only the parameters; no graph or scheme is searched.</p>
+</section>
+
+<section aria-labelledby="drg-h">
+  <div class="eyebrow">Distance-regular graphs</div>
+  <h2 id="drg-h">Four intersection arrays (Table 1 of the note)</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>vertices</th><th>intersection array</th><th>failing sum</th><th>F</th><th>m</th><th>residues</th><th>context</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1326</td><td class="mono">{50,42,9; 1,2,42}</td><td>E<sub>−6</sub></td><td class="num">170</td><td class="num">585</td><td>3 vs 1</td><td>locally Hoffman–Singleton; Problem 50 of the survey of van Dam, Koolen and Tanaka</td></tr>
+      <tr><td class="num">132</td><td class="mono">{21,20,1; 1,4,21}</td><td>E<sub>−7</sub> + E<sub>−1</sub></td><td class="num">110</td><td class="num">54</td><td>2 vs 0</td><td>cover of K<sub>22</sub>; listed as feasible by Geertsema, Godsil and Guo</td></tr>
+      <tr><td class="num">574</td><td class="mono">{40,39,1; 1,3,40}</td><td>E<sub>5</sub></td><td class="num">182</td><td class="num">328</td><td>0 vs 2</td><td>cover of K<sub>41</sub>; listed as feasible by Geertsema, Godsil and Guo</td></tr>
+      <tr><td class="num">1720</td><td class="mono">{42,39,1; 1,1,42}</td><td>E<sub>7</sub> + E<sub>−1</sub></td><td class="num">2795</td><td class="num">816</td><td>0 vs 2</td><td>cover of K<sub>43</sub>; listed as feasible by Geertsema, Godsil and Guo</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>{50,42,9; 1,2,42}, 1326 vertices.</strong> This is one of the two arrays of Problem 50 in the survey of van Dam, Koolen and Tanaka, and the locally Hoffman–Singleton case is also left open by Koolen, Yu, Liang, Choi and Markowsky (<a href="https://arxiv.org/abs/2311.09001">arXiv:2311.09001</a>, Proposition 6.1). Makhnev and Nirova (2021) exclude the companion array {50,42,1; 1,2,50} and a distance-regular <em>Terwilliger</em> graph with array {50,42,9; 1,2,42}; a graph with this array is locally Hoffman–Singleton exactly when it is a Terwilliger graph, so they settle Problem 50 but not the array. The exclusion here needs no such assumption. The companion array {50,42,1; 1,2,50} on 1122 vertices passes the test.</p>
+  <p><strong>Three covers from Geertsema, Godsil and Guo.</strong> Table 4 of <a href="https://arxiv.org/abs/2504.00129">arXiv:2504.00129</a> lists {21,20,1; 1,4,21}, {40,39,1; 1,3,40} and {42,39,1; 1,1,42} as feasible. All three fail the test.</p>
+</section>
+
+<section aria-labelledby="cov-h">
+  <div class="eyebrow">Antipodal covers</div>
+  <h2 id="cov-h">101 antipodal covers of K<sub>n</sub> with n ≤ 1300</h2>
+  <p>The scope is every array {n−1, (r−1)c<sub>2</sub>, 1; 1, c<sub>2</sub>, n−1} with n ≤ 1300 and any index r, after the usual filters: integral eigenvalues and multiplicities, the counting conditions, the Krein conditions and the absolute bound. Of the 5,938 arrays that pass all filters, 101 fail the test; they have between 75 and 1,395,292 vertices and are listed in Table 2 of the note with eigenvalues, the failing sum, F and m.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>of the 101 arrays</th><th>number</th><th>condition</th></tr></thead>
+    <tbody>
+      <tr><td>fail a classical condition</td><td class="num">17</td><td>Theorem 4.4.4 of Brouwer, Cohen and Neumaier, or the Godsil–Hensel conditions</td></tr>
+      <tr><td>excluded by the rank congruence</td><td class="num">25</td><td>Dakessian (Zenodo, <a href="https://doi.org/10.5281/zenodo.24445836">doi:10.5281/zenodo.24445836</a>, 22 November 2026), applied to every set of eigenvalues</td></tr>
+      <tr><td>both of the above</td><td class="num">4</td><td>the four double covers (r = 2)</td></tr>
+      <tr><td>excluded before, in all</td><td class="num">38</td><td>17 + 25 − 4</td></tr>
+      <tr><td><strong>new as far as we know</strong></td><td class="num"><strong>63</strong></td><td>not excluded by any condition we found in the literature</td></tr>
+    </tbody>
+  </table></div>
+  <p>The conditions as printed in the original paper of Godsil and Hensel (1992) were checked separately, with a script that reproduces all nine examples of that paper; on the 101 arrays they give exactly the same 17.</p>
+  <h3>Two infinite families</h3>
+  <p>Twelve of the 101 arrays belong to two infinite families, in each of which a single eigenspace fails the test. Write δ = n − 2 − rc<sub>2</sub>.</p>
+  <ul>
+    <li><strong>δ = 2 (Dakessian, Corollary 5.3).</strong> Let q ≡ 2 (mod 3) be a positive integer all of whose prime factors are ≡ 1 (mod 4). Then there is no antipodal distance-regular triple cover of K<sub>q²</sub> with δ = 2, that is, no distance-regular graph with intersection array {q² − 1, 2(q² − 4)/3, 1; 1, (q² − 4)/3, q² − 1} on 3q² vertices. The first members are q = 5, 17, 29, on 75, 867 and 2523 vertices. The family is in Dakessian's preprint; the note found it independently and keeps a short proof for reference.</li>
+    <li><strong>δ = −3 (new).</strong> Let c ≥ 2 be an integer such that every prime factor of 4c + 1 is ≡ 1 (mod 4), and put n = 4c² + 2c − 1 and r = 4c + 2. Then there is no antipodal distance-regular r-cover of K<sub>n</sub> with c<sub>2</sub> = c, that is, no distance-regular graph with intersection array {n − 1, c(4c + 1), 1; 1, c, n − 1} on rn vertices. The members begin c = 3, 4, 6, 7, 9, 10, 13, …; the first, c = 3, is {40,39,1; 1,3,40} on 574 vertices, and nine members have n ≤ 1300.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="gq-h">
+  <div class="eyebrow">A consequence</div>
+  <h2 id="gq-h">Four generalized quadrangle orders</h2>
+  <p>Eight of the 101 arrays have the form {st, s(t−1), 1; 1, t−1, st}, the array of a generalized quadrangle of order (s,t) with a spread removed, for the orders (10,15), (15,35), (14,51) and (26,39) and their duals. For these arrays the distance-1-or-3 graph is strongly regular with the parameters of the point graph of a generalized quadrangle of order (s,t), and that strongly regular graph itself fails the test. So no generalized quadrangle of order (10,15), (15,35), (14,51) or (26,39), or of the dual orders, exists, with or without a spread. The point graphs have 1661 to 40,600 vertices, beyond the range of Brouwer's table. These four orders are among the 65 excluded in the note on <a href="gq.html">generalized quadrangles</a> (<a href="https://doi.org/10.5281/zenodo.24658670">doi:10.5281/zenodo.24658670</a>).</p>
+</section>
+
+<section aria-labelledby="q-h">
+  <div class="eyebrow">Q-polynomial schemes</div>
+  <h2 id="q-h">Six open entries of Williford's tables</h2>
+  <p>Six entries marked open (“?”) in J. Williford's tables of feasible primitive 3-class and Q-bipartite 4-class Q-polynomial schemes fail the test. An entry is written ⟨n, m<sub>1</sub>⟩ with n the number of points and m<sub>1</sub> the first multiplicity.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>entry</th><th>failing sum</th><th>F</th><th>residues</th><th>remark</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">⟨375, 34⟩</td><td>E<sub>2</sub></td><td class="num">125</td><td>0 vs 2</td><td>not new: the failing eigenspace is an eigenspace of the fusion srg(375,170,85,70), already marked nonexistent in Brouwer's table</td></tr>
+      <tr><td class="mono">⟨2060, 29⟩</td><td>E<sub>3</sub></td><td class="num">5974</td><td>2 vs 0</td><td>falls together with the fusion srg(2060,1450,1008,1050), beyond Brouwer's table</td></tr>
+      <tr><td class="mono">⟨2350, 174⟩</td><td>E<sub>3</sub></td><td class="num">2726</td><td>1 vs 3</td><td>falls together with the fusion srg(2350,1740,1298,1260), beyond Brouwer's table</td></tr>
+      <tr><td class="mono">⟨2738, 221⟩</td><td>E<sub>2</sub></td><td class="num">2738</td><td>1 vs 3</td><td>falls together with the fusion srg(2738,748,162,220), beyond Brouwer's table; the second entry on 2738 points, ⟨2738, 184⟩, is not excluded</td></tr>
+      <tr><td class="mono">⟨812, 21⟩</td><td>E<sub>1</sub>, E<sub>3</sub></td><td class="num">116</td><td>3 vs 1</td><td>needs the scheme itself (vanishing cubic moment, modulus 16); it would be an antipodal double cover of the open srg(406,165,68,66), which is <em>not</em> excluded</td></tr>
+      <tr><td class="mono">⟨7372, 133⟩</td><td>E<sub>1</sub>, E<sub>3</sub></td><td class="num">388</td><td>3 vs 1</td><td>needs the scheme itself (vanishing cubic moment, modulus 16); the scheme has quotient srg(3686,1309,444,476)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Source of the tables: the Internet Archive copies of 29 April 2025. As controls, no existing scheme in the tables fails, and the failures among entries already marked nonexistent agree with the tables.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">Independent computations</h2>
+  <ul>
+    <li>Everything in the three tables of the note was computed independently by both authors, each with his own programs. For the covers the two lists agree array by array: eigenvalues, multiplicities, failing sum, F and m. The counts 17, 25, 38 and 63 agree as well.</li>
+    <li>A third, blind recount of the cover list was made on our side by a JetBrains Junie session (GPT-6.2 Astra), given only the statement of the test and the scope. It found the same 101 arrays.</li>
+    <li>The members of the two infinite families were checked by machine for q ≤ 80 and for c ≤ 64.</li>
+  </ul>
+  <p class="muted">“New as far as we know” means that we found the array excluded in no earlier work; it is not a claim about the whole literature. The note is not peer-reviewed. On D. Plummer's side the scans, scripts and drafts were produced with Claude Opus 5.5 (Anthropic) under his direction; our side used AI coding agents as on the rest of this site. The authors checked all results and are responsible for the text.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Where the tables are</h2>
+  <p>The note (with all 101 arrays in its Table 2), the scripts and their stored outputs are in the public repository <a href="https://github.com/dylan-plummer/2-adic-frame-test">github.com/dylan-plummer/2-adic-frame-test</a> (CC BY 4.0); its README says which script produces which table. Nothing is copied to this site. Williford's tables are not redistributed there; a script downloads them and checks their SHA-256 sums.</p>
+  <p>D. Plummer and A. Kovaľ, <em>Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test</em>, note, 1 December 2026, <a href="https://github.com/dylan-plummer/2-adic-frame-test">github.com/dylan-plummer/2-adic-frame-test</a>.</p>
+</section>
+
+<footer>
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint note: <a href="https://github.com/dylan-plummer/2-adic-frame-test">github.com/dylan-plummer/2-adic-frame-test</a> · Text CC BY 4.0</div>
+</footer>
+</div>
+</body>
+</html>

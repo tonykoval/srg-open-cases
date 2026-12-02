@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>No srg(232,77,36,20)</title>
+<meta name="description" content="Joint paper of A. Kovaľ and D. Plummer: there is no strongly regular graph with parameters (232,77,36,20), hence none with (232,154,96,114): two discriminant forms, gluing to even unimodular lattices of rank 32, the equations of all gluings on shared unknowns reduced by a stabiliser, exact Farkas certificates and LRAT-checked vanishing conditions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg232.html" aria-current="page">232 (k = 77)</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="drg.html">DRG</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a></nav>
+<header>
+  <div class="eyebrow">Strongly regular graphs · nonexistence · joint work with D. Plummer</div>
+  <h1>There is no strongly regular graph with parameters (232,77,36,20)</h1>
+  <p class="lead">The parameter set (232,77,36,20), with eigenvalues 19 and −3, was marked “?” in Brouwer's table. The joint paper of Anton Kovaľ and Dylan Plummer shows that no such graph exists, and hence none with the complementary parameters (232,154,96,114). No symmetry of the graph is assumed. The proof follows the lattice method of our proof for <a href="srg300.html">(300,117,60,36)</a>; the step that decides the row, a reduction of the coupled equations of all gluings by a stabiliser, is due to D. Plummer, and the paper states that the nonexistence is his result.</p>
+  <div class="chips">
+    <span class="chip kill">no srg(232,77,36,20) and no srg(232,154,96,114)</span>
+    <span class="chip">joint with D. Plummer; the result is his, as the paper states</span>
+    <span class="chip comp">computer-assisted</span>
+    <span class="chip hand">two discriminant forms by hand</span>
+    <span class="chip ok">exact Farkas certificates; 1782 LRAT proofs, two checkers</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24731839">doi:10.5281/zenodo.24731839</a>
+    <span class="chip">preprint, version 1.0, public since 2 Dec 2026 · CC BY 4.0</span>
+    <span class="chip">Brouwer's table: “?” when the paper was deposited; reported to A. E. Brouwer on 2 Dec 2026</span>
+  </div>
+</header>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">The row</div>
+  <h2 id="row-h">What was known</h2>
+  <p>The parameters (232,77,36,20) have restricted eigenvalues r = 19 and s = −3 with multiplicities 28 and 203. They satisfy the integrality conditions, the absolute bound 232 ≤ f(f+3)/2 = 434 and both Krein conditions. Since μ = 20 is neither 6 nor 9, the set is neither of Latin-square nor of Steiner type; by Neumaier's theorem only finitely many such sets with smallest eigenvalue −3 can be realised, and each needs its own decision. With v = 232 ≤ 276 the row lies outside the table of Koolen and Gebremichel. Nelson and Swartz (<a href="https://arxiv.org/abs/2507.23039">arXiv:2507.23039</a>, Appendices A and B) show that no group has a regular partial difference set with these parameters, so no such graph would be a Cayley graph. This is a different row from (232,63,14,18), on which we <a href="graphs.html#three-h">constructed graphs</a> in October 2026.</p>
+</section>
+
+<section aria-labelledby="m-h">
+  <div class="eyebrow">Method</div>
+  <h2 id="m-h">The proof in six steps</h2>
+  <ol>
+    <li><strong>Vertex lattice.</strong> The matrix G = A + 3I + J is positive semidefinite of rank 29, and the vertices become vectors spanning an even lattice N. The proof fixes a maximal even overlattice M of N that contains ¼ Σ v<sub>i</sub>, and uses the vector w = (1/312) Σ v<sub>i</sub>.</li>
+    <li><strong>Exactly two discriminant forms.</strong> The discriminant form of M is anisotropic and is tied to w by a spectral identity. With Milgram's formula and a parity congruence this leaves exactly two forms, of orders 156 and 18876. This is proved by hand and confirmed by two exhaustive computer enumerations.</li>
+    <li><strong>Gluing.</strong> For each form, M is glued to an even lattice K of rank 3 along an anti-isometry, which gives an even unimodular lattice of rank 32. Its harmonic theta series give exact linear equations, on the shells of norm 2 and 4, in the numbers of dual vectors of M of each class, norm and inner product with w.</li>
+    <li><strong>What the graph adds.</strong> Necessary conditions on the integers ⟨x, v<sub>i</sub>⟩ force many of these numbers to vanish (“pins”), and vectors that every dual lattice contains give lower bounds.</li>
+    <li><strong>All gluings on the same unknowns, and the reduction.</strong> With one gluing per form, as in the proof for 300, the form of order 156 is excluded but no exclusion of the form of order 18876 is known. The equations of every anti-isometry of one complement can be imposed on the same unknowns, as in our proof for <a href="srg288.html">(288,105,52,30)</a>. The new step, due to D. Plummer, reduces this system by the stabiliser of the class of w (of order 48 for the form of order 18876, with 192 anti-isometries in 4 orbits). With it the system becomes tractable.</li>
+    <li><strong>Certificates.</strong> Both systems have no non-negative solution. This is shown by exact rational Farkas certificates: 12,804 equations in 97 unknowns for the form of order 156, and 6,404 equations in 459 unknowns for the form of order 18876. So neither form occurs, and no graph exists.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Who did what</h2>
+  <p>As the paper states, the nonexistence of srg(232,77,36,20) is the result of the second author, D. Plummer. He imposed the equations of all anti-isometries of one complement on shared unknowns, introduced the reduction by the stabiliser of the class of w, excluded the form of order 18876, which our earlier computations had not excluded, and obtained exact infeasibility certificates for both forms, building his systems with the code deposited with our paper on 300.</p>
+  <p>The first author's contributions are: the lattice method of the proof for (300,117,60,36) and the coupling of several gluings through shared unknowns from the work on (288,105,52,30); an earlier exclusion of the form of order 156 with a single gluing (October 2026); the independent verification described below; and two improvements of it, namely machine-checked proofs of every pin that the certificates use, and a proof that the list of forms is complete by an exhaustive enumeration and a second classifier.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Blind re-derivation.</strong> The set-up and the list of forms were derived again on the first author's side before the second author's files were opened.</li>
+    <li><strong>Reproduction with separate code.</strong> Both exclusions were reproduced with a generator, a pin decider and an exact checker that share no code with the second author's; the certificates of the proof are checked in exact rational arithmetic by three separately written checkers.</li>
+    <li><strong>Pins with proofs.</strong> Every vanishing condition that the certificates use (108 for the form of order 156, 1,212 for the form of order 18876) is the refutation of an independently written CNF encoding, with a proof in LRAT format accepted by two proof checkers, cake_lpr and lrat-trim. The replay package holds 1,782 CNF and proof pairs.</li>
+    <li><strong>Controls on graphs that exist.</strong> The same generator was run on the Hoffman–Singleton graph, on two graphs srg(100,27,10,6), one of them L<sub>3</sub>(10), with all 144 anti-isometries and a stabiliser of order 72, and on the lines of AG(3,3), with their true vector counts planted: every equation holds exactly, no true type is pinned, no lower bound is violated. Planted wrong counts are detected whenever they touch a cell that enters an equation.</li>
+    <li><strong>Referee readings.</strong> Seven readings by a system of another vendor (JetBrains Junie), the first two on 11 and 13 November 2026.</li>
+    <li><strong>Replay.</strong> The replay script reaches its final message only if every certificate, proof and file passes; it was run in full by both authors (about 1 h 45 min on one core).</li>
+  </ul>
+  <p class="muted">The paper also lists what was not checked: there is one generator of the equations on the first author's side, which descends from the generator of the 300 paper; for both forms the equations of the two sides were shown to span the same rational row space. The paper is a preprint and has not been refereed by a journal.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files and how to rerun</h2>
+  <p>Everything is in one Zenodo record, <a href="https://doi.org/10.5281/zenodo.24731839">doi:10.5281/zenodo.24731839</a> (6.7 GB): the paper (31 pages), the replay package of the proof in two tar files, and the second author's files. The proof uses only the replay package. Nothing is copied to this site.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>file</th><th>content</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">Koval_Plummer_srg232_77_36_20.pdf</td><td>the paper</td></tr>
+      <tr><td class="mono">srg232_replay_2026_11_21.tar</td><td>models and certificates of the proof, the expanded models as JSON text, the lists of needed pins, the encoder, the two proof checkers with sources, a SHA-256 manifest, the replay script</td></tr>
+      <tr><td class="mono">srg232_proofs_2026_11_21.tar</td><td>the 1,782 CNF and LRAT files</td></tr>
+      <tr><td class="mono">srg232_plummer_folder_20261201.tar</td><td>D. Plummer's certificates and models of the second route, their text forms with a format specification, and the direct check of his L<sub>3</sub>(10) control</td></tr>
+    </tbody>
+  </table></div>
+  <div class="formula">tar xf srg232_replay_2026_11_21.tar &amp;&amp; tar xf srg232_proofs_2026_11_21.tar   # into one directory
+python3 -I code/replay232.py . --regen-cnf</div>
+  <p class="muted">The replay package is deposited byte for byte as both authors replayed it; its internal README still carries a line, written before the deposit, that calls it not deposited (the record's README.md explains this). The two proof checkers keep their own licences.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>A. Kovaľ and D. Plummer, <em>There is no strongly regular graph with parameters (232,77,36,20)</em>, preprint, version 1.0, Zenodo, dated 1 December 2026, public since 2 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.24731839">doi:10.5281/zenodo.24731839</a>. It builds on A. Kovaľ, <em>There is no strongly regular graph with parameters (300,117,60,36)</em>, <a href="https://doi.org/10.5281/zenodo.24056552">doi:10.5281/zenodo.24056552</a>, and <em>There is no strongly regular graph with parameters (288,105,52,30)</em>, <a href="https://doi.org/10.5281/zenodo.23263506">doi:10.5281/zenodo.23263506</a>.</p>
+  <p class="muted">As stated in the paper: the work was done with substantial assistance from AI systems, which are not authors; the authors are responsible for all content. On the first author's side, AI coding agents wrote the code, ran the computations and drafted the text under his direction, mainly sessions of Claude (Anthropic; Opus and Fable), with Codex (OpenAI) and JetBrains Junie as checkers of other vendors; Junie acted as referee. On the second author's side, the programs, computations, figures and the text of his section were produced with Claude Opus 5.5 (Anthropic) under his direction, and a separate session audited that section. Both sides used Claude models, so the two sides are independent in person and in session, not in vendor.</p>
+</section>
+
+<footer>
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint paper: <a href="https://doi.org/10.5281/zenodo.24731839">doi:10.5281/zenodo.24731839</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab201-250.html">A. E. Brouwer, v = 201–250</a> · Text CC BY 4.0</div>
+</footer>
+</div>
+</body>
+</html>
