@@ -5,18 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>An srg(288,112,36,48)</title>
 <meta name="description" content="A strongly regular graph with parameters (288,112,36,48), the first on this open row of Brouwer's table: the 64 points of 𝔽₈² and 224 cosets of a cyclic subgroup of order 12 in the affine group 2⁶:(7:6) = PrimitiveGroup(64,7), which is its full automorphism group. It has only 64 Delsarte 8-cliques, so it is not geometric and the existence of pg(7,15,3) stays open.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="preload" as="image" type="image/webp" href="img/graphs/srg288_112-dark.webp">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
 </head>
 <body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>of Brouwer's table</small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html" aria-current="page"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band has-art">
+<!-- shell:art -->
+<figure class="band-art" aria-hidden="true"><img src="img/graphs/srg288_112-dark.webp" alt="" width="760" height="760" decoding="async"></figure>
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Strongly regular graphs · new graph on an open parameter set</div>
+<h1>A strongly regular graph with parameters (288, 112, 36, 48)</h1>
+</div>
+</header>
 <div class="wrap">
-<nav class="site-nav" aria-label="Site"><a class="brand" href="index.html">Open cases of Brouwer's SRG table</a><a href="srg69.html">69</a><a href="srg85_42.html">85</a><a href="srg99_42.html">99</a><a href="srg105.html">105</a><a href="srg154.html">154</a><a href="srg162.html">162</a><a href="srg196.html">196</a><a href="srg217.html">217</a><a href="srg232.html">232 (k = 77)</a><a href="srg243_22.html">243 (k = 22)</a><a href="srg288.html">288 (k = 105)</a><a href="srg288_112.html" aria-current="page">288 (k = 112)</a><a href="srg300.html">300</a><a href="srg405.html">405</a><a href="srg442.html">442</a><a href="srg476.html">476</a><a href="srg833.html">833</a><a href="bmv.html">70 pairs</a><a href="twographs.html">Two-graphs</a><a href="uniq243_253.html">243/253</a><a href="aut_orders.html">Automorphisms</a><a href="cayley_conference.html">Cayley</a><a href="gq.html">GQ</a><a href="graphs.html">New graphs</a><a href="drg.html">DRG</a><a href="open.html">Open leads</a><a href="map.html">Map</a><a href="timeline.html">Timeline</a><a href="verify.html">Verify</a><a href="https://tonykoval.github.io/srg-database/">SRG Library</a><a href="papers.html">Papers</a><a href="about.html">About</a><a href="method.html">Method</a><a href="how.html">How we work</a></nav>
-<header class="has-art">
-  <figure class="graph-art" aria-hidden="true"><img class="art-light" src="img/graphs/srg288_112-light.webp" alt="" width="760" height="760" loading="lazy" decoding="async"><img class="art-dark" src="img/graphs/srg288_112-dark.webp" alt="" width="760" height="760" loading="lazy" decoding="async"></figure>
-  <div class="eyebrow">Strongly regular graphs · new graph on an open parameter set</div>
-  <h1>A strongly regular graph with parameters (288, 112, 36, 48)</h1>
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
   <p class="lead">On 1 November 2026 Brouwer's table marked srg(288,112,36,48) and its complement srg(288,175,110,100) with “?”: no graph was known. The row's comment is “pg(7,15,3)?”, because these are the parameters of the point graph of a hypothetical partial geometry pg(7,15,3). We construct one graph Γ, and hence its complement. Γ has 64 + 224 vertices: the points of 𝔽₈², and the 224 cosets of a cyclic subgroup of order 12 in the affine group K = 2⁶:(7:6) of order 2688, the primitive group PrimitiveGroup(64,7) of the GAP library. K is the full automorphism group and has two vertex orbits, so Γ is neither vertex-transitive nor a Cayley graph. Γ has only 64 cliques of size 8, so it is not geometric, and the existence of pg(7,15,3) remains open.</p>
   <div class="chips">
     <span class="chip ok">first graph on this row</span>
@@ -28,7 +59,23 @@
     <span class="chip ok">v1.1: a second, non-isomorphic graph</span>
   </div>
   <p class="art-cap">Background: Γ with the point 0 of 𝔽₈² in the centre, the other 63 points on the inner ring and the 224 cosets on the outer ring, along the cycles of an automorphism of order 7; drawn are the 896 edges among the 64 points and the 770 edges at the 7 cosets of one cycle (1666 of 16128 edges); <a href="tools/graph_art.py">drawn from the graph6 file</a>.</p>
-</header>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">(288,112,36,48)</dd></div>
+<div><dt>Result</dt><dd>Construction</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>2 November 2026 <span class="muted">· deposit (graph found 1 Nov 2026); v1.1 of 29 Nov 2026 cited</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.24653571">10.5281/zenodo.24653571</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>“+” since 2 Nov 2026 (ref. Koval26q, Kovaľ + AI); comment “pg(7,15,3)?” remains</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">graph6 + verifier</span><span class="chip">computer-assisted</span><span class="chip">rebuilt from the definition</span><span class="chip">two canonical-labelling programs</span><span class="chip">blind referee</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.24653571">Paper and data</a><a href="papers.html#yes-h">Cite</a><a href="verify.html#v288">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
 
 <!-- pres:m1 -->
 <section aria-labelledby="m1-h">
@@ -136,10 +183,24 @@ data/srg288_112_36_48_e576d4d44ade6646.g6: 1/1 OK</div>
   <p>Paper: A. Kovaľ, “A strongly regular graph with parameters (288,112,36,48)”, version 1.1, 29 November 2026 (dated 5 November 2026 in the PDF), 22 pages, CC-BY-4.0, <a href="https://doi.org/10.5281/zenodo.24653571">doi:10.5281/zenodo.24653571</a>; version 1.0, 2 November 2026, 14 pages, <a href="https://doi.org/10.5281/zenodo.23870797">doi:10.5281/zenodo.23870797</a> (all versions: <a href="https://doi.org/10.5281/zenodo.23870796">doi:10.5281/zenodo.23870796</a>). The deposit also holds the second, isomorphic search solution, the construction programs in Python and GAP, the standalone checker and the verification report.</p>
 </section>
 
-<footer>
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
   <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
   <div>Paper: <a href="https://doi.org/10.5281/zenodo.24653571">doi:10.5281/zenodo.24653571</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab251-300.html">A. E. Brouwer, v = 251–300</a></div>
-</footer>
 </div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 2 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
 </body>
 </html>

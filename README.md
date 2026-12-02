@@ -68,16 +68,35 @@ beyond them.
 | `results.json` | one record per public paper: parameters, type, date, DOI, method tag, verification badges, Brouwer status, page |
 | `assets/pres.css`, `assets/papers.js` | presentation blocks shared by several pages; filter, badges and BibTeX boxes of `papers.html` |
 | `about.html` | method in plain words, verification standard, use of AI, licence, how to cite |
-| `assets/site.css` | shared stylesheet (light and dark theme) |
+| `assets/site.css` | shared stylesheet: colour tokens (light and dark theme), top bar and menus, title band, key-facts box, cards, tables, footer |
+| `assets/site.js` | menu button, closing of the menus, theme switch (the pages work without it) |
+| `tools/site_shell.mjs` | writes the shared shell into every page: head links, top bar, drawing behind the title, key-facts box (from `results.json`), footer; on `index.html` also the map teaser and the latest results |
 | `data/` | graph6 files of the new graphs (first paper: one file per set; third paper: `G160.g6` … `G280b.g6`, one graph per file, hashes in `SHA256SUMS_twoorbit`; also a fourth srg(160,54,18,18) and an srg(400,171,74,72) outside the Hadamard family, found 12–13 Oct 2026, covered by versions 1.1 of 29 Nov 2026; later papers: srg217…, srg288_112… (two graphs), srg243_22… (three graphs), srg833…); `verma85/` contains Verma's 86 descendants, 10 class representatives and a root mapping; the verifier `verify_srg.py`, `README.txt`, `SHA256SUMS`; `bmv_table1.json` and `bmv_table1.csv` (Table 1 of the 70-pair paper) |
 | `tools/bmv_table1.mjs` | regenerates the two Table 1 files from the paper's LaTeX source and embeds the JSON in `bmv.html` (Node 18+, no packages) |
 | `img/graphs/` | header drawings of our public graphs (light and dark WebP), made by `tools/graph_art.py`; one-line captions in `captions.txt` and on each page |
 | `tools/graph_art.py` | draws `img/graphs/` from the graph6 files in `data/` (Python 3 with numpy, matplotlib, pillow, pynauty) |
 
+## Page shell
+
+Every page has the same top bar (grouped menus: Results, Explore, Method, Papers, About), a dark band with the page
+title, and the same footer. These parts sit between `<!-- shell:NAME -->` markers and are written by one script;
+edit the menus, the footer or the key-facts box there and run it again (Node 18+, no packages):
+
+```bash
+node tools/site_shell.mjs             # from the site root; safe to run repeatedly
+FORB=1 node tools/pres/check_site.mjs .   # tags, local links and anchors, word list
+```
+
+The script also converts a page that is still in the old form (as written by `tools/pres/build_*.mjs`), so run it
+after those. It never changes the text of a page. A new page: add it to `MENU` in the script (and to `OWN` or
+`SHARED` if it has a drawing).
+
 ## Header drawings
 
-The faint drawings behind the page headers (index, 217, 243, 288 with k = 112, 442, 833, new graphs) are made from
-the graph6 files in `data/` only, so they show published graphs and nothing else. Vertices are placed by structure
+The drawings in the title bands (index, 217, 243, 288 with k = 112, 442, 833, new graphs; the general pages share the
+drawing of srg(217,66,15,22), credited in their footer) are made from
+the graph6 files in `data/` only, so they show published graphs and nothing else. Pages about a graph that does not
+exist show a point lattice drawn in CSS instead of a graph. Vertices are placed by structure
 (orbits of an automorphism group, cycles of one automorphism, or the fibres of the construction; for 217 and 833 the
 script first checks that the construction gives the published graph). Where not every edge is drawn, the caption on
 the page says which edges are. To regenerate, from the site root:
