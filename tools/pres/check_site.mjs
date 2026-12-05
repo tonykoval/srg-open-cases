@@ -3,7 +3,7 @@ import fs from 'fs'; import path from 'path';
 const site = process.argv[2]; let files = process.argv.slice(3); if (!files.length) files = fs.readdirSync(site).filter(f => f.endsWith('.html'));
 const VOID = new Set(['meta','link','br','hr','img','input','col','source','path','circle','rect','line','ellipse','polygon','polyline','use','stop','area','base','wbr']);
 const ids = {}; const getIds = f => ids[f] ||= new Set([...fs.readFileSync(path.join(site, f), 'utf8').matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
-const FORB = /conway|\(225,|\(261,80|GQ\(4,12\)|line-matching|lane |scratchpad|C:\\|\/mnt\/|@[a-z0-9-]+\.(sk|com|org)|SITE-|docs\/|scripts\//i;
+const FORB = /conway|\(225,|\(261,80|GQ\(4,12\)|lane |scratchpad|C:\\|\/mnt\/|@[a-z0-9-]+\.(sk|com|org)|SITE-|docs\/|scripts\//i;
 let bad = 0;
 for (const f of files) {
   const s0 = fs.readFileSync(path.join(site, f), 'utf8');

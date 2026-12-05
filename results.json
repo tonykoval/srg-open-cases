@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -41,6 +41,39 @@
   "correction-published": "correction published"
  },
  "results": [
+  {
+   "id": "lm_line_matching",
+   "title": "Line-matching strongly regular graphs over GF(Q)²: uniformity, obstructions, and Cayley graphs on the Frobenius group 2⁸:3",
+   "type": "joint",
+   "kind": "theory and Cayley graphs (no row decided)",
+   "authors": [
+    "A. Kovaľ",
+    "D. Plummer"
+   ],
+   "rows": [],
+   "parameters": "LM model; graphs on (768,312,136,120) and (1024,660,428,420), both rows realised before",
+   "date": "2026-12-05",
+   "date_precision": "public since (record dated 4 Dec 2026)",
+   "doi": "10.5281/zenodo.24841496",
+   "concept_doi": "10.5281/zenodo.24841495",
+   "method_tag": "fourier-flat-sets",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "two-programs",
+    "blind-audit",
+    "two-canonicalisers"
+   ],
+   "status_current": "joint",
+   "brouwer": {
+    "mark": null,
+    "date": "2026-12-04",
+    "note": "no row decided; (768,312,136,120) and (1024,363,122,132) were already “+” (read 4 Dec 2026)"
+   },
+   "page": "lm.html",
+   "credit": "The results of Sections 3–7 and their first implementations are from A. Kovaľ’s side; the template and the prime-field case are from D. Plummer’s srg(768,312,136,120) paper, and D. Plummer’s side audited the paper blind and contributed corrections and independent computations.",
+   "summary": "An LM strongly regular graph with a non-trivial cross set is uniform, so the LM parameter sets form two arithmetic series; none with a non-trivial cross set exists over GF(64)², and the five open rows of the series up to 1300 vertices have no LM realisation. New Cayley graphs srg(768,312,136,120) on the Frobenius group 2⁸:3, one with automorphism group 2⁸:D₃₀ of order 7680."
+  },
   {
    "id": "srg232_77",
    "title": "No srg(232,77,36,20)",

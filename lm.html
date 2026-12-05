@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line-Matching Strongly Regular Graphs</title>
+<meta name="description" content="Joint paper of A. Kovaľ and D. Plummer (Zenodo, 5 December 2026): line-matching strongly regular graphs over GF(Q)^2, the template of D. Plummer's srg(768,312,136,120). A uniformity theorem gives the complete list of their parameter sets, two arithmetic series; obstructions over GF(64)^2, for Q-1 a prime power and for invariant cross sets in odd characteristic; new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with automorphism group of order 7680. No row of Brouwer's table changes status.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html" aria-current="page">Line-matching graphs<small>theory, 768 and 1024</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Strongly regular graphs · theory and new Cayley graphs · joint work with D. Plummer</div>
+<h1>Line-matching strongly regular graphs over GF(Q)<sup>2</sup>: uniformity, obstructions, and Cayley graphs on the Frobenius group 2<sup>8</sup>:3</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A joint paper of Anton Kovaľ and Dylan Plummer, version 1.1, public on Zenodo since 5 December 2026 (record dated 4 December 2026). It studies the template behind D. Plummer's construction of srg(768,312,136,120): graphs on several copies of the plane GF(Q)<sup>2</sup>, with unions of lines inside the copies and sets that are “flat” on lines between them. It proves that such a graph can be strongly regular only for two arithmetic series of parameter sets, draws obstructions from that, and gives new Cayley graphs srg(768,312,136,120) on the Frobenius group 2<sup>8</sup>:3. As the paper says, no new parameter set is realised: no row of Brouwer's table changes its status.</p>
+  <div class="chips">
+    <span class="chip">no row decided; both rows with graphs were realised before</span>
+    <span class="chip hand">uniformity and the list of parameter sets proved by hand</span>
+    <span class="chip ok">new Cayley graphs on 2<sup>8</sup>:3, |Aut| = 7680 and 3840</span>
+    <span class="chip comp">every computation by two independent implementations</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24841496">doi:10.5281/zenodo.24841496</a>
+    <span class="chip">paper, data and programs v1.1 · CC BY 4.0</span>
+    <span class="chip">preprint, not refereed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">LM model; graphs on (768,312,136,120) and (1024,660,428,420), both rows realised before</dd></div>
+<div><dt>Result</dt><dd>Joint work · theory and Cayley graphs (no row decided)</dd></div>
+<div><dt>Authors</dt><dd>A. Kovaľ, D. Plummer</dd></div>
+<div><dt>Date</dt><dd>5 December 2026 <span class="muted">· public since (record dated 4 Dec 2026)</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.24841496">10.5281/zenodo.24841496</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>no row decided; (768,312,136,120) and (1024,363,122,132) were already “+” (read 4 Dec 2026)</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">parts by hand</span><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">blind audit</span><span class="chip">two canonical-labelling programs</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.24841496">Paper and data</a><a href="papers.html#joint-h">Cite</a><a href="verify.html#vlm">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">Which line-matching graphs can be strongly regular</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Result</dt><dd>If a line-matching graph is strongly regular and one of its cross sets has a non-trivial size, then all cross sets have the same size (Theorem 3.1). Hence the complete list of parameter sets of these graphs: two arithmetic series and nothing else (Corollary 3.3). Over GF(64)<sup>2</sup> there is no such graph with a non-trivial cross set, for any number of blocks.</dd></div><div><dt>New graphs</dt><dd>Turning a seed of D. Plummer's construction by an element of order 3 of GL(2,16) gives Cayley graphs srg(768,312,136,120) on the Frobenius group 2<sup>8</sup>:3, one with automorphism group 2<sup>8</sup>:D<sub>30</sub> of order 7680, and four new Cayley graphs on C<sub>2</sub><sup>4</sup> × (C<sub>2</sub><sup>4</sup> ⋊ C<sub>3</sub>).</dd></div><div><dt>Not claimed</dt><dd>No new parameter set. The negative results are statements about the line-matching model only; they say nothing about other constructions of the open rows.</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="lm-h">
+  <div class="eyebrow">The objects</div>
+  <h2 id="lm-h">Line-matching graphs in plain words</h2>
+  <p>Take m copies (“blocks”) of the plane V = GF(Q)<sup>2</sup>, where Q is a prime power. Inside a block, two points are adjacent when their difference lies on one of n chosen lines through the origin. Between two blocks i and j, a point x is joined to a point y when y − x lies in a set D<sub>ij</sub>. The sets D<sub>ij</sub> are <em>flat</em>: their Fourier transform has absolute value Q at the non-zero points of a few “active” lines and vanishes at every other non-zero character. The <em>matching condition</em> asks that, for every line, the pairs of blocks that use it as an active line form a perfect matching of the blocks that contain it. These are the graphs of the template of D. Plummer's construction of srg(768,312,136,120) on three copies of GF(16)<sup>2</sup>, with the sizes of the cross sets allowed to vary.</p>
+  <p>Parseval's identity forces the size of a flat set to be Q·c with an integer c, and only some values of c are possible. The values c = 0, 1, Q − 1, Q are “trivial” (the empty set, a coset of a line, the complements); a non-trivial size exists exactly when Q − 1 has at least two distinct prime divisors (Lemma 2.2).</p>
+</section>
+
+<section aria-labelledby="r-h">
+  <div class="eyebrow">Results</div>
+  <h2 id="r-h">What the paper proves</h2>
+  <ul>
+    <li><strong>Spectrum (Theorem 2.4).</strong> The eigenvalues of every line-matching graph, with multiplicities. Such a graph is strongly regular if and only if the m × m matrix C of the normalised cross-set sizes has constant row sums and satisfies one quadratic matrix equation.</li>
+    <li><strong>Uniformity (Theorem 3.1).</strong> If some cross set has a non-trivial size, all cross sets have the same size.</li>
+    <li><strong>The list (Corollary 3.3).</strong> With Parseval's identity this gives every parameter set of a line-matching strongly regular graph with a non-trivial cross set: two arithmetic series, cases (A) and (B). These are the conditions D. Plummer had stated for uniform templates.</li>
+    <li><strong>Consequences (Section 4).</strong> There is no line-matching strongly regular graph with a non-trivial cross set over GF(64)<sup>2</sup>, for any number of blocks (Corollary 4.2), nor over GF(Q)<sup>2</sup> when Q − 1 is a prime power, for example Q = 32 (Corollary 4.1). The “bent” sizes (Q ± √Q)/2 occur only for Q = 16 (Corollary 4.3).</li>
+    <li><strong>Odd characteristic (Theorem 4.7).</strong> For odd Q = p<sup>e</sup>, a flat set invariant under multiplication by the scalars of GF(p) is trivial: a line or the complement of a line. For e = 1 this is weaker than D. Plummer's result for prime fields; for e ≥ 2 it covers, in the invariant case, the two smallest odd non-prime members of the series, (2500,1632,1070,1056) at Q = 25 and (2187,1120,586,560) at Q = 27, and explains why the computer searches there found nothing.</li>
+    <li><strong>Q = 16 (Proposition 5.1).</strong> Every cross set is a sum of four bent functions on the active lines with product −1. The natural generalisation of the norm seeds of D. Plummer's construction to Q = 64 does not exist (Computation 5.2).</li>
+    <li><strong>Cayley graphs on the Frobenius group (Section 7).</strong> Transporting a seed by an element of order 3 of GL(2,16) without eigenvalue 1 gives Cayley graphs on the Frobenius group 2<sup>8</sup>:3 inside D. Plummer's construction. One of them, given by an explicit matrix (Proposition 7.3), is vertex-transitive with automorphism group 2<sup>8</sup>:D<sub>30</sub> of order 7680, larger than for any published graph with these parameters (it was first found by a computer enumeration); another has an automorphism group of order 3840. Their connection sets are (768,312,136,120) partial difference sets in this non-abelian group, inequivalent to each other and to the published one, so the Frobenius group contains at least three such partial difference sets. The same transport gives four new Cayley graphs on C<sub>2</sub><sup>4</sup> × (C<sub>2</sub><sup>4</sup> ⋊ C<sub>3</sub>).</li>
+    <li><strong>Four blocks (Proposition 6.3).</strong> The three cross sets of a three-block graph srg(768,312,136,120) give a four-block srg(1024,660,428,420), a Cayley graph of the elementary abelian group of order 2<sup>10</sup>, hence a projective binary two-weight code of length 660 and dimension 10.</li>
+    <li><strong>Class counts (Computations 6.2 and 6.5).</strong> One enumeration gives at least 710 isomorphism classes of srg(768,312,136,120), and the four-block construction at least 365 classes of srg(1024,660,428,420). With the comparisons made on D. Plummer's side, at least 1797 = 715 + 57 + 999 + 26 pairwise non-isomorphic srg(768,312,136,120) are now known. These are lower bounds, not a census.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">Brouwer's table</div>
+  <h2 id="row-h">The rows of the series up to 1300 vertices</h2>
+  <p>Computation 3.4 lists the members of the two series with v ≤ 1300; they are exactly the eight rows of D. Plummer's list, and by Theorem 3.1 the list is complete. Status as given in the paper (Brouwer's table read on 4 December 2026):</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th class="num">Q</th><th class="num">blocks m</th><th class="num">c</th><th>case</th><th>parameters</th><th>status in Brouwer's table</th></tr></thead>
+    <tbody>
+      <tr><td class="num">7</td><td class="num">3</td><td class="num">4</td><td>A</td><td class="num">(147,80,46,40)</td><td>realised (complement of Brady's graph), not by an LM graph</td></tr>
+      <tr><td class="num">7</td><td class="num">4</td><td class="num">4</td><td>B</td><td class="num">(196,120,74,72)</td><td>open</td></tr>
+      <tr><td class="num">11</td><td class="num">3</td><td class="num">6</td><td>A</td><td class="num">(363,192,106,96)</td><td>open</td></tr>
+      <tr><td class="num">13</td><td class="num">3</td><td class="num">4</td><td>B</td><td class="num">(507,176,70,56)</td><td>open</td></tr>
+      <tr><td class="num">13</td><td class="num">4</td><td class="num">9</td><td>A</td><td class="num">(676,459,314,306)</td><td>open</td></tr>
+      <tr><td class="num">16</td><td class="num">3</td><td class="num">6</td><td>B</td><td class="num">(768,312,136,120)</td><td>realised (D. Plummer)</td></tr>
+      <tr><td class="num">16</td><td class="num">4</td><td class="num">10</td><td>B</td><td class="num">(1024,660,428,420)</td><td>realised (Dissett)</td></tr>
+      <tr><td class="num">19</td><td class="num">3</td><td class="num">10</td><td>A</td><td class="num">(1083,560,298,280)</td><td>open</td></tr>
+    </tbody>
+  </table></div>
+  <p>For the five open rows Q is prime, and for a prime field every flat set is trivial (Lemma 4.10, which is D. Plummer's Proposition 8.1). So these rows and their complements have <em>no line-matching realisation</em>; the paper stresses that this says nothing about other constructions, and the five rows stay open. The two rows over GF(16) were realised before, by D. Plummer and by Dissett. The paper therefore realises and excludes no parameter set; this site's <a href="map.html">map</a> is unchanged.</p>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Who did what</h2>
+  <p>As the paper states: the results of Sections 3 to 7 and their first implementations are from the first author's side (A. Kovaľ). The template and the prime-field case (Lemma 4.10) are from the second author's paper on srg(768,312,136,120), D. Plummer, <a href="https://github.com/dylan-plummer/srg768">github.com/dylan-plummer/srg768</a>. The second author's side audited version 0.1 blind and contributed the corrections listed in the paper, the example showing that the quotient-matrix conditions alone do not force uniformity, the converse remark after Theorem 3.1, the solver-free proof of Computation 5.2(1), the enumeration with non-uniform C, the recount of the 3072 seeds, the second implementations at Q = 25, 27 and 49, the rebuild of the graph with |Aut| = 7680 from its matrix, and the comparison with the 999 + 26 classes of his construction and with the 57 earlier classes of the first author's side.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Two implementations.</strong> Every computational claim is checked by two independent implementations; Table 1 of the paper names the second check for each (a deposited program or a theorem).</li>
+    <li><strong>Graphs.</strong> All 1211 graphs of the package are checked to be strongly regular by two independent programs; isomorphism classes by pynauty certificates and by Traces canonical forms. The 783 enumerated graphs and the 57 earlier classes were re-examined on the second author's side with an exact check and bliss of their own: the same classes and the same automorphism group orders.</li>
+    <li><strong>Three blind audits.</strong> Version 0.1 was audited blind twice on the second author's side; no error affecting a result was found. Version 1.0 was audited a third time, from a statements-only copy, by a system of a different model family, which read no proof, program or earlier audit; it confirmed every result, narrowed the conclusion drawn from one example, and supplied a solver-free proof of Computation 5.2(1). Version 1.1 applies these points.</li>
+    <li><strong>Limits.</strong> The INFEASIBLE verdicts that are not backed by a proof in the text are solver verdicts without proof certificates. The comparisons behind the count 1797 beyond the 26 public graphs of D. Plummer's repository, the census on 1024 vertices and one reduction were outside the three audits. The literature search used the open web, arXiv and zbMATH Open, not MathSciNet; it found the new results nowhere, which is absence with limited tools, not proof of novelty.</li>
+  </ul>
+  <p class="muted">The paper is a preprint and has not been refereed by a journal.</p>
+</section>
+
+<section aria-labelledby="q-h">
+  <div class="eyebrow">Open</div>
+  <h2 id="q-h">Questions the paper leaves open (Section 10)</h2>
+  <ul>
+    <li><strong>Question 10.1.</strong> Do flat sets with c = 16 exist in GF(25)<sup>2</sup>, or with c = 14 in GF(27)<sup>2</sup> (necessarily not invariant under the scalars of GF(p))? This is D. Plummer's Question 8.3; a positive answer would give srg(2500,1632,1070,1056) and srg(2187,1120,586,560) only if the matching condition can also be met.</li>
+    <li><strong>Question 10.2.</strong> Are all flat sets in characteristic 2 with non-trivial size bent? At Q = 256 this would exclude c = 171 and with it the line-matching row (262144,174933,116792,116622).</li>
+    <li><strong>Question 10.3.</strong> How many inequivalent (768,312,136,120) partial difference sets does the Frobenius group 2<sup>8</sup>:3 contain?</li>
+  </ul>
+  <p>The questions are also on <a href="open.html#lm">Open leads</a>.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files and how to rerun</h2>
+  <p>Everything is in one Zenodo record, <a href="https://doi.org/10.5281/zenodo.24841496">doi:10.5281/zenodo.24841496</a>: the paper (<span class="mono">Koval_Plummer_line_matching_srg_v1.1.pdf</span>, 21 pages), the package <span class="mono">lm_line_matching_v1.1.zip</span> (about 39 MB), its <span class="mono">README.md</span> and <span class="mono">SHA256SUMS</span>. Nothing is copied to this site. The graphs of D. Plummer's repository are not redistributed in the package.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>path in the package</th><th>content</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">paper/</td><td>the paper and its LaTeX source</td></tr>
+      <tr><td class="mono">data/srg768_312_136_120_aut7680.g6</td><td>the graph with |Aut| = 7680, a Cayley graph on 2<sup>8</sup>:3 (Proposition 7.3, Computation 7.5), with its connection set in the Frobenius group</td></tr>
+      <tr><td class="mono">data/srg768_312_136_120_frobenius_aut3840.g6</td><td>the second Cayley graph on 2<sup>8</sup>:3, |Aut| = 3840 (Construction 7.1)</td></tr>
+      <tr><td class="mono">data/srg768_312_136_120_G1_cayley_*.g6</td><td>the four new Cayley graphs on C<sub>2</sub><sup>4</sup> × (C<sub>2</sub><sup>4</sup> ⋊ C<sub>3</sub>) (Computation 7.4)</td></tr>
+      <tr><td class="mono">data/srg768_312_136_120_shape17_enum.g6</td><td>783 graphs of one enumeration, 710 classes (Computation 6.2), and the 57 earlier classes in a second file, with class tables</td></tr>
+      <tr><td class="mono">data/srg1024_660_428_420_*.g6</td><td>the graph of Proposition 6.3 (|Aut| = 5120) and 364 four-block graphs of a time-limited enumeration, 365 classes in all (Computation 6.5)</td></tr>
+      <tr><td class="mono">data/mm12_truth_tables.tsv</td><td>the twelve Maiorana–McFarland bent functions on GF(64) of Computation 5.2(3)</td></tr>
+      <tr><td class="mono">code/, logs/</td><td>the programs of the second implementation (Python 3) with the logs of their runs, and the quick-check script</td></tr>
+    </tbody>
+  </table></div>
+  <p>From the package README (about 12 minutes on one core; the last line is <span class="mono">QUICK CHECKS PASS</span>):</p>
+  <div class="formula">bash code/run_quick_checks.sh</div>
+  <p class="muted">The quick checks verify the SHA-256 sums, the strong regularity of all 1211 graphs, the partial difference set of the graph with |Aut| = 7680, the list of parameter sets up to 1300 vertices and the bent-function counts at Q = 64. They need Python 3 with NumPy; other programs of the package need pynauty, nauty/Traces or OR-Tools (listed in the README). Paper, data and programs: CC BY 4.0.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>A. Kovaľ and D. Plummer, <em>Line-matching strongly regular graphs over GF(Q)<sup>2</sup>: uniformity, obstructions, and Cayley graphs on the Frobenius group 2<sup>8</sup>:3</em>, preprint, version 1.1, Zenodo, dated 4 December 2026, public since 5 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.24841496">doi:10.5281/zenodo.24841496</a> (all versions: <a href="https://doi.org/10.5281/zenodo.24841495">doi:10.5281/zenodo.24841495</a>).</p>
+  <div class="formula">@misc{koval2026linematching,
+  author    = {Kova{\v{l}}, Anton and Plummer, Dylan},
+  title     = {Line-matching strongly regular graphs over {GF}$(Q)^2$: uniformity,
+               obstructions, and {C}ayley graphs on the {F}robenius group $2^8{:}3$},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.1},
+  doi       = {10.5281/zenodo.24841496},
+  url       = {https://doi.org/10.5281/zenodo.24841496},
+  note      = {Preprint, version 1.1}
+}</div>
+  <p class="muted">As stated in the paper: the work was done with substantial assistance from AI systems, which are not authors; the authors have verified and take responsibility for all content. On the first author's side, sessions of Claude Opus and Claude Fable (Anthropic), under A. Kovaľ's direction, wrote and ran the search engine and the enumerations, derived the parameter formula, found the four-block construction, the Cayley graphs on 2<sup>8</sup>:3 and the group of the graph with |Aut| = 7680, proved Theorems 3.1 and 4.7, wrote the second implementations, made the literature check and wrote the first draft; further sessions checked and applied the audits and prepared the deposit. On the second author's side, sessions of Claude Opus 5.5 (Anthropic), under D. Plummer's direction, made the two blind audits and the census check, and GPT-6.2 Astra (OpenAI) made the third audit from a statements-only copy. The first two audits are independent in person, session and code, not in model family; the third is independent in model family as well.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint paper: <a href="https://doi.org/10.5281/zenodo.24841496">doi:10.5281/zenodo.24841496</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab751-800.html">A. E. Brouwer, v = 751–800</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 5 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

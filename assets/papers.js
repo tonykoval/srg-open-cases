@@ -61,7 +61,7 @@
   }
   function tex(s) {
     return s.replace(/ľ/g, "{\\v{l}}").replace(/–/g, '--').replace(/Γ/g, '$\\Gamma$').replace(/[₀-₉]/g, function (ch) { return '$_' + (ch.charCodeAt(0) - 0x2080) + '$'; })
-      .replace(/⁴/g, '$^4$').replace(/×/g, '$\\times$').replace(/&/g, '\\&');
+      .replace(/⁴/g, '$^4$').replace(/\^(\d+)/g, '$^{$1}$').replace(/×/g, '$\\times$').replace(/&/g, '\\&');
   }
   function bibtex(c) {
     var title = text(c.querySelector('.t')), au = field(c, 'Authors').replace(/\s+and\s+/g, ' and ');
@@ -95,7 +95,7 @@
   /* ---- verification badges and verify links from results.json ---- */
   var CLS = { 'hand-proof': 'hand', 'hand-proof-part': 'hand', 'computer-assisted': 'comp', 'lean': 'ok', 'farkas': 'ok', 'lrat': 'ok', 'checked-unsat-proofs': 'ok', 'graph6-verifier': 'ok' };
   var VER = { srg217: 'v217', srg833: 'v833', srg288_112: 'v288', newgraphs9: 'v9', twoorbit4: 'v4', multiorbit5: 'v5', srg300_117: 'v300', srg232_77: 'v232', bmv70: 'vbmv', srg154: 'v154', srg288_105: 'v288n', srg476: 'v476', srg196: 'v196',
-    srg69: 'vrest', srg99_42: 'vrest', srg105: 'vrest', srg162: 'vrest', srg405: 'vrest', uniq243_253: 'vu243', twographs126_176: 'vutg', srg442: 'v442', drg_frame_test: 'vdrg', gq65: 'vgq', cayley_conference: 'vcay', aut_orders: 'vaut' };
+    srg69: 'vrest', srg99_42: 'vrest', srg105: 'vrest', srg162: 'vrest', srg405: 'vrest', uniq243_253: 'vu243', twographs126_176: 'vutg', srg442: 'v442', lm_line_matching: 'vlm', drg_frame_test: 'vdrg', gq65: 'vgq', cayley_conference: 'vcay', aut_orders: 'vaut' };
   fetch('results.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (J) {
     if (!J) return;
     cards.forEach(function (c) {
