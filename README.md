@@ -11,6 +11,10 @@ automorphisms, joint work and the open questions our papers state:
 - **No graph exists, joint work**: srg(232,77,36,20), and hence srg(232,154,96,114): A. Kovaľ and D. Plummer,
   public since 2 December 2026 (doi:10.5281/zenodo.24731839); the paper states that the nonexistence is the result
   of D. Plummer (page `srg232.html`).
+- **No graph exists, joint work**: srg(225,96,51,33) and srg(261,84,39,21), hence also (225,128,64,84),
+  (261,176,112,132) and no partial geometry pg(8,21,6): A. Kovaľ and D. Plummer, published 7 December 2026
+  (doi:10.5281/zenodo.24905903); the paper states that the nonexistence for 225 is the result of D. Plummer, and the
+  exclusions for 261 were found independently on both sides (page `srg225_261.html`).
 - **Related joint results**: distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test
   (D. Plummer and A. Kovaľ, public note, https://github.com/dylan-plummer/2-adic-frame-test; page `drg.html`).
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
@@ -67,6 +71,7 @@ beyond them.
 | `srg217.html`, `srg243_22.html`, `srg288_112.html`, `srg833.html` | one page per later construction paper |
 | `srg442.html` | the joint census with D. Plummer on 442 points |
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
+| `srg232.html`, `srg225_261.html` | the two joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21) |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
 | `open.html` | open leads: every question our public papers state as open, with paper and section |
@@ -170,6 +175,7 @@ sets of the full archive that are not copied here.
 | Generalized quadrangles excluded by two discriminant conditions | [10.5281/zenodo.24658670](https://doi.org/10.5281/zenodo.24658670) |
 | D. Plummer and A. Kovaľ, Strongly regular graphs on 442 points from line pieces in two conference two-graphs | [10.5281/zenodo.24480463](https://doi.org/10.5281/zenodo.24480463) |
 | A. Kovaľ and D. Plummer, There is no strongly regular graph with parameters (232,77,36,20) | [10.5281/zenodo.24731839](https://doi.org/10.5281/zenodo.24731839) |
+| A. Kovaľ and D. Plummer, There are no strongly regular graphs with parameters (225,96,51,33) and (261,84,39,21) | [10.5281/zenodo.24905903](https://doi.org/10.5281/zenodo.24905903) |
 | D. Plummer and A. Kovaľ, Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test (note) | [github.com/dylan-plummer/2-adic-frame-test](https://github.com/dylan-plummer/2-adic-frame-test) |
 | D. Plummer and A. Kovaľ, New strongly regular graphs of negative Latin square type NL_13(36) | [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712) |
 | A. Kovaľ and D. Plummer, Line-matching strongly regular graphs over GF(Q)^2: uniformity, obstructions, and Cayley graphs on the Frobenius group 2^8:3 | [10.5281/zenodo.24841496](https://doi.org/10.5281/zenodo.24841496) |

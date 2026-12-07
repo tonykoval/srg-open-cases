@@ -38,6 +38,12 @@ add({ id: 'srg232_77', title: 'No srg(232,77,36,20)', type: 'joint', kind: 'none
   status_current: 'joint', map_status: 'joint', brouwer: { mark: '?', date: '2026-12-02', note: '“?” at deposit; reported to A. E. Brouwer on 2 Dec 2026' }, page: 'srg232.html', flagship: true,
   credit: 'The paper states that the nonexistence is the result of D. Plummer: the step that decides the row, a reduction of the coupled equations of all gluings by a stabiliser, is his.',
   summary: 'Two discriminant forms by hand; the theta-series equations of all gluings are coupled and reduced by the stabiliser of the class of the vertex sum; both systems are infeasible by exact Farkas certificates, and every vanishing condition has an LRAT proof accepted by two checkers.' });
+add({ id: 'srg225_261', title: 'No srg(225,96,51,33) and no srg(261,84,39,21)', type: 'joint', kind: 'nonexistence', authors: [K, 'D. Plummer'], rows: [[225,96,51,33],[261,84,39,21]], parameters: 'srg(225,96,51,33) and srg(261,84,39,21)',
+  date: '2026-12-07', date_precision: 'published (record dated 6 Dec 2026)', doi: Z(24905903), concept_doi: null, method_tag: 'lattice-theta-series',
+  badges: ['computer-assisted','hand-proof-part','farkas','lrat','two-checkers','blind-rederivation','same-model-control','both-authors-independent-programs','replayed-by-both-authors','blind-referee'],
+  status_current: 'joint', map_status: 'joint', brouwer: { mark: '?', date: '2026-12-07', note: '“?” at deposit; report to A. E. Brouwer pending' }, page: 'srg225_261.html', flagship: true,
+  credit: 'The paper states that the nonexistence of srg(225,96,51,33) is the result of D. Plummer, through his change of representation A + 3I + cJ with odd c > 1; for srg(261,84,39,21) the exclusions were found independently on both sides (D. Plummer all eight forms, with the translation relations; A. Kovaľ seven of eight forms in the original representation), and the paper gives both.',
+  summary: 'Eight discriminant forms for each parameter set by hand; with the change of representation A + 3I + cJ (odd c > 1, form determined through a Witt-class argument) and, for 261, translations by the vertex vectors, every theta-series system is infeasible by exact Farkas certificates, and every vanishing condition beyond elementary inequalities has an LRAT proof accepted by two checkers. Hence also no partial geometry pg(8,21,6).' });
 // ---- the uniform condition
 add({ id: 'bmv70', title: '70 open pairs excluded by one lattice condition', type: 'nonexistence', authors: [K], rows: bmv, parameters: '70 complementary pairs, v = 96 … 1288',
   date: '2026-10-10', date_precision: 'paper date (v1.1 deposited 11 Oct 2026; v1.2 of 22 Nov 2026)', doi: Z(24449397), concept_doi: Z(23275432), other_dois: { 'v1.1': Z(23281359) }, method_tag: 'lattice-discriminant-form',
@@ -119,7 +125,7 @@ const badgeLabels = {
   'ai-referee': 'referee session, own code', 'same-model-control': 'controls on graphs that exist', 'graph6-verifier': 'graph6 + verifier', 'second-build': 'rebuilt from the definition', 'two-canonicalisers': 'two canonical-labelling programs',
   'standalone-checker': 'standalone checker', 'replayed-by-both-authors': 'replayed by both authors', 'two-sides-independent-programs': 'independent programs on two sides', 'both-authors-independent-programs': 'computed independently by both authors',
   'blind-recount': 'blind recount', 'two-or-three-methods': 'two or three methods per group', 'correction-published': 'correction published' };
-const out = { title: 'Public results of the programme on open cases of Brouwer’s table of strongly regular graphs', updated: '2026-12-05',
+const out = { title: 'Public results of the programme on open cases of Brouwer’s table of strongly regular graphs', updated: '2026-12-07',
   note: 'One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.',
   types: ['construction', 'nonexistence', 'classification', 'joint', 'restriction'], badge_labels: badgeLabels, results: R };
 fs.writeFileSync(site + '/results.json', JSON.stringify(out, null, 1).replace(/\[\n\s+(\d+),\n\s+(\d+),\n\s+(-?\d+),\n\s+(\d+)\n\s+\]/g, '[$1,$2,$3,$4]') + '\n');

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>No srg(225,96,51,33) and no srg(261,84,39,21)</title>
+<meta name="description" content="Joint paper of A. Kovaľ and D. Plummer: there are no strongly regular graphs with parameters (225,96,51,33) and (261,84,39,21), hence none with (225,128,64,84) and (261,176,112,132), and no partial geometry pg(8,21,6): eight discriminant forms for each set, a change of representation A + 3I + cJ with odd c, translations by vertex vectors, exact Farkas certificates and LRAT-checked vanishing conditions.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html" aria-current="page"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Strongly regular graphs · nonexistence · joint work with D. Plummer</div>
+<h1>There are no strongly regular graphs with parameters (225,96,51,33) and (261,84,39,21)</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">The parameter sets (225,96,51,33) and (261,84,39,21), both with smallest eigenvalue −3, were marked “?” in Brouwer's table. The joint paper of Anton Kovaľ and Dylan Plummer shows that no graph exists for either of them, and hence none with the complementary parameters (225,128,64,84) and (261,176,112,132); in particular there is no partial geometry pg(8,21,6). No symmetry of the graph is assumed. The proof follows the lattice method of our proofs for <a href="srg300.html">(300,117,60,36)</a> and <a href="srg232.html">(232,77,36,20)</a>, with two new ingredients due to D. Plummer. The nonexistence for 225 vertices is his result; for 261 vertices the exclusions were found independently on both sides, and the paper gives both.</p>
+  <div class="chips">
+    <span class="chip kill">no srg(225,96,51,33) and no srg(225,128,64,84)</span>
+    <span class="chip kill">no srg(261,84,39,21) and no srg(261,176,112,132); no pg(8,21,6)</span>
+    <span class="chip">joint with D. Plummer; the result for 225 is his, as the paper states; for 261 found independently on both sides</span>
+    <span class="chip comp">computer-assisted</span>
+    <span class="chip hand">eight discriminant forms for each set, by hand</span>
+    <span class="chip ok">exact Farkas certificates; LRAT proofs, two checkers</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.24905903">doi:10.5281/zenodo.24905903</a>
+    <span class="chip">preprint, version 1.0, published 7 Dec 2026 · CC BY 4.0</span>
+    <!-- TODO: set the date of the report to A. E. Brouwer here, in results.json (tools/pres/build_results.mjs), index.html, papers.html and timeline.html once it is sent. -->
+    <span class="chip">Brouwer's table: “?” when the paper was deposited; report to A. E. Brouwer pending</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-no" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">srg(225,96,51,33) and srg(261,84,39,21)</dd></div>
+<div><dt>Result</dt><dd>Joint work · nonexistence</dd></div>
+<div><dt>Authors</dt><dd>A. Kovaľ, D. Plummer</dd></div>
+<div><dt>Date</dt><dd>7 December 2026 <span class="muted">· published (record dated 6 Dec 2026)</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.24905903">10.5281/zenodo.24905903</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>“?” at deposit; report to A. E. Brouwer pending</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">computer-assisted</span><span class="chip">parts by hand</span><span class="chip">exact Farkas certificates</span><span class="chip">LRAT proofs</span><span class="chip">two proof checkers</span><span class="chip">blind re-derivation</span><span class="chip">controls on graphs that exist</span><span class="chip">computed independently by both authors</span><span class="chip">replayed by both authors</span><span class="chip">blind referee</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.24905903">Paper and data</a><a href="papers.html#no-h">Cite</a><a href="verify.html#v225">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">Why no graph with these parameters exists</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Result</dt><dd>No strongly regular graph has parameters (225,96,51,33), (225,128,64,84), (261,84,39,21) or (261,176,112,132), and there is no partial geometry pg(8,21,6). Joint paper of A. Kovaľ and D. Plummer; the paper states that the nonexistence for 225 vertices is the result of D. Plummer, and that the exclusions for 261 vertices were found independently by both authors.</dd></div><div><dt>Idea</dt><dd>As for 300 and 232 vertices, the graph would give a lattice, and only eight kinds of lattice are possible for each parameter set. The earlier equations exclude only some of them. D. Plummer's change of representation, A + 3I + cJ with odd c &gt; 1, and for 261 vertices the translations by the vertex vectors, close the remaining cases.</dd></div><div><dt>Check</dt><dd>Exact rational Farkas certificates for every case, and machine-checked LRAT proofs, accepted by two checkers, for the vanishing conditions they use: <a href="verify.html#v225">verify it yourself</a>.</dd></div></dl></div>
+    <figure><div class="fig"><svg viewBox="0 0 960 96" role="img" aria-label="Proof flow: the graph gives a lattice from A + 3I + J, of rank 25 for 225 vertices and 30 for 261 vertices; exactly eight discriminant forms are possible for each parameter set; the change of representation A + 3I + cJ with odd c, due to D. Plummer, determines the form in every representation; theta-series equations of gluings to even unimodular lattices, with translation relations for 261, follow; exact Farkas certificates with LRAT proofs show every system is infeasible; so no graph exists."><rect class="bx" x="8.0" y="12" width="119.4" height="72" rx="8"/><text x="67.7" y="44" text-anchor="middle">Graph</text><text class="s" x="67.7" y="62" text-anchor="middle">225 or 261 vertices</text><path class="ln" d="M129.4 48h9"/><path class="ah" d="M144.4 48l-7 -4v8z"/><rect class="bh" x="145.4" y="12" width="119.4" height="72" rx="8"/><text x="205.1" y="36" text-anchor="middle">Lattice</text><text class="s" x="205.1" y="54" text-anchor="middle">A + 3I + J</text><text class="s" x="205.1" y="70" text-anchor="middle">rank 25 or 30</text><path class="ln" d="M266.9 48h9"/><path class="ah" d="M281.9 48l-7 -4v8z"/><rect class="bh" x="282.9" y="12" width="119.4" height="72" rx="8"/><text x="342.6" y="36" text-anchor="middle">8 forms</text><text class="s" x="342.6" y="54" text-anchor="middle">for each set,</text><text class="s" x="342.6" y="70" text-anchor="middle">found by hand</text><path class="ln" d="M404.3 48h9"/><path class="ah" d="M419.3 48l-7 -4v8z"/><rect class="bo" x="420.3" y="12" width="119.4" height="72" rx="8"/><text x="480.0" y="36" text-anchor="middle">A + 3I + cJ</text><text class="s" x="480.0" y="54" text-anchor="middle">odd c, Witt class;</text><text class="s" x="480.0" y="70" text-anchor="middle">(D. Plummer)</text><path class="ln" d="M541.7 48h9"/><path class="ah" d="M556.7 48l-7 -4v8z"/><rect class="bc" x="557.7" y="12" width="119.4" height="72" rx="8"/><text x="617.4" y="36" text-anchor="middle">Equations</text><text class="s" x="617.4" y="54" text-anchor="middle">theta series; for 261</text><text class="s" x="617.4" y="70" text-anchor="middle">also translations</text><path class="ln" d="M679.1 48h9"/><path class="ah" d="M694.1 48l-7 -4v8z"/><rect class="bk" x="695.1" y="12" width="119.4" height="72" rx="8"/><text x="754.9" y="36" text-anchor="middle">Infeasible</text><text class="s" x="754.9" y="54" text-anchor="middle">Farkas certificates,</text><text class="s" x="754.9" y="70" text-anchor="middle">LRAT proofs</text><path class="ln" d="M816.6 48h9"/><path class="ah" d="M831.6 48l-7 -4v8z"/><rect class="bx" x="832.6" y="12" width="119.4" height="72" rx="8"/><text x="892.3" y="36" text-anchor="middle">No graph</text><text class="s" x="892.3" y="54" text-anchor="middle">all 8 + 8 forms</text><text class="s" x="892.3" y="70" text-anchor="middle">excluded</text></svg></div><figcaption>Teal steps are proved by hand, amber steps are exact computation; the green step is the change of representation due to D. Plummer. For 261 vertices the paper also gives a second proof of seven of the eight forms in the original representation (see below).</figcaption></figure>
+  </div>
+</section>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">The rows</div>
+  <h2 id="row-h">What was known</h2>
+  <p>Both parameter sets have restricted eigenvalues r = 21 and s = −3; the multiplicities are 24 and 200 for (225,96,51,33) and 29 and 231 for (261,84,39,21). Both satisfy the integrality conditions, the absolute bound (225 ≤ 324 and 261 ≤ 464) and both Krein conditions. In Brouwer's table both rows were marked “?”, and the row of the complement (261,176,112,132) carries the comment “pg(8,21,6)?”: the point graph of a partial geometry pg(8,21,6) would be a strongly regular graph with these parameters. Since μ is neither 6 nor 9, neither set is of Latin-square or Steiner type; by Neumaier's theorem only finitely many such sets with smallest eigenvalue −3 can be realised, and each needs its own decision. With v ≤ 276 both lie outside the table of Koolen and Gebremichel. Nelson and Swartz (<a href="https://arxiv.org/abs/2507.23039">arXiv:2507.23039</a>, Appendices A and B) show that no group has a regular partial difference set with either parameter set, so no such graph would be a Cayley graph. Neither set is among the <a href="bmv.html">70 pairs</a> that fail the condition on the discriminant form alone. These rows are different from (261,64,14,16), on which we <a href="graphs.html#three-h">constructed graphs</a> in October 2026.</p>
+</section>
+
+<section aria-labelledby="m-h">
+  <div class="eyebrow">Method</div>
+  <h2 id="m-h">The proofs in six steps</h2>
+  <ol>
+    <li><strong>Vertex lattice.</strong> For a hypothetical graph with adjacency matrix A, the vertex vectors of the positive semidefinite matrix A + 3I + J span an even lattice, of rank 25 for 225 vertices and 30 for 261 vertices.</li>
+    <li><strong>Eight discriminant forms each.</strong> The discriminant form of a maximal even overlattice M is anisotropic and annihilated by 24; with Milgram's formula this leaves exactly eight forms for each parameter set. This is proved by hand and confirmed by three computer routes.</li>
+    <li><strong>Gluing and the earlier equations.</strong> Gluing M to a second even lattice along an anti-isometry gives an even unimodular lattice, whose harmonic theta series give linear equations in the numbers of dual vectors of M of each class, norm and inner product with a multiple of the vertex sum; necessary conditions on the integers ⟨x, v<sub>i</sub>⟩ force many of these numbers to vanish (“pins”). In this representation the equations of the earlier proofs exclude four of the eight forms for 225 vertices (determinants 6, 24, 36 and 72); for the other four the finite systems that were tried have exact non-negative solutions. For 261 vertices one form, of determinant 72, has no even unimodular host of rank 32.</li>
+    <li><strong>Change of representation (D. Plummer).</strong> For odd c &gt; 1 the matrix A + 3I + cJ has the same kernel, so its vertex lattice is the same module with another even form. The discriminant form in the representation c is determined by the form at c = 1 through a Witt-class argument, so each of the eight cases can be attacked in any representation c, where the form, the pins and the forced vectors are different. With it, and the equations of the 300 proof, all eight forms for 225 vertices are excluded.</li>
+    <li><strong>Translation relations (D. Plummer).</strong> For 261 vertices the counts are refined by the inner product with a vertex; the translations x ↦ x − v<sub>i</sub> by the vertex vectors then give linear relations between the refined counts. With the change of representation, the translation relations and theta relations whose pole involves a vertex vector, all eight forms for 261 vertices are excluded, the form of determinant 72 in the representation c = 3 with a host of rank 40.</li>
+    <li><strong>A second route for 261 vertices.</strong> Independently, theta relations with poles at the vertex vectors exclude seven of the eight forms in the original representation, with one gluing and without any vanishing condition from a search (the vertex-pole method of the first author).</li>
+  </ol>
+  <p>Every exclusion is an exact rational Farkas certificate: a combination of the equations that gives a contradiction. Every vanishing condition that a certificate of the proofs needs beyond elementary inequalities is backed by a refutation proof in LRAT format accepted by two proof checkers.</p>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Who did what</h2>
+  <p>As the paper states, the nonexistence of srg(225,96,51,33) is the result of the second author, D. Plummer. He introduced the change of representation A + 3I + cJ, with the lemma that determines the form at c from the form at c = 1, and with it excluded every form for 225 vertices, including two for which no exclusion in the original representation is known to the authors. For srg(261,84,39,21) the exclusions were found independently on both sides, in mid-November 2026: D. Plummer added the translation relations and excluded all eight forms, including the form of determinant 72; A. Kovaľ excluded seven of the eight forms by the vertex-pole method in the original representation. The paper gives both.</p>
+  <p>The first author's contributions are: the lattice method of the proof for (300,117,60,36) and the practice of imposing the equations of several gluings on shared unknowns from the work on (288,105,52,30); the lists of the eight forms of each set, with proofs of completeness by hand and by three computer routes; the exclusion of four forms for 225 vertices in the original representation; the vertex-pole method; the verification of D. Plummer's material without running any of his code; machine-checked proofs of every pin that the certificates of the proofs use; and the replay package and the companion archive.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Sealed derivations.</strong> On the first author's side the set-up and the lists of forms were derived before the second author's material was opened, and his two ingredients were derived again there.</li>
+    <li><strong>Certificates checked exactly.</strong> All of the second author's certificates were checked in exact rational arithmetic with the first author's checker and with a separately written checker that reads text copies. Further certificates were computed on the first author's side: eight for 225 vertices and eight for 261 vertices.</li>
+    <li><strong>Pins with proofs.</strong> Every pin that the certificates of the proofs use, and that is not an elementary inequality, has a refutation in LRAT format accepted by two proof checkers, cake_lpr and lrat-trim; part of these come from a second, separately written encoder. The second author's material contained solver verdicts without proofs.</li>
+    <li><strong>Controls on graphs that exist.</strong> The change of representation was compared exactly with the true lattices of existing graphs, and the relation rows were tested with the planted true counts of existing graphs.</li>
+    <li><strong>Replay.</strong> The replay package was run in full by both authors; on 6 December 2026 it ended with <span class="mono">REPLAY PASS</span>, and the checker of the companion archive with <span class="mono">CHECK PASS</span>, both LRAT checkers accepting all 1782 proofs of that archive.</li>
+    <li><strong>Readings.</strong> Two blind readings, on 6 December 2026, by an AI system of another vendor (JetBrains Junie).</li>
+  </ul>
+  <p class="muted">The proofs are computer-assisted. The paper is a preprint and has not been refereed by a human reader. It also lists what was regenerated from the files and what was checked as stored.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files and how to rerun</h2>
+  <p>Everything is in one Zenodo record, <a href="https://doi.org/10.5281/zenodo.24905903">doi:10.5281/zenodo.24905903</a>: the paper, the first author's two archives, and the second author's own deposit. Nothing is copied to this site.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>file</th><th>content</th></tr></thead>
+    <tbody>
+      <tr><td>the paper (PDF)</td><td>the joint paper, version 1.0</td></tr>
+      <tr><td class="mono">srg225_261_replay_2026_12_06.tar</td><td>the replay package (3.2 GB, 1792 members): the first author's certificates in the original representation with their models, 861 formulas and proofs, the encoder, the two LRAT checkers with sources and the replay program <span class="mono">code/replay.py</span>; a SHA-256 manifest</td></tr>
+      <tr><td class="mono">srg225_261_first_author_cgt1.tar</td><td>the companion archive (17.9 GB, 3696 members): the other certificates of the first author in text form, the 1782 formulas and LRAT proofs of the needed pins, text copies of three certificates of the second author, and the checkers <span class="mono">check_cgt1.py</span> and <span class="mono">check_transports.py</span>; a SHA-256 manifest</td></tr>
+      <tr><td>the second author's deposit</td><td>D. Plummer's certificates and models, version 0.9.1, unchanged, in his own archive in the same record</td></tr>
+    </tbody>
+  </table></div>
+  <div class="formula">python3 -I code/replay.py .            # in the unpacked replay package
+python3 -I code/check_cgt1.py .        # in the unpacked companion archive
+python3 -I code/check_transports.py .  # in the unpacked companion archive</div>
+  <p class="muted">The programs are Python sources that use only the standard library (Python 3.8 or later); the data are JSON or TSV text, formulas in DIMACS CNF and proofs in LRAT text format; the archives contain no Python pickle. The two proof checkers keep their own licences.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>A. Kovaľ and D. Plummer, <em>There are no strongly regular graphs with parameters (225,96,51,33) and (261,84,39,21)</em>, preprint, version 1.0, Zenodo, record dated 6 December 2026, published 7 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.24905903">doi:10.5281/zenodo.24905903</a>. It builds on A. Kovaľ, <em>There is no strongly regular graph with parameters (300,117,60,36)</em>, <a href="https://doi.org/10.5281/zenodo.24056552">doi:10.5281/zenodo.24056552</a>, and A. Kovaľ and D. Plummer, <em>There is no strongly regular graph with parameters (232,77,36,20)</em>, <a href="https://doi.org/10.5281/zenodo.24731839">doi:10.5281/zenodo.24731839</a>.</p>
+  <p class="muted">As stated in the paper: the work was done with substantial assistance from AI systems, which are not authors; the authors are responsible for all content. On the first author's side, AI coding agents wrote the code, ran the computations and wrote text under his direction, mainly sessions of Claude (Anthropic; Opus and Fable), with Codex (OpenAI) and JetBrains Junie as checkers of other vendors; Junie also read the paper as referee. On the second author's side, the programs, the computations and the text of his sections were produced in collaboration with Claude Opus 5.5 (Anthropic) under his direction. Both sides used Claude models, so the two sides are independent in person and in session, not in vendor, except for the work and checks by systems of other vendors.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint paper: <a href="https://doi.org/10.5281/zenodo.24905903">doi:10.5281/zenodo.24905903</a> · Parameter tables: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab201-250.html">A. E. Brouwer, v = 201–250</a> and <a href="https://aeb.win.tue.nl/graphs/srg/srgtab251-300.html">v = 251–300</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 7 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>
