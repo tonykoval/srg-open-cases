@@ -69,7 +69,7 @@
    "brouwer": {
     "mark": "?",
     "date": "2026-12-09",
-    "note": "“?” at deposit; reported to A. E. Brouwer on 9 December 2026"
+    "note": "“?” at deposit; “+” (S(2,7,127)) since 9 December 2026"
    },
    "page": "srg381.html",
    "summary": "The first graph on its row: the block graph of a new Steiner system S(2,7,127), found by a Kramer–Mesner search with a prescribed automorphism group; the full automorphism group, of the design and of the graph, is SmallGroup(112,41) ≅ C₂ × AGL(1,8), with point orbits 7, 8, 56, 56. No cyclic S(2,7,127) exists.",
