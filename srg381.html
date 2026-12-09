@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>An S(2,7,127) and an srg(381,140,55,49)</title>
+<meta name="description" content="A Steiner system S(2,7,127), 381 blocks of size 7 on 127 points, and its block graph, a strongly regular graph with parameters (381,140,55,49), the first on this open row of Brouwer's table. The full automorphism group, of the design and of the graph, is SmallGroup(112,41) = C2 × AGL(1,8), with point orbits 7, 8, 56, 56; found by a Kramer–Mesner search with the group prescribed.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html" aria-current="page"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Strongly regular graphs · new graph on an open parameter set · Steiner systems</div>
+<h1>A Steiner system S(2,7,127) and a strongly regular graph with parameters (381, 140, 55, 49)</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A Steiner system S(2,7,127) is a set of 127 points with 381 blocks of size 7 such that every pair of points lies in exactly one block. Its block graph, with two blocks adjacent when they meet, is strongly regular with parameters (381,140,55,49). On 9 December 2026 Brouwer's table marked this row and its complement (381,240,148,156) with “?” and the comment “S(2,7,127)?”: no such design and no such graph was known. We give an explicit S(2,7,127). Its full automorphism group has order 112; it is SmallGroup(112,41) ≅ C₂ × AGL(1,8) and has point orbits of lengths 7, 8, 56 and 56. The system is not cyclic, and no cyclic one exists. The block graph has the same automorphism group, of order 112.</p>
+  <div class="chips">
+    <span class="chip ok">first graph on this row</span>
+    <span class="chip ok">2 parameter sets, with the complement</span>
+    <span class="chip ok">a new Steiner system S(2,7,127)</span>
+    <span class="chip comp">design, graph and groups checked by computer</span>
+    <span class="chip">Brouwer's table: “?” at deposit; reported to A. E. Brouwer on 9 December 2026</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25012500">preprint v1.0, doi:10.5281/zenodo.25012500</a>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">(381,140,55,49)</dd></div>
+<div><dt>Result</dt><dd>Construction</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>9 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25012500">10.5281/zenodo.25012500</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>“?” at deposit; reported to A. E. Brouwer on 9 December 2026</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">graph6 + verifier</span><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">two canonical-labelling programs</span><span class="chip">blind audit</span><span class="chip">controls on graphs that exist</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25012500">Paper and data</a><a href="papers.html#yes-h">Cite</a><a href="verify.html#v381">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<!-- pres:m1 -->
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">381 blocks on 127 points, and the graph of their intersections</h2>
+  <div class="m1">
+    <div class="txt"><dl><div><dt>Result</dt><dd>The first graph with parameters (381,140,55,49), and so also (381,240,148,156), as the block graph of the first known Steiner system S(2,7,127). The row was “?” in Brouwer's table on 9 December 2026.</dd></div><div><dt>Idea</dt><dd>A group of order 112 acts on the 127 points with four orbits. Nine blocks, one from each orbit of the group on the blocks, generate all 381 blocks.</dd></div><div><dt>Found</dt><dd>By a Kramer–Mesner search: for a prescribed group, the computer chooses orbits of 7-sets so that every pair of points is covered exactly once.</dd></div><div><dt>Check</dt><dd>Every one of the 8001 pairs of points lies in exactly one block, and A² = 140I + 55A + 49(J − I − A) holds exactly; checked by separate programs and by a blind audit: <a href="verify.html#v381">verify it yourself</a>.</dd></div></dl></div>
+    <figure><div class="fig"><svg viewBox="0 0 420 230" role="img" aria-label="The four point orbits of the automorphism group of the design: 7, 8, 56 and 56 points.">
+<circle class="bo" cx="52" cy="122" r="30"/><circle class="bo" cx="132" cy="122" r="34"/><circle class="bh" cx="233" cy="122" r="58"/><circle class="bh" cx="352" cy="122" r="58"/>
+<text class="m" x="52" y="126" text-anchor="middle">7</text><text class="m" x="132" y="126" text-anchor="middle">8</text><text class="m" x="233" y="126" text-anchor="middle">56</text><text class="m" x="352" y="126" text-anchor="middle">56</text>
+<text class="s" x="52" y="174" text-anchor="middle">a block</text><text class="s" x="132" y="174" text-anchor="middle">AGL(1,8)</text><text class="s" x="233" y="198" text-anchor="middle">faithful</text><text class="s" x="352" y="198" text-anchor="middle">faithful</text>
+<text class="s" x="210" y="22" text-anchor="middle">127 points, 381 blocks, 21 blocks on each point</text></svg></div><figcaption>The point orbits of G = SmallGroup(112,41). The orbit of length 7 is itself a block, fixed by G; on the orbit of length 8, G acts as the sharply 2-transitive group AGL(1,8); on each orbit of length 56 it acts faithfully.</figcaption></figure>
+  </div>
+</section>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">The row</div>
+  <h2 id="row-h">Brouwer's entry on 9 December 2026 (before the construction)</h2>
+  <div class="formula">?   381   140   55   49    13^126   -7^254    S(2,7,127)?
+       (complement)  240  148  156    6^254   -14^126</div>
+  <p>The block graph of an S(2,k,v) with more blocks than points is strongly regular with parameters (b, k(r − 1), (r − 2) + (k − 1)², k²), where b = v(v − 1)/(k(k − 1)) is the number of blocks and r = (v − 1)/(k − 1) the number of blocks on a point. For k = 7 and v = 127 this gives r = 21, b = 381 and (381,140,55,49), the row of the comment “S(2,7,127)?”. The paper was deposited with the row still “?”; the result was reported to A. E. Brouwer on 9 December 2026, and the table itself is the authority on its current mark.</p>
+  <p>Since 127 is prime, a cyclic S(2,7,127) is the same as a cyclic (127,7,1) difference family, and Baicheva and Topalova showed that none exists (Des. Codes Cryptogr. 87 (2019), 365–374). As far as we could determine, no S(2,7,127) and no srg(381,140,55,49) was known before.</p>
+</section>
+
+<section aria-labelledby="con-h">
+  <div class="eyebrow">Construction</div>
+  <h2 id="con-h">Nine base blocks under a group of order 112</h2>
+  <p>The points are 0, 1, …, 126. The group G is generated by two permutations listed in the paper: an involution α that fixes 15 points, and an element β of order 14 that fixes only the point 7. G has order 112, is SmallGroup(112,41) ≅ C₂ × (C₂³:C₇) = C₂ × AGL(1,8), and its point orbits are {0, …, 6}, {7, …, 14}, {15, …, 70} and {71, …, 126}. On the first orbit G acts as C₇, on the second as AGL(1,8), on each orbit of length 56 faithfully, with point stabilisers of order 2.</p>
+  <p>The design is the union of the G-orbits of nine 7-sets B₁, …, B₉ (Table 1 of the paper). B₁ is the point orbit of length 7 itself, a block fixed by the whole group. B₂ to B₆ pass through the point 0, have stabilisers of order 4 and orbits of 28 blocks each. B₇ and B₈ have trivial stabilisers and orbits of 112 blocks, and B₉ has a stabiliser of order 7 and an orbit of 16 blocks: 1 + 5 · 28 + 2 · 112 + 16 = 381.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th></th><th>base block</th><th>orbit length</th><th>|G<sub>B</sub>|</th></tr></thead>
+    <tbody>
+      <tr><th>B₁</th><td class="mono">{0, 1, 2, 3, 4, 5, 6}</td><td class="num">1</td><td class="num">112</td></tr>
+      <tr><th>B₂</th><td class="mono">{0, 7, 8, 45, 48, 99, 108}</td><td class="num">28</td><td class="num">4</td></tr>
+      <tr><th>B₃</th><td class="mono">{0, 15, 22, 91, 102, 107, 117}</td><td class="num">28</td><td class="num">4</td></tr>
+      <tr><th>B₄</th><td class="mono">{0, 17, 31, 34, 39, 47, 52}</td><td class="num">28</td><td class="num">4</td></tr>
+      <tr><th>B₅</th><td class="mono">{0, 23, 37, 71, 83, 90, 114}</td><td class="num">28</td><td class="num">4</td></tr>
+      <tr><th>B₆</th><td class="mono">{0, 51, 70, 72, 76, 78, 85}</td><td class="num">28</td><td class="num">4</td></tr>
+      <tr><th>B₇</th><td class="mono">{7, 18, 34, 56, 86, 93, 125}</td><td class="num">112</td><td class="num">1</td></tr>
+      <tr><th>B₈</th><td class="mono">{15, 20, 52, 62, 82, 100, 125}</td><td class="num">112</td><td class="num">1</td></tr>
+      <tr><th>B₉</th><td class="mono">{71, 78, 97, 102, 103, 115, 125}</td><td class="num">16</td><td class="num">7</td></tr>
+    </tbody>
+  </table></div>
+  <p>That these 381 blocks form an S(2,7,127) is a finite check on explicit data: the blocks are distinct, and each of the 8001 pairs of points lies in exactly one of them. The full automorphism group of the design, computed as the automorphism group of its point–block incidence graph with the two parts coloured, is G itself; the group prescribed in the search turned out to be the full group.</p>
+</section>
+
+<section aria-labelledby="pr-h">
+  <div class="eyebrow">Properties</div>
+  <h2 id="pr-h">The block graph: spectrum, group, cliques</h2>
+  <div class="tbl-wrap"><table>
+    <tbody>
+      <tr><th>spectrum</th><td>140<sup>1</sup>, 13<sup>126</sup>, (−7)<sup>254</sup>. The complement srg(381,240,148,156) has 240<sup>1</sup>, 6<sup>254</sup>, (−14)<sup>126</sup>.</td></tr>
+      <tr><th>automorphism group</th><td>The group induced by G on the blocks, of order 112, SmallGroup(112,41); every automorphism of the graph comes from a point permutation that preserves the blocks.</td></tr>
+      <tr><th>vertex orbits</th><td>1, 16, 28 (five times), 112 (twice): the block orbits of G. The graph is not vertex-transitive.</td></tr>
+      <tr><th>cliques</th><td>The Delsarte bound 1 − 140/(−7) = 21 is attained by the 127 cliques of the blocks through a point, and there are no other cliques of size 21, so the design can be recovered from the graph.</td></tr>
+      <tr><th>the design</th><td>The 127 × 381 incidence matrix has 2-rank 109, 3-rank 127 and 7-rank 126. The design is not resolvable, since 7 does not divide 127, and not cyclic, since 127 does not divide 112.</td></tr>
+      <tr><th>canonical form</th><td>The canonical graph6 string of nauty's <span class="mono">labelg</span> (nauty 2.8.9) and of pynauty 2.8.8.1 (<span class="mono">canon_label</span>, default options), computed independently, agree; SHA-256 of the string c2aea4dec3cfae5a… (full value in the paper). Canonical forms depend on the nauty version and options.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="how-h">
+  <div class="eyebrow">How it was found</div>
+  <h2 id="how-h">A Kramer–Mesner search with a prescribed group</h2>
+  <p>By the method of Kramer and Mesner, an S(2,k,v) invariant under a permutation group H is a choice of H-orbits of k-sets such that every pair of points lies in exactly one chosen block: an exact cover of the H-orbits on pairs by the H-orbits on k-sets that cover no pair twice. A depth-first search with no cap on the number of candidates solves it, so a search that ends without a solution is exhaustive for the prescribed group; a separate verifier, written independently of the search, expands every solution and checks it exactly.</p>
+  <p>Before any open target, the search had to pass 23 controls with known answers: 19 known Steiner systems to be found again under a prescribed group, among them an S(2,6,166) published by K. Khoruzhii (Zenodo, <a href="https://doi.org/10.5281/zenodo.24417862">doi:10.5281/zenodo.24417862</a>), whose group of order 300 has three point orbits like the target's, and four searches that must report no solution, including S(2,7,43), which does not exist by the Bruck–Ryser theorem. For v = 127 the search then ran over every group order from 64 to 381 except the ten orders with more than 200 groups, and over all faithful actions of these groups on 127 points with at most four orbits and at most one fixed point. The design came from an action of SmallGroup(112,41) with orbits 7, 8, 56, 56; the first solution appeared after 286 search nodes and 0.4 seconds, on 9 December 2026. Not all solutions for this group were enumerated, and the paper claims nothing about the other actions searched. The search is how the design was found, not part of its proof.</p>
+</section>
+
+<section aria-labelledby="ver-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ver-h">Checked twice, and a blind audit</h2>
+  <p>The design and the graph were checked by programs written separately. The verifier of the search, run on the server right after the hit and again at home on the copied files, checks the 381 blocks, the 8001 pairs and the strong regularity of the block graph. A second program, in GAP with the Digraphs package, checks the pairs, the identity A² = 140I + 55A + 49(J − I − A) and both automorphism groups (order 112, SmallGroup(112,41), point orbits 7, 8, 56, 56). The record adds two short check programs that need only the Python standard library. Finally a blind audit by an AI session of a different model (Claude Fable), given only the claims and the block file and using its own code, confirmed all seven claims: the Steiner property, the strong regularity, the spectrum (also by exact ranks modulo two large primes), the order 112 of both groups with three programs (nauty, Traces, pynauty), the identification SmallGroup(112,41) in GAP, the point orbits, and that every automorphism of the graph comes from the design. The verifier on this site's copy of the graph:</p>
+  <div class="formula">$ python3 data/verify_srg.py data/srg381_140_55_49.g6 381 140 55 49
+data/srg381_140_55_49.g6 line 1: n=381 OK
+data/srg381_140_55_49.g6: 1/1 OK</div>
+  <p>The work was done with substantial help from AI systems: sessions of Claude Opus (Anthropic) wrote the search engine, its verifier, the generator of the search space and the controls, re-verified the hit and drafted the paper; a session of Claude Fable audited the claims blind. The author guided the AI systems, approved the searches and checked the results.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Files</div>
+  <h2 id="files-h">Data</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>file</th><th>contents</th><th>SHA-256</th></tr></thead>
+    <tbody>
+      <tr><td class="mono"><a href="data/S27_127_blocks.txt">S27_127_blocks.txt</a></td><td>the 381 blocks, one per line, points 0–126; byte-identical to the file of the record</td><td class="mono" style="overflow-wrap:anywhere">3c11596ea367ca2a385a76d9675bafb9247733e91dc9aba30af07f730f2fd4a8</td></tr>
+      <tr><td class="mono"><a href="data/srg381_140_55_49.g6">srg381_140_55_49.g6</a></td><td>the block graph, one graph6 line, vertex i = the block on line i + 1; byte-identical to <span class="mono">srg_381_140_55_49.g6</span> of the record</td><td class="mono" style="overflow-wrap:anywhere">31a371c0e5a5867cbbd78a6c0292539627ebd1c2b936334293a73821967bd1b9</td></tr>
+      <tr><td class="mono"><a href="data/SHA256SUMS">SHA256SUMS</a></td><td>full hashes; check with <span class="mono">sha256sum -c</span> on these lines</td><td></td></tr>
+      <tr><td class="mono"><a href="data/verify_srg.py">verify_srg.py</a></td><td>plain Python 3 verifier of A² = kI + λA + μ(J − I − A)</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p>Paper: A. Kovaľ, “A Steiner system S(2,7,127) and a strongly regular graph with parameters (381,140,55,49)”, version 1.0, 9 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25012500">doi:10.5281/zenodo.25012500</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25012499">doi:10.5281/zenodo.25012499</a>). The record also holds the archive <span class="mono">s27_127_srg381_data.zip</span>: the blocks, the generators α and β, the base blocks, the graph in graph6 format and its canonical form, the two check programs <span class="mono">check_design.py</span> and <span class="mono">check_graph.py</span>, and the search engine with its verifier, the generator of the actions, the controls with their expected verdicts and the input and output of the successful search cell.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Paper: <a href="https://doi.org/10.5281/zenodo.25012500">doi:10.5281/zenodo.25012500</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab351-400.html">A. E. Brouwer, v = 351–400</a></div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 9 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

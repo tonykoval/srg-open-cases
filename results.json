@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -41,6 +41,40 @@
   "correction-published": "correction published"
  },
  "results": [
+  {
+   "id": "srg381",
+   "title": "A Steiner system S(2,7,127) and a strongly regular graph with parameters (381,140,55,49)",
+   "type": "construction",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [381,140,55,49]
+   ],
+   "parameters": "(381,140,55,49)",
+   "date": "2026-12-09",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25012500",
+   "concept_doi": "10.5281/zenodo.25012499",
+   "method_tag": "kramer-mesner-prescribed-group",
+   "badges": [
+    "graph6-verifier",
+    "computer-assisted",
+    "two-programs",
+    "two-canonicalisers",
+    "blind-audit",
+    "same-model-control"
+   ],
+   "status_current": "realised-by-us",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-09",
+    "note": "“?” at deposit; reported to A. E. Brouwer on 9 December 2026"
+   },
+   "page": "srg381.html",
+   "summary": "The first graph on its row: the block graph of a new Steiner system S(2,7,127), found by a Kramer–Mesner search with a prescribed automorphism group; the full automorphism group, of the design and of the graph, is SmallGroup(112,41) ≅ C₂ × AGL(1,8), with point orbits 7, 8, 56, 56. No cyclic S(2,7,127) exists.",
+   "flagship": true
+  },
   {
    "id": "srg225_261",
    "title": "No srg(225,96,51,33) and no srg(261,84,39,21)",

@@ -51,6 +51,11 @@ automorphisms, joint work and the open questions our papers state:
 - **Later constructions**: srg(217,66,15,22) (18 Oct 2026), srg(288,112,36,48) (1 Nov 2026; two graphs in
   version 1.1), and, jointly with D. Plummer, a census of 2356 graphs with parameters (442,231,120,121) /
   (442,210,99,100) (23 Nov 2026).
+- **New graph and Steiner system (9 Dec 2026)**: an S(2,7,127) with full automorphism group SmallGroup(112,41) ≅
+  C2 × AGL(1,8) (order 112, point orbits 7, 8, 56, 56; not cyclic, and no cyclic one exists), found by a
+  Kramer–Mesner search with the group prescribed; its block graph is the first srg(381,140,55,49), hence also
+  (381,240,148,156), with the same automorphism group; "?" in Brouwer's table at deposit, reported to A. E. Brouwer
+  on 9 December 2026 (doi:10.5281/zenodo.25012500; page `srg381.html`).
 - **Restrictions (29 Nov 2026)**: prime-order automorphism exclusions on nine open parameter sets and order 11 for
   srg(88,27,6,9); conference graphs of non-square, non-prime-power order are never Cayley graphs; 65 generalized
   quadrangle orders with s, t ≤ 400 excluded by published conditions of D. Djematene and D. Plummer.
@@ -68,7 +73,7 @@ beyond them.
 | `bmv.html` | the uniform lattice condition: statement, parity corollary, NL_m(q) family, parity checker, sortable Table 1 of the 70 pairs, controls |
 | `twographs.html` | uniqueness of the regular two-graphs on 126 and 176 points: statement, corollary for four srg parameter sets, switching classes, proof steps, case explorer, Leech enumeration, verification |
 | `uniq243_253.html` | uniqueness of srg(243,110,37,60) (Delsarte graph) and srg(253,112,36,60) (M23 graph): statement, prior rank-3 results, proof steps, the 16 forms for 253, Leech counts, verification, controls |
-| `srg217.html`, `srg243_22.html`, `srg288_112.html`, `srg833.html` | one page per later construction paper |
+| `srg217.html`, `srg243_22.html`, `srg288_112.html`, `srg833.html`, `srg381.html` | one page per later construction paper |
 | `srg442.html` | the joint census with D. Plummer on 442 points |
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
 | `srg232.html`, `srg225_261.html` | the two joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21) |
@@ -88,7 +93,7 @@ beyond them.
 | `assets/site.css` | shared stylesheet: colour tokens (light and dark theme), top bar and menus, title band, key-facts box, cards, tables, footer |
 | `assets/site.js` | menu button, closing of the menus, theme switch (the pages work without it) |
 | `tools/site_shell.mjs` | writes the shared shell into every page: head links, top bar, drawing behind the title, key-facts box (from `results.json`), footer; on `index.html` also the map teaser and the latest results |
-| `data/` | graph6 files of the new graphs (first paper: one file per set; third paper: `G160.g6` … `G280b.g6`, one graph per file, hashes in `SHA256SUMS_twoorbit`; also a fourth srg(160,54,18,18) and an srg(400,171,74,72) outside the Hadamard family, found 12–13 Oct 2026, covered by versions 1.1 of 29 Nov 2026; later papers: srg217…, srg288_112… (two graphs), srg243_22… (three graphs), srg833…); `verma85/` contains Verma's 86 descendants, 10 class representatives and a root mapping; the verifier `verify_srg.py`, `README.txt`, `SHA256SUMS`; `bmv_table1.json` and `bmv_table1.csv` (Table 1 of the 70-pair paper) |
+| `data/` | graph6 files of the new graphs (first paper: one file per set; third paper: `G160.g6` … `G280b.g6`, one graph per file, hashes in `SHA256SUMS_twoorbit`; also a fourth srg(160,54,18,18) and an srg(400,171,74,72) outside the Hadamard family, found 12–13 Oct 2026, covered by versions 1.1 of 29 Nov 2026; later papers: srg217…, srg288_112… (two graphs), srg243_22… (three graphs), srg833…, srg381_140_55_49.g6 with the blocks of the S(2,7,127) in S27_127_blocks.txt); `verma85/` contains Verma's 86 descendants, 10 class representatives and a root mapping; the verifier `verify_srg.py`, `README.txt`, `SHA256SUMS`; `bmv_table1.json` and `bmv_table1.csv` (Table 1 of the 70-pair paper) |
 | `tools/bmv_table1.mjs` | regenerates the two Table 1 files from the paper's LaTeX source and embeds the JSON in `bmv.html` (Node 18+, no packages) |
 | `img/graphs/` | header drawings of our public graphs (light and dark WebP), made by `tools/graph_art.py`; one-line captions in `captions.txt` and on each page |
 | `tools/graph_art.py` | draws `img/graphs/` from the graph6 files in `data/` (Python 3 with numpy, matplotlib, pillow, pynauty) |
@@ -169,6 +174,7 @@ sets of the full archive that are not copied here.
 | A strongly regular graph with parameters (217,66,15,22) | [10.5281/zenodo.23454170](https://doi.org/10.5281/zenodo.23454170) |
 | A strongly regular graph with parameters (833,416,207,208) | [10.5281/zenodo.23771335](https://doi.org/10.5281/zenodo.23771335), v1.2 [10.5281/zenodo.23811118](https://doi.org/10.5281/zenodo.23811118) |
 | A strongly regular graph with parameters (288,112,36,48) | [10.5281/zenodo.23870797](https://doi.org/10.5281/zenodo.23870797), v1.1 [10.5281/zenodo.24653571](https://doi.org/10.5281/zenodo.24653571) |
+| A Steiner system S(2,7,127) and a strongly regular graph with parameters (381,140,55,49) | [10.5281/zenodo.25012500](https://doi.org/10.5281/zenodo.25012500) |
 | Three strongly regular graphs with parameters (243,22,1,2) found again by subgroup lifts | [10.5281/zenodo.24653818](https://doi.org/10.5281/zenodo.24653818) |
 | Prime-order automorphisms of strongly regular graphs: an isotypic eigenlattice discriminant obstruction | [10.5281/zenodo.24653415](https://doi.org/10.5281/zenodo.24653415) |
 | Cayley conference graphs of nonsquare order have prime-power order | [10.5281/zenodo.24658580](https://doi.org/10.5281/zenodo.24658580) |
