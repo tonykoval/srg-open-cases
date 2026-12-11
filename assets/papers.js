@@ -15,7 +15,7 @@
     var k = c.classList.contains('uniq') ? 'uniq' : c.classList.contains('yes') ? 'yes' : 'no';
     if (sid === 'aut-h') k = 'res';
     var kinds = [k];
-    if (/Plummer/.test(field(c, 'Authors'))) kinds.push('joint');
+    if (/\band\b|,/.test(field(c, 'Authors'))) kinds.push('joint');   /* any card with a co-author (Plummer, Yip, ...) */
     c.setAttribute('data-kinds', kinds.join(' '));
     c._hay = text(c).toLowerCase();
     var a = c.querySelector('.d a[href*="doi.org/"]');
