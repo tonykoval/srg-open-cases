@@ -55,7 +55,7 @@
    "date": "2026-12-11",
    "date_precision": "published",
    "doi": "10.5281/zenodo.25087381",
-   "concept_doi": null,
+   "concept_doi": "10.5281/zenodo.25087380",
    "method_tag": "weighing-matrix-units",
    "badges": [
     "hand-proof-part",
