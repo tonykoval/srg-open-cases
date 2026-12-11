@@ -17,6 +17,12 @@ automorphisms, joint work and the open questions our papers state:
   exclusions for 261 were found independently on both sides (page `srg225_261.html`).
 - **Related joint results**: distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test
   (D. Plummer and A. Kovaľ, public note, https://github.com/dylan-plummer/2-adic-frame-test; page `drg.html`).
+- **Joint paper, orders above the table**: conference graphs from signed weighing-matrix units: J. Yip's template
+  (Paley(q^2) fibres over a conference graph, joined by line incidences) in general form; a conference graph on
+  q^2(3q+4) vertices for every prime power q ≡ 7 (mod 8) with 3q+4 prime, and conference graphs on 51,313, 426,337
+  and 10,338,689 vertices: A. Kovaľ and J. Yip, published 11 December 2026 (doi:10.5281/zenodo.25087381; page
+  `conference_units.html`). It continues srg(833,416,207,208); the template is due to J. Yip. No row of Brouwer's
+  table changes (all new orders are above 1300).
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -77,6 +83,7 @@ beyond them.
 | `srg442.html` | the joint census with D. Plummer on 442 points |
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
 | `srg232.html`, `srg225_261.html` | the two joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21) |
+| `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
 | `open.html` | open leads: every question our public papers state as open, with paper and section |
@@ -185,6 +192,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test (note) | [github.com/dylan-plummer/2-adic-frame-test](https://github.com/dylan-plummer/2-adic-frame-test) |
 | D. Plummer and A. Kovaľ, New strongly regular graphs of negative Latin square type NL_13(36) | [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712) |
 | A. Kovaľ and D. Plummer, Line-matching strongly regular graphs over GF(Q)^2: uniformity, obstructions, and Cayley graphs on the Frobenius group 2^8:3 | [10.5281/zenodo.24841496](https://doi.org/10.5281/zenodo.24841496) |
+| A. Kovaľ and J. Yip, Conference graphs from signed weighing-matrix units | [10.5281/zenodo.25087381](https://doi.org/10.5281/zenodo.25087381) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -41,6 +41,39 @@
   "correction-published": "correction published"
  },
  "results": [
+  {
+   "id": "yip_conference_units",
+   "title": "Conference graphs from signed weighing-matrix units",
+   "type": "joint",
+   "kind": "construction (orders above the table, no row decided)",
+   "authors": [
+    "A. Kovaľ",
+    "J. Yip"
+   ],
+   "rows": [],
+   "parameters": "conference graphs on q²(3q+4) vertices; on 51,313, 426,337 and 10,338,689 vertices",
+   "date": "2026-12-11",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25087381",
+   "concept_doi": null,
+   "method_tag": "weighing-matrix-units",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "two-programs",
+    "independent-audit",
+    "blind-referee"
+   ],
+   "status_current": "joint",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "no row decided: every new order is above 1300; the only order up to 1300 is 833, realised before"
+   },
+   "page": "conference_units.html",
+   "credit": "The template, Paley fibres over a conference graph joined by line incidences, is due to J. Yip.",
+   "summary": "J. Yip’s template in general form: every decomposition of the base conference graph into signed weighing-matrix units of weight d gives a conference graph on q²P vertices. For d = 3 a conference graph on q²(3q+4) vertices for every prime power q ≡ 7 (mod 8) with 3q+4 prime (a Weil-bound argument above a cutoff, 12,401 checked certificates below it); explicit units give conference graphs on 51,313, 426,337 and 10,338,689 vertices."
+  },
   {
    "id": "srg381",
    "title": "A Steiner system S(2,7,127) and a strongly regular graph with parameters (381,140,55,49)",

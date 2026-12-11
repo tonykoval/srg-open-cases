@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conference Graphs from Signed Weighing-Matrix Units</title>
+<meta name="description" content="Joint paper of A. Kovaľ and J. Yip (Zenodo, 11 December 2026): J. Yip's template of Paley(q^2) fibres over a conference graph joined by line incidences, in general form. Every decomposition into signed weighing-matrix units gives a conference graph on q^2 P vertices; for weight three a conference graph on q^2(3q+4) vertices for every prime power q = 7 mod 8 with 3q+4 prime; explicit units give conference graphs on 51,313, 426,337 and 10,338,689 vertices. It continues srg(833,416,207,208). No row of Brouwer's table changes status.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html" aria-current="page">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Conference graphs · new orders above the table · joint work with J. Yip</div>
+<h1>Conference graphs from signed weighing-matrix units</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A joint paper of Anton Kovaľ and Jose Yip (Nanyang Technological University, Singapore), version 1.0, published on Zenodo on 11 December 2026. It takes J. Yip's template for conference graphs, which gave the first <a href="srg833.html">srg(833,416,207,208)</a>, and puts it in a general form: copies of the Paley graph Paley(q<sup>2</sup>) placed over a conference graph and joined by line incidences grouped into signed weighing-matrix “units”. Every such decomposition gives a conference graph, and hence a symmetric conference matrix. The paper proves an infinite-range result for weight three and gives explicit graphs on 51,313, 426,337 and 10,338,689 vertices. All new orders are above 1300, so no row of Brouwer's table changes its status.</p>
+  <div class="chips">
+    <span class="chip ok">the template is J. Yip's</span>
+    <span class="chip hand">general unit theorem and Weil-bound existence proved by hand</span>
+    <span class="chip comp">12,401 certificates, checked by two independent checkers</span>
+    <span class="chip">no row decided; all new orders above 1300</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25087381">doi:10.5281/zenodo.25087381</a>
+    <span class="chip">paper, certificates and checkers v1.0 · CC BY 4.0</span>
+    <span class="chip">preprint, not refereed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">conference graphs on q²(3q+4) vertices; on 51,313, 426,337 and 10,338,689 vertices</dd></div>
+<div><dt>Result</dt><dd>Joint work · construction (orders above the table, no row decided)</dd></div>
+<div><dt>Authors</dt><dd>A. Kovaľ, J. Yip</dd></div>
+<div><dt>Date</dt><dd>11 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25087381">10.5281/zenodo.25087381</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>no row decided: every new order is above 1300; the only order up to 1300 is 833, realised before</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">parts by hand</span><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">independent audit</span><span class="chip">blind referee</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25087381">Paper and data</a><a href="papers.html#joint-h">Cite</a><a href="verify.html#vyip">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">Which decompositions give conference graphs</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Result</dt><dd>Let q ≡ 3 (mod 4) be a prime power and Δ a conference graph on P = 1 + d(q + 1) vertices. Put a copy of Paley(q<sup>2</sup>) on every vertex of Δ and join the copies by line incidences. If the incidences are grouped into signed units of weight d, each carrying a weighing matrix W(m, d), the result is a conference graph on q<sup>2</sup>P vertices (Theorem 4.3), and so a symmetric conference matrix of order q<sup>2</sup>P + 1.</dd></div><div><dt>New orders</dt><dd>For weight three: a conference graph on q<sup>2</sup>(3q + 4) vertices for every prime power q ≡ 7 (mod 8) with 3q + 4 prime (Theorem 6.1); the first orders are 38,617, 93,217, 1,504,081, 3,320,617 and 10,420,057. Explicit units of weights four and five give conference graphs on 51,313 = 23<sup>2</sup> · 97, 426,337 = 47<sup>2</sup> · 193 and 10,338,689 = 127<sup>2</sup> · 641 vertices.</dd></div><div><dt>Not claimed</dt><dd>No row of Brouwer's table is decided: the only order up to 1300 among the certified ones is 833, realised before. Infinitely many admissible q is a prime-pair question and is not proved. The graphs and their automorphism groups are not classified, and novelty of the orders beyond a limited literature check is not established.</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="t-h">
+  <div class="eyebrow">The objects</div>
+  <h2 id="t-h">The template in plain words</h2>
+  <p>A <em>conference graph</em> is a strongly regular graph with parameters (N, (N−1)/2, (N−5)/4, (N−1)/4); bordering its Seidel matrix gives a symmetric conference matrix of order N + 1, and conversely. Which orders of such matrices exist is a long-standing problem. Classical constructions are those of Paley (order Q + 1 for a prime power Q ≡ 1 mod 4) and of Mathon (order q<sup>2</sup>(q + 2) + 1).</p>
+  <p>J. Yip's template takes P copies (“fibres”) of Paley(q<sup>2</sup>), one for each vertex of a conference graph Δ, and joins two fibres according to on which side of a line of the plane 𝔽<sub>q</sub><sup>2</sup> a difference falls: a <em>line incidence</em>. The construction of srg(833,416,207,208) is the instance with 17 fibres Paley(49) over Paley(17). Computations with the template, carried out with AI assistance, first gave conference graphs on 117 vertices (Paley(9) fibres over Paley(13)) and on 153 vertices (Paley(9) fibres over Paley(17)).</p>
+  <p>The paper groups the incidences into <em>signed units of weight d</em>. Each unit carries a weighing matrix W(m, d), a square matrix with entries 0, ±1 and W W<sup>T</sup> = dI, whose signs are those of Δ on the incidences the unit uses; every vertex of Δ must carry (q + 1)/2 positive and (q + 1)/2 negative occurrences. On each nonprincipal character of the fibres the Seidel matrix then splits into one block per unit, and each block squares to the right multiple of the identity because W W<sup>T</sup> = dI.</p>
+</section>
+
+<section aria-labelledby="r-h">
+  <div class="eyebrow">Results</div>
+  <h2 id="r-h">What the paper proves</h2>
+  <ul>
+    <li><strong>General unit theorem (Theorem 4.3).</strong> Every unit decomposition of weight d of a conference graph on 1 + d(q + 1) vertices gives a conference graph on q<sup>2</sup>P vertices and a symmetric conference matrix of order q<sup>2</sup>P + 1. Proved by hand.</li>
+    <li><strong>Translated base units (Corollaries 4.8 and 4.9).</strong> For P prime and Δ = Paley(P), a unit decomposition can be generated by translating and multiplying one base unit; the condition is that certain differences meet each coset of a fixed subgroup once, with prescribed quadratic characters. This forces the weighing matrix to be <em>balanced</em>: equally many entries +1 and −1.</li>
+    <li><strong>The recursive family (Section 3).</strong> The weighing matrices W(2<sup>d−1</sup>, d) of the recursion W<sub>d+1</sub> = (W<sub>d</sub>, I; I, −W<sub>d</sub><sup>T</sup>) have signed d-cubes as units. They have a balanced representative exactly when d ≥ 3; for d = 2 every unit decomposition forces q ≡ 7 (mod 8), the parity condition of the 833 paper.</li>
+    <li><strong>Existence for fixed weight (Theorem 5.3, Corollaries 5.5 and 3.9).</strong> A Weil-bound argument gives a translated base unit for every admissible prime P above an explicit cutoff, for every balanced W(m, d), so for the whole recursive family with d ≥ 3.</li>
+    <li><strong>Weight three, computer-assisted (Theorem 6.1).</strong> For every prime power q ≡ 7 (mod 8) with 3q + 4 prime there is a conference graph on q<sup>2</sup>(3q + 4) vertices. Above the cutoff P ≥ 11,957,755 this is the Weil argument; each of the 12,401 admissible pairs below it is covered by an explicit certificate, checked independently.</li>
+    <li><strong>Weights four and five (Computations 6.2–6.4).</strong> Explicit base units give conference graphs on 51,313 (a W(4,4)), 426,337 (the recursive W(8,4)) and 10,338,689 (the recursive W(16,5)) vertices.</li>
+    <li><strong>Not Mathon orders.</strong> For prime P and d ≥ 2 the orders q<sup>2</sup>P + 1 are not of Mathon's form q<sup>2</sup>(q + 2) + 1. Mathon's construction has the same line-incidence shape with one incidence per direction, but its fibre is not in general a Paley graph.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">Brouwer's table</div>
+  <h2 id="row-h">No row changes</h2>
+  <p>Brouwer's table lists parameter sets with at most 1300 vertices. Among the orders certified in the paper only 833 lies in that range, and srg(833,416,207,208) was realised before, by the <a href="srg833.html">833 paper</a>, which this paper continues; its d = 2 family on p<sup>2</sup>(2p + 3) vertices is the weight-two case here. All other orders, from 38,617 vertices upwards, are beyond the table. This site's <a href="map.html">map</a> is therefore unchanged.</p>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Credit</h2>
+  <p>The template, Paley fibres over a conference graph joined by line incidences, is due to <strong>Jose Yip</strong> (Nanyang Technological University, Singapore); the 833 paper credits it in its Sections 1 and 5.1. On his side the reconstructions from the constraints of his method were checked with SageMath code he ran himself, and verified once more by a clean-room reconstruction. His own graphs and reconstruction notes are not part of the record and are not published here.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Hand proofs and certificates.</strong> The general unit theorem, its corollaries and the Weil-bound existence are proved by hand. The certificates certify the combinatorial inputs of these proofs: labels, weighing matrices and multiplier sets.</li>
+    <li><strong>Two checkers.</strong> Two independently written unit checkers: one by Euler's criterion and the full signed-difference multiset, the other by building the translated base edges and direction nodes and checking the Gram identities in exact integers. The weight-three range table was checked row by row, and an independent sieve reproduced its domain exactly.</li>
+    <li><strong>Audits.</strong> An independent audit attempted the proofs before reading the drafts, checked the certificates with its own code and rebuilt the full graph on 833 vertices; it led to the corrections in the paper. A later blind referee reading rebuilt and checked that graph once more. Negative controls (a supported zero difference, a wrong sign with orthogonality preserved, a subgroup in place of a transversal) are rejected.</li>
+    <li><strong>Limits.</strong> No full check of the adjacency matrix on 426,337 or 10,338,689 vertices is claimed; their existence follows from the exact input certificates and the hand proof. Full Seidel-square checks of the graphs on 38,617 and 51,313 vertices are archived runs, not repeated for the package. The literature check was limited; novelty is not established.</li>
+  </ul>
+  <p class="muted">The paper is a preprint and has not been refereed by a journal.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files and how to rerun</h2>
+  <p>Everything is in one Zenodo record, <a href="https://doi.org/10.5281/zenodo.25087381">doi:10.5281/zenodo.25087381</a>: the paper (<span class="mono">Koval_Yip_conference_graphs_weighing_units_v1.0.pdf</span>, 19 pages), the package <span class="mono">yip_conference_units_v1.0.zip</span> (about 1.1 MB), its <span class="mono">README.md</span> and <span class="mono">SHA256SUMS</span>. The package contains no adjacency matrices of the large graphs and no search programs. Nothing is copied to this site.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>path in the package</th><th>content</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">paper/</td><td>the paper and its LaTeX source</td></tr>
+      <tr><td class="mono">data/units/*.json</td><td>the thirteen unit certificates of Section 6</td></tr>
+      <tr><td class="mono">data/cover_d3_below_P0.tsv</td><td>the complete finite-range table of Theorem 6.1: 12,401 certificates</td></tr>
+      <tr><td class="mono">data/check_units_a.py, check_units_b.py</td><td>the two independently written unit checkers</td></tr>
+      <tr><td class="mono">data/verify_package.py, test_package.py, record_checks.py</td><td>the exact package verifier, its mutation tests and the qualification runner</td></tr>
+      <tr><td class="mono">data/check_section23.py, params.txt</td><td>Computations 2.1 and 3.8 with their parameter table; also a negative control</td></tr>
+      <tr><td class="mono">logs/, run_quick_checks.sh</td><td>the log of the authors' run of the quick checks, and the script</td></tr>
+    </tbody>
+  </table></div>
+  <p>From the package README (seconds; the last line is <span class="mono">QUICK CHECKS PASS</span>):</p>
+  <div class="formula">bash run_quick_checks.sh</div>
+  <p class="muted">The quick checks verify the SHA-256 sums, all 13 units, the 12,401 rows of the range table and its domain, the cutoffs, the mutation tests, the package qualification and Computations 2.1 and 3.8. They need Linux, bash and Python 3 with NumPy. Paper, data and programs: CC BY 4.0.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>A. Kovaľ and J. Yip, <em>Conference graphs from signed weighing-matrix units</em>, preprint, version 1.0, Zenodo, 11 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25087381">doi:10.5281/zenodo.25087381</a>.</p>
+  <div class="formula">@misc{koval2026weighingunits,
+  author    = {Kova{\v{l}}, Anton and Yip, Jose},
+  title     = {Conference graphs from signed weighing-matrix units},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25087381},
+  url       = {https://doi.org/10.5281/zenodo.25087381},
+  note      = {Preprint, version 1.0}
+}</div>
+  <p class="muted">As stated in the paper: the work was done with substantial assistance from AI systems, which are not authors; the human authors are responsible for all content. On A. Kovaľ's side, Claude (Anthropic; Claude Opus and Claude Fable), Codex (OpenAI) and JetBrains Junie: a Junie session audited the proofs and certificates independently, another prepared the first skeleton of the paper and the package, and a Claude Opus session prepared the deposited version. On J. Yip's side, ChatGPT (OpenAI) reconstructed graphs from the constraints of his method, which he verified with SageMath, and Claude Opus 5.5 (Anthropic) made a clean-room reconstruction.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint paper: <a href="https://doi.org/10.5281/zenodo.25087381">doi:10.5281/zenodo.25087381</a> · Earlier instance: <a href="srg833.html">srg(833,416,207,208)</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 11 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>
