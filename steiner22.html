@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs</title>
+<meta name="description" content="Joint dataset of A. Kovaľ and I. Hetman (Zenodo, CC BY 4.0): explicit block lists of Steiner systems S(2,8,v) for v = 1793, 1961, 2577, 2913 and S(2,9,v) for eighteen orders from 873 to 16497, each listed as undecided in the sources that reflect the Handbook of Combinatorial Designs (2007). The order 873 is a direct construction from relative difference starters; the other twenty-one come from standard recursive constructions whose main ingredients are I. Hetman's S(2,8,225), S(2,9,289) and S(2,9,369).">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html" aria-current="page">Twenty-two Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Steiner systems · block sizes 8 and 9 · joint work with I. Hetman</div>
+<h1>Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A joint dataset of Anton Kovaľ and Ivan Hetman (Ivan Franko National University of Lviv, Ukraine), version 1.0, Zenodo, 13 December 2026. It gives explicit block lists of Steiner systems S(2,k,v), sets of v points with blocks of size k such that every pair of points lies in exactly one block, at 22 orders: four with k = 8, v = 1793, 1961, 2577, 2913, and eighteen with k = 9, from v = 873 to v = 16497. Each of these orders is listed as undecided in the sources below, which reflect the Handbook of Combinatorial Designs (Colbourn and Dinitz, 2007). The order 873 is a direct construction from twelve relative difference starters. The other twenty-one come from standard recursive constructions, and their main ingredients are I. Hetman's designs S(2,8,225), S(2,9,289) and S(2,9,369) of 2025, together with mutually orthogonal Latin squares (MOLS) published since 2019.</p>
+  <div class="chips">
+    <span class="chip ok">22 new Steiner systems</span>
+    <span class="chip ok">k = 8: four orders</span>
+    <span class="chip ok">k = 9: eighteen orders</span>
+    <span class="chip">joint with I. Hetman; his designs are the main ingredients</span>
+    <span class="chip comp">every block list checked by two independent programs</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25137352">doi:10.5281/zenodo.25137352</a>
+    <span class="chip">block lists, verifier and note v1.0 · CC BY 4.0</span>
+    <span class="chip">preprint, not refereed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">S(2,8,v) for v = 1793, 1961, 2577, 2913; S(2,9,v) for eighteen orders from 873 to 16497</dd></div>
+<div><dt>Result</dt><dd>Joint work · construction (Steiner systems, no row of the table)</dd></div>
+<div><dt>Authors</dt><dd>A. Kovaľ, I. Hetman</dd></div>
+<div><dt>Date</dt><dd>13 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25137352">10.5281/zenodo.25137352</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>no row decided: the block graphs have at least 10,573 vertices, beyond the table (v ≤ 1300)</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">standalone checker</span><span class="chip">blind referee</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25137352">Paper and data</a><a href="papers.html#joint-h">Cite</a><a href="verify.html#vsteiner22">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">Old recursions, new ingredients</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Result</dt><dd>Explicit Steiner systems S(2,8,v) for v = 1793, 1961, 2577, 2913 and S(2,9,v) for v = 873, 2881, 2961, 4257, 4825, 4897, 4905, 5401, 5473, 5481, 6049, 6129, 6769, 6777, 10665, 13185, 14113, 16497, given as full block lists.</dd></div><div><dt>Idea</dt><dd>The recursions are classical: Wilson's fundamental construction with truncated transversal designs, inflation, and filling of groups. What lets them reach these orders are ingredients that did not exist when the Handbook list was compiled, chiefly I. Hetman's S(2,8,225), S(2,9,289) and S(2,9,369) as fillers of the groups, and new MOLS for the master transversal designs.</dd></div><div><dt>Check</dt><dd>Every pair of points lies in exactly one block: checked for all 22 files by two independent programs; the record ships a stand-alone verifier that needs only the Python standard library.</dd></div><div><dt>Graphs</dt><dd>The block graph of each system is strongly regular, but even the smallest, that of S(2,9,873), has 10,573 vertices, far above the 1300 vertices of Brouwer's table, so no row of the table changes.</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="ord-h">
+  <div class="eyebrow">The orders</div>
+  <h2 id="ord-h">The 22 systems and how each is built</h2>
+  <p>Notation, as in the record. T<sub>k</sub>(Q, A, w): take a TD(k+1, Q), cut its last group to A points, give every point weight k − 1, add w points and fill the groups; this gives an S(2,k,v) with v = (k − 1)(kQ + A) + w, from fillers of orders (k − 1)Q + w and (k − 1)A + w (Lemma 3 of the record). “fill a ; b” lists the Steiner systems placed on the full groups and on the cut group. D(q): delete the points of one block of a TD(k+1, q), weight k − 1, add a point (Lemma 4). A TD(k, n) is a transversal design, equivalent to k − 2 MOLS of order n.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>k</th><th>v</th><th>blocks</th><th>construction</th><th>main ingredients</th></tr></thead>
+    <tbody>
+      <tr><td class="num">8</td><td class="num">1793</td><td class="num">57,376</td><td>TD(8,224) = TD(8,7) × TD(8,32) as an 8-GDD 224<sup>8</sup>, add 1 point, fill each group</td><td>S(2,8,225) (Hetman)</td></tr>
+      <tr><td class="num">8</td><td class="num">1961</td><td class="num">68,635</td><td>AG(2,8) minus a point (8-GDD 7<sup>9</sup>), inflated by TD(8,31) to 217<sup>9</sup>, add 8 points</td><td>S(2,8,225) (Hetman)</td></tr>
+      <tr><td class="num">8</td><td class="num">2577</td><td class="num">118,542</td><td>S(2,9,369) minus a point (9-GDD 8<sup>46</sup>), weight 7 with AG(2,8) minus a point to 56<sup>46</sup>, add 1 point, fill each group</td><td>S(2,9,369) (Hetman); PG(2,7) = S(2,8,57)</td></tr>
+      <tr><td class="num">8</td><td class="num">2913</td><td class="num">151,476</td><td>T<sub>8</sub>(48, 31, 8); fill 344 ; 225</td><td>10 MOLS(48) (Janiszczak–Staszewski 2019); Hermitian unital S(2,8,344); S(2,8,225) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">873</td><td class="num">10,573</td><td>9-GDD 9<sup>97</sup> from 12 relative starters R873 over 𝔽<sub>97</sub> × 𝔽<sub>3</sub><sup>2</sup>, plus its 97 groups as blocks</td><td>R873 (printed in the record)</td></tr>
+      <tr><td class="num">9</td><td class="num">2881</td><td class="num">115,240</td><td>D(37): TD(10,37) minus the 10 points of one block, weight 8, add 1 point</td><td>S(2,9,289) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">2961</td><td class="num">121,730</td><td>S(2,9,369) minus a parallel class (9-GDD 9<sup>41</sup>), inflated by TD(9,8) to 72<sup>41</sup>, add 9 points</td><td>S(2,9,369) (Hetman), the parallel class printed in the record; AG(2,9)</td></tr>
+      <tr><td class="num">9</td><td class="num">4257</td><td class="num">251,636</td><td>T<sub>9</sub>(54, 45, 9); fill 441 ; 369</td><td>8 MOLS(54) (Abel–Janiszczak–Staszewski 2024); S(2,9,441); S(2,9,369) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">4825</td><td class="num">323,275</td><td>T<sub>9</sub>(63, 35, 9); fill 513 ; 289</td><td>8 MOLS(63) (Janiszczak–Staszewski 2019); Hermitian unital S(2,9,513); S(2,9,289) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">4897</td><td class="num">332,996</td><td>T<sub>9</sub>(64, 36, 1); fill 513 ; 289</td><td>TD(10,64) over GF(64); S(2,9,513); S(2,9,289) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">4905</td><td class="num">334,085</td><td>T<sub>9</sub>(63, 45, 9); fill 513 ; 369</td><td>TD(10,63) (Janiszczak–Staszewski 2019); S(2,9,513); S(2,9,369) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">5401</td><td class="num">405,075</td><td>T<sub>9</sub>(71, 35, 9); fill 577 ; 289</td><td>TD(10,71) over GF(71); cyclic S(2,9,577); S(2,9,289) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">5473</td><td class="num">415,948</td><td>T<sub>9</sub>(72, 36, 1); fill 577 ; 289</td><td>TD(10,72) from Rosin's (72,9,1) difference matrix (2026); S(2,9,577); S(2,9,289) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">5481</td><td class="num">417,165</td><td>T<sub>9</sub>(71, 45, 9); fill 577 ; 369</td><td>TD(10,71); S(2,9,577); S(2,9,369) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">6049</td><td class="num">508,116</td><td>T<sub>9</sub>(80, 35, 9); fill 649 ; 289</td><td>TD(10,80) from Rosin's (80,11,1) difference matrix (2026); S(2,9,649); S(2,9,289) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">6129</td><td class="num">521,646</td><td>T<sub>9</sub>(80, 45, 9); fill 649 ; 369</td><td>TD(10,80) (Rosin 2026); S(2,9,649); S(2,9,369) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">6769</td><td class="num">636,286</td><td>T<sub>9</sub>(90, 36, 1); fill 721 ; 289</td><td>TD(10,90) from Rosin's quasi-difference matrix over 𝔽<sub>81</sub> (2026); S(2,9,721); S(2,9,289) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">6777</td><td class="num">637,791</td><td>T<sub>9</sub>(89, 45, 9); fill 721 ; 369</td><td>TD(10,89) over GF(89); S(2,9,721); S(2,9,369) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">10665</td><td class="num">1,579,605</td><td>T<sub>9</sub>(143, 45, 9); fill 1153 ; 369</td><td>TD(10,143) = TD(10,11) × TD(10,13); cyclic S(2,9,1153); S(2,9,369) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">13185</td><td class="num">2,414,320</td><td>T<sub>9</sub>(171, 109, 1); fill 1369 ; 873</td><td>TD(10,171) = TD(10,9) × TD(10,19); S(2,9,1369); S(2,9,873) of this record</td></tr>
+      <tr><td class="num">9</td><td class="num">14113</td><td class="num">2,766,148</td><td>9-GDD 9<sup>49</sup> (R49) inflated by TD(9,32) to 288<sup>49</sup>, add 1 point</td><td>R49 (printed in the record); S(2,9,289) (Hetman)</td></tr>
+      <tr><td class="num">9</td><td class="num">16497</td><td class="num">3,779,646</td><td>T<sub>9</sub>(217, 109, 1); fill 1737 ; 873</td><td>TD(10,217) by Wilson's construction (1974); S(2,9,1737) from the starters R1737; S(2,9,873) of this record</td></tr>
+    </tbody>
+  </table></div>
+  <p>Each system has v(v − 1)/(k(k − 1)) blocks. For example, 2913 = 7 · (8 · 48 + 31) + 8, with fillers 7 · 48 + 8 = 344 and 7 · 31 + 8 = 225, and 16497 = 8 · (9 · 217 + 109) + 1, with fillers 1737 and 873. The order 2577 is an instance of a general rule: an S(2,9,v) gives an S(2,8,7v − 6). The record states the six construction lemmas with proofs, the recipe and ingredients of every order, and prints in full every certificate that is not in the literature: the difference families R873, R1737, R49 and the cyclic S(2,9,577), S(2,9,1153) and S(2,9,1369), and the parallel class of Hetman's S(2,9,369) used for 2961.</p>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Credit</h2>
+  <p>The main ingredients are the designs of <strong>Ivan Hetman</strong> (Ivan Franko National University of Lviv, Ukraine): his S(2,8,225) and S(2,9,289) (arXiv:2509.10673) and S(2,9,369) (arXiv:2511.20708, block lists in his repository <a href="https://github.com/Ihromant/math-utils">github.com/Ihromant/math-utils</a>) fill the groups in most of the constructions, and the orders 2577 and 2961 are built directly on his S(2,9,369). He found these designs by computer search with his G-spaces algorithm, a group acting on the point set with prescribed orbits; the algorithm is presented in his talk “Algorithms for finding Steiner 2-designs” (<a href="https://zenodo.org/records/18928983">Zenodo record 18928983</a>). The master transversal designs use the MOLS of Janiszczak and Staszewski (2019), of Abel, Janiszczak and Staszewski (2024) and of Rosin (2026), the classical TD(10,217) of Wilson (1974), and field constructions. Several of the orders follow in one step from Hetman's 2025 designs and older transversal designs.</p>
+</section>
+
+<section aria-labelledby="st-h">
+  <div class="eyebrow">Status</div>
+  <h2 id="st-h">Why these orders were undecided</h2>
+  <p>For k = 8 and k = 9 the necessary conditions v ≡ 1 or k (mod k(k − 1)) are known to be sufficient except for a finite list of undecided orders. Each of the 22 orders is listed as undecided in the sources below, which reflect the Handbook of Combinatorial Designs (Colbourn and Dinitz, 2007):</p>
+  <ul>
+    <li><strong>k = 9.</strong> Table 2 of Abel, Bluskov and Greig (2004): 91 orders, the last of which is 16497.</li>
+    <li><strong>k = 8.</strong> The list of undecided orders in Greig (2001), Appendix F. It has 38 orders, which is the number of undecided orders that the Handbook gives for k = 8 (as quoted by Hetman, 2025). Such a list can only shrink, so the two lists should coincide, but the authors have not seen Table II.3.11 of the Handbook itself.</li>
+  </ul>
+  <p>The authors found no earlier publication of a construction at any of these orders (arXiv and Zenodo searches and Krčadinac's online table of Steiner 2-designs, 12 December 2026; arXiv and Zenodo searches repeated, and web searches for 2577, 16497 and other orders, 13 December 2026). As the record says, this is absence of evidence only, not a priority claim.</p>
+  <p>Block graphs: two blocks adjacent when they meet. The block graph of each of these systems is strongly regular, but even the smallest has 10,573 vertices, far above the 1300 vertices of Brouwer's table, so no row of the table changes and this site's <a href="map.html">map</a> is unchanged.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How they were checked</h2>
+  <ul>
+    <li><strong>Two independent programs.</strong> Every block file was checked, after conversion to the published format, by two independent programs: <span class="mono">verify.py</span> of the record (pure Python, one byte per pair of points) and a separate NumPy checker (block size, point set 0..v − 1, block count, distinct points in each block, every pair exactly once). Both report PASS on all 22 files. Copies with one point changed in one block, and with one block deleted, FAIL in both.</li>
+    <li><strong>Ingredients.</strong> Before conversion, the building programs checked every ingredient (transversal designs and MOLS, difference families, fillers, master GDDs) and every final design with their own pair tables; the MOLS from the cited papers were checked for the Latin property and orthogonality before use.</li>
+    <li><strong>Blind referee.</strong> A blind referee (statement, constructions and printed certificates only; no code, no block files) confirmed the constructions of all orders except 2961, 2577 and 16497. For 2961 the referee accepted the recursion and asked for the parallel class to be printed; with the printed class it can be checked directly, and it was checked twice against Hetman's original data file.</li>
+    <li><strong>2577 and 16497.</strong> These two orders were added after the referee's reading. A third checker, written separately from the other two, also reports PASS on both files, and both constructions were re-derived from the recipe text alone by a separately written program, which built every ingredient from finite fields, took Hetman's S(2,9,369) and the S(2,9,873) of the record as data, and checked every intermediate GDD and both final designs as exact pair covers.</li>
+  </ul>
+  <p class="muted">The note is a preprint and has not been refereed by a journal.</p>
+</section>
+
+<section aria-labelledby="oq-h">
+  <div class="eyebrow">Open questions</div>
+  <h2 id="oq-h">Two questions the record leaves open</h2>
+  <ul>
+    <li><strong>S(2,9,1449).</strong> The order 1449 is absent from the list of undecided orders in Abel, Bluskov and Greig (2004), Table 2, yet that table lists 13753, 13833, 13969 and 15057, which follow from an S(2,9,1449) by the truncated-TD construction with the prime TD(10,181) (for example 13753 = 8 · (9 · 181 + 90) + 1, with fillers 1449 and 721). Either S(2,9,1449) is itself unconstructed or these four orders are settled; the authors could not resolve this from the sources available to them.</li>
+    <li><strong>S(2,9,433).</strong> The order 433 is not on the undecided lists, but the authors have no explicit S(2,9,433). Given one, the same construction gives 4321 = T<sub>9</sub>(54, 54, 1) (with the TD(10,54) above) and 6913 = T<sub>9</sub>(90, 54, 1) (with Rosin's TD(10,90) and S(2,9,721)).</li>
+  </ul>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Data and verification</h2>
+  <p>Everything is in one Zenodo record, <a href="https://doi.org/10.5281/zenodo.25137352">doi:10.5281/zenodo.25137352</a>: the note <span class="mono">steiner22.pdf</span> (12 pages), the 22 block lists, the verifier <span class="mono">verify.py</span>, the <span class="mono">README.md</span> and the checksums. Nothing is copied to this site.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>file in the record</th><th>content</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">S-2-k-v.txt</td><td>the block list of S(2,k,v): v(v − 1)/(k(k − 1)) lines, one block per line, k comma-separated point labels in increasing order from 0 to v − 1, lines in lexicographic order (the file format of Khoruzhii, 2026); files above 10 MB uncompressed are stored as <span class="mono">S-2-k-v.txt.gz</span></td></tr>
+      <tr><td class="mono">verify.py</td><td>stand-alone verifier, Python 3 standard library only</td></tr>
+      <tr><td class="mono">README.md</td><td>construction lemmas, the recipe and ingredients of every order, the explicit difference families, the parallel class used for 2961, verification, open questions, references</td></tr>
+      <tr><td class="mono">SHA256SUMS, MD5SUMS</td><td>checksums of the files as stored in the record</td></tr>
+    </tbody>
+  </table></div>
+  <p>From the record's README, in the folder with the downloaded files:</p>
+  <div class="formula">python3 verify.py              # every S-2-*-*.txt[.gz] in ./files (or in the current folder)
+python3 verify.py 2961         # one order
+python3 verify.py S-2-9-14113.txt.gz</div>
+  <p class="muted"><span class="mono">verify.py</span> reads k and v from the file name and checks that the file has v(v − 1)/(k(k − 1)) lines, that every line has k distinct labels in 0..v − 1, that no unordered pair of points lies in two blocks, and that every pair is covered. It prints PASS or FAIL with the reason, and needs one byte per pair of points (about 136 MB at v = 16497); the largest files take a few minutes each in CPython. Block lists, verifier and note: CC BY 4.0.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>A. Kovaľ and I. Hetman, <em>Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs</em>, dataset, version 1.0, Zenodo, 13 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25137352">doi:10.5281/zenodo.25137352</a>.</p>
+  <div class="formula">@misc{koval2026steiner22,
+  author    = {Kova{\v{l}}, Anton and Hetman, Ivan},
+  title     = {Twenty-two {S}teiner systems {S(2,8,v)} and {S(2,9,v)} from recent designs},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25137352},
+  url       = {https://doi.org/10.5281/zenodo.25137352}
+}</div>
+  <p class="muted">As stated in the record: the explicit starters R873, R49, C577, C1153 and C1369, and the recipes for 873, 1793, 1961, 2881, 4897, 5401, 5481, 6777, 10665, 13185 and 14113, were proposed by OpenAI GPT-6.3 Astra via the Codex CLI. The remaining recipes, the builds, the parallel class used for 2961, the verification and the write-up were done with Claude (Anthropic) agents. In particular, the recipes for 2577 and 16497 and the starters R1737 were found by a Claude agent (model Claude Fable) with a computer scan of recursive constructions over the ingredients of the record and a search for starters of the R873 shape; a separate Claude agent rebuilt and checked both designs independently. A blind audit was carried out by Junie (JetBrains) with GPT-6.2 Astra. All results were checked by the authors' own code.</p>
+  <p>Related: the Steiner system <a href="srg381.html">S(2,7,127)</a> of the same programme (not used here).</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava · Ivan Hetman · Ivan Franko National University of Lviv</div>
+  <div>Joint record: <a href="https://doi.org/10.5281/zenodo.25137352">doi:10.5281/zenodo.25137352</a> · Related: <a href="srg381.html">S(2,7,127)</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 13 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

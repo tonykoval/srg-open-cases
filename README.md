@@ -23,6 +23,11 @@ automorphisms, joint work and the open questions our papers state:
   and 10,338,689 vertices: A. Kovaľ and J. Yip, published 11 December 2026 (doi:10.5281/zenodo.25087381; page
   `conference_units.html`). It continues srg(833,416,207,208); the template is due to J. Yip. No row of Brouwer's
   table changes (all new orders are above 1300).
+- **Joint dataset, Steiner systems**: explicit block lists of Steiner systems S(2,8,v) for v = 1793, 1961, 2577, 2913
+  and S(2,9,v) for eighteen orders from 873 to 16497, each listed as undecided in the sources that reflect the
+  Handbook of Combinatorial Designs (2007): A. Kovaľ and I. Hetman, 13 December 2026 (doi:10.5281/zenodo.25137352;
+  page `steiner22.html`). The main ingredients are I. Hetman's S(2,8,225), S(2,9,289) and S(2,9,369). No row of
+  Brouwer's table changes (the block graphs have at least 10,573 vertices).
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -83,6 +88,7 @@ beyond them.
 | `srg442.html` | the joint census with D. Plummer on 442 points |
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
 | `srg232.html`, `srg225_261.html` | the two joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21) |
+| `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
@@ -193,6 +199,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, New strongly regular graphs of negative Latin square type NL_13(36) | [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712) |
 | A. Kovaľ and D. Plummer, Line-matching strongly regular graphs over GF(Q)^2: uniformity, obstructions, and Cayley graphs on the Frobenius group 2^8:3 | [10.5281/zenodo.24841496](https://doi.org/10.5281/zenodo.24841496) |
 | A. Kovaľ and J. Yip, Conference graphs from signed weighing-matrix units | [10.5281/zenodo.25087381](https://doi.org/10.5281/zenodo.25087381) |
+| A. Kovaľ and I. Hetman, Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs | [10.5281/zenodo.25137352](https://doi.org/10.5281/zenodo.25137352) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
