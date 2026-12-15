@@ -38,6 +38,13 @@ automorphisms, joint work and the open questions our papers state:
   2 December 2026 (doi:10.5281/zenodo.24760712, https://github.com/dylan-plummer/nl13-36). The construction and the
   family enumeration are D. Plummer's, proposed by GPT-6.2 Astra on his side; A. Kovaľ's part is the independent
   verification from the text and the searches for the routes to NL_11(36) and NL_12(36) (page `srg1296_nl13.html`).
+- **New graphs, joint work**: more than 2^206 pairwise non-isomorphic srg(868,300,110,100), and as many with the
+  complementary parameters (868,567,366,378): D. Plummer and A. Kovaľ, published 15 December 2026
+  (doi:10.5281/zenodo.25233831, https://github.com/dylan-plummer/srg868). Each graph has four vertices over every
+  vertex of the complement of our srg(217,66,15,22), joined by a signed contact matrix of order 651 with
+  S^2 = 5S + 50I; switching its signs gives the family. The construction is the binary case of A. Kovaľ's
+  hyperplane-slab template and of the lifting lemma of D. Plummer's srg(400,168,68,72) paper; the contact matrix was
+  found by GPT-6.3 Astra, as the note states (page `srg868.html`; graph files linked, not copied).
 - **No graph exists, by one uniform condition**: 70 further open complementary pairs with 96 ≤ v ≤ 1288 (the
   Bannai–Munemasa–Venkov lattice method extended to all strongly regular graphs with integral eigenvalues; 28 pairs
   by hand, 42 by enumerations repeated by at least two independent programs), and every parameter set of
@@ -87,6 +94,7 @@ beyond them.
 | `srg217.html`, `srg243_22.html`, `srg288_112.html`, `srg833.html`, `srg381.html` | one page per later construction paper |
 | `srg442.html` | the joint census with D. Plummer on 442 points |
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
+| `srg868.html` | the joint note with D. Plummer: more than 2^206 graphs srg(868,300,110,100) over the complement of srg(217,66,15,22) |
 | `srg232.html`, `srg225_261.html` | the two joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21) |
 | `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
@@ -200,6 +208,7 @@ sets of the full archive that are not copied here.
 | A. Kovaľ and D. Plummer, Line-matching strongly regular graphs over GF(Q)^2: uniformity, obstructions, and Cayley graphs on the Frobenius group 2^8:3 | [10.5281/zenodo.24841496](https://doi.org/10.5281/zenodo.24841496) |
 | A. Kovaľ and J. Yip, Conference graphs from signed weighing-matrix units | [10.5281/zenodo.25087381](https://doi.org/10.5281/zenodo.25087381) |
 | A. Kovaľ and I. Hetman, Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs | [10.5281/zenodo.25137352](https://doi.org/10.5281/zenodo.25137352) |
+| D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (868,300,110,100) | [10.5281/zenodo.25233831](https://doi.org/10.5281/zenodo.25233831) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

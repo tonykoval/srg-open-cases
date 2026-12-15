@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -41,6 +41,43 @@
   "correction-published": "correction published"
  },
  "results": [
+  {
+   "id": "srg868",
+   "title": "Strongly regular graphs with parameters (868,300,110,100)",
+   "type": "joint",
+   "kind": "construction",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [868,300,110,100]
+   ],
+   "parameters": "(868,300,110,100) and (868,567,366,378)",
+   "date": "2026-12-15",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25233831",
+   "concept_doi": "10.5281/zenodo.25233830",
+   "method_tag": "signed-contact-lift",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "second-build",
+    "two-sides-independent-programs"
+   ],
+   "status_current": "joint",
+   "map_status": "joint",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-14",
+    "note": "“?” when the note was written (table accessed 14 Dec 2026)"
+   },
+   "page": "srg868.html",
+   "flagship": true,
+   "code_url": "https://github.com/dylan-plummer/srg868",
+   "credit": "The base is the complement of A. Kovaľ’s srg(217,66,15,22), and the construction is the binary case of his hyperplane-slab template; the lifting lemma generalises the one in D. Plummer’s srg(400,168,68,72) paper, which listed this row among its targets. As the note states, the contact matrix, the switching family and a first version of the counting argument were found by GPT-6.3 Astra.",
+   "summary": "More than 2²⁰⁶ pairwise non-isomorphic srg(868,300,110,100), and as many on the complementary row: four vertices over every vertex of the complement of srg(217,66,15,22), joined along its edges by a signed contact matrix S of order 651 with S² = 5S + 50I; switching the signs at the 217 sites gives the family. None is the block graph of an S(2,10,280)."
+  },
   {
    "id": "steiner22_hetman",
    "title": "Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs",
