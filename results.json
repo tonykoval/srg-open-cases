@@ -43,6 +43,44 @@
  },
  "results": [
   {
+   "id": "srg196_75",
+   "title": "Strongly regular graphs with parameters (196,75,26,30)",
+   "type": "joint",
+   "kind": "construction",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [196,75,26,30]
+   ],
+   "parameters": "(196,75,26,30) and (196,120,74,72)",
+   "date": "2026-12-16",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25301633",
+   "concept_doi": "10.5281/zenodo.25301632",
+   "method_tag": "four-grid-reflection",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "graph6-verifier",
+    "second-build",
+    "two-sides-independent-programs"
+   ],
+   "status_current": "joint",
+   "map_status": "joint",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-15",
+    "note": "“?” when checked on 15 Dec 2026"
+   },
+   "page": "srg196_75.html",
+   "flagship": true,
+   "code_url": "https://github.com/dylan-plummer/srg196-75",
+   "credit": "As the note states, the construction, the six examples and the proofs are due to D. Plummer, found with GPT-6.3 Astra; A. Kovaľ contributed the record of earlier attempts, the search behind the completeness statement (Proposition 4.2), which D. Plummer’s programs repeated independently, and an independent rebuild and verification of all six graphs.",
+   "summary": "Six pairwise non-isomorphic srg(196,75,26,30), of negative Latin square type NL₅(14), and their complements (196,120,74,72): four 7 × 7 rook graphs, every two joined by a binary 7 × 7 array applied to coordinate differences, with the first coordinate reflected on the links among three of the grids. Strong regularity of the first example is proved by hand with a Fourier computation over 𝔽₇; under two conditions on the links the model has exactly these six graphs. None is vertex-transitive."
+  },
+  {
    "id": "srg640_736",
    "title": "No srg(640,243,66,108), (690,273,80,126), (726,300,95,144) or (736,315,106,156)",
    "type": "joint",

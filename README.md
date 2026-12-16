@@ -53,6 +53,14 @@ automorphisms, joint work and the open questions our papers state:
   S^2 = 5S + 50I; switching its signs gives the family. The construction is the binary case of A. Kovaľ's
   hyperplane-slab template and of the lifting lemma of D. Plummer's srg(400,168,68,72) paper; the contact matrix was
   found by GPT-6.3 Astra, as the note states (page `srg868.html`; graph files linked, not copied).
+- **New graphs, joint work**: six pairwise non-isomorphic srg(196,75,26,30) of negative Latin square type NL_5(14), and
+  their complements (196,120,74,72): D. Plummer and A. Kovaľ, published 16 December 2026
+  (doi:10.5281/zenodo.25301633, https://github.com/dylan-plummer/srg196-75). Four 7 x 7 rook graphs, every two joined
+  by a binary 7 x 7 array in the coordinate differences, with one coordinate reflected on the links among three of the
+  grids. As the note states, the construction, the six examples and the proofs are due to D. Plummer, found with GPT-6.3
+  Astra; A. Kovaľ contributed the record of earlier attempts, the search that shows that the model has exactly these six
+  graphs under two conditions (repeated independently by D. Plummer's programs) and an independent verification
+  (page `srg196_75.html`, graphs `data/six_75.g6`).
 - **No graph exists, by one uniform condition**: 70 further open complementary pairs with 96 ≤ v ≤ 1288 (the
   Bannai–Munemasa–Venkov lattice method extended to all strongly regular graphs with integral eigenvalues; 28 pairs
   by hand, 42 by enumerations repeated by at least two independent programs), and every parameter set of
@@ -103,6 +111,7 @@ beyond them.
 | `srg442.html` | the joint census with D. Plummer on 442 points |
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
 | `srg868.html` | the joint note with D. Plummer: more than 2^206 graphs srg(868,300,110,100) over the complement of srg(217,66,15,22) |
+| `srg196_75.html` | the joint note with D. Plummer: six graphs srg(196,75,26,30) on four 7 x 7 rook graphs with reflected links |
 | `srg232.html`, `srg225_261.html`, `srg640_736.html` | the three joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21); (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156) |
 | `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
@@ -218,6 +227,7 @@ sets of the full archive that are not copied here.
 | A. Kovaľ and I. Hetman, Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs | [10.5281/zenodo.25137352](https://doi.org/10.5281/zenodo.25137352) |
 | D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (868,300,110,100) | [10.5281/zenodo.25233831](https://doi.org/10.5281/zenodo.25233831) |
 | D. Plummer and A. Kovaľ, Four strongly regular graphs excluded by theta series of even unimodular lattices | [10.5281/zenodo.25258056](https://doi.org/10.5281/zenodo.25258056) |
+| D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (196,75,26,30) | [10.5281/zenodo.25301633](https://doi.org/10.5281/zenodo.25301633) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
