@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -14,6 +14,7 @@
   "hand-proof-part": "parts by hand",
   "computer-assisted": "computer-assisted",
   "farkas": "exact Farkas certificates",
+  "exact-certificates": "exact certificates",
   "lrat": "LRAT proofs",
   "two-checkers": "two proof checkers",
   "checked-unsat-proofs": "UNSAT proofs checked",
@@ -41,6 +42,48 @@
   "correction-published": "correction published"
  },
  "results": [
+  {
+   "id": "srg640_736",
+   "title": "No srg(640,243,66,108), (690,273,80,126), (726,300,95,144) or (736,315,106,156)",
+   "type": "joint",
+   "kind": "nonexistence",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [640,243,66,108],
+    [690,273,80,126],
+    [726,300,95,144],
+    [736,315,106,156]
+   ],
+   "parameters": "srg(640,243,66,108), srg(690,273,80,126), srg(726,300,95,144), srg(736,315,106,156)",
+   "date": "2026-12-15",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25258056",
+   "concept_doi": "10.5281/zenodo.25258055",
+   "method_tag": "lattice-theta-series",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "exact-certificates",
+    "same-model-control",
+    "two-sides-independent-programs",
+    "blind-referee"
+   ],
+   "status_current": "joint",
+   "map_status": "joint",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-15",
+    "note": "“?” for all four pairs when checked on 15 Dec 2026"
+   },
+   "page": "srg640_736.html",
+   "flagship": true,
+   "code_url": "https://github.com/dylan-plummer/srg-unimodular-theta-nonexistence",
+   "credit": "As the paper states, GPT-6.3 Astra found the proofs, Claude Opus 5.5 audited them and drafted the text, and D. Plummer verified every proof and computational claim; A. Kovaľ’s separate implementation, written from the text, reproduced every certificate. The lattice side grows out of the Bannai–Munemasa–Venkov method as extended to strongly regular graphs by A. Kovaľ.",
+   "summary": "A fourth-moment bound for an eigenspace of dimension 45 keeps dual vectors long; the vertex lattice is completed to even unimodular lattices of rank 48, whose harmonic theta series contradict the graph: by hand for 640 vertices, by exact certificates for 690, 726 and 736. The same approach in rank 24 excludes the Q-bipartite four-class scheme ⟨1092,21⟩; srg(546,225,96,90) itself stays open."
+  },
   {
    "id": "srg868",
    "title": "Strongly regular graphs with parameters (868,300,110,100)",

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>No srg(640,243,66,108), (690,273,80,126), (726,300,95,144) or (736,315,106,156)</title>
+<meta name="description" content="Joint paper of D. Plummer and A. Kovaľ: there are no strongly regular graphs with parameters (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156), nor with the complementary parameters. A fourth-moment bound for an eigenspace of dimension 45, even unimodular lattices of rank 48 and harmonic theta series; 640 by hand, 690, 726 and 736 with exact certificates. Also no Q-bipartite four-class scheme ⟨1092,21⟩.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html" aria-current="page"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-two Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Strongly regular graphs · nonexistence · joint work with D. Plummer</div>
+<h1>Four strongly regular graphs excluded by theta series: 640, 690, 726 and 736 vertices</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">The parameter sets (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156) and their complements were open in Brouwer's table. The joint paper of Dylan Plummer and Anton Kovaľ shows that no graph exists for any of the eight. No symmetry of the graph is assumed. In each case one eigenspace has dimension 45; the vertices give a lattice of rank 45, which is completed to even unimodular lattices of rank 48, and the theta series of these lattices contradict the graph. The same approach in rank 24 excludes an open association scheme on 1092 points.</p>
+  <div class="chips">
+    <span class="chip kill">no srg(640,243,66,108) and no srg(640,396,260,220)</span>
+    <span class="chip kill">no srg(690,273,80,126) and no srg(690,416,268,224)</span>
+    <span class="chip kill">no srg(726,300,95,144) and no srg(726,425,268,221)</span>
+    <span class="chip kill">no srg(736,315,106,156) and no srg(736,420,260,212)</span>
+    <span class="chip kill">no Q-bipartite four-class scheme ⟨1092,21⟩</span>
+    <span class="chip hand">640 by hand</span>
+    <span class="chip comp">690, 726 and 736 end in exact computer certificates</span>
+    <span class="chip">proofs found by GPT-6.3 Astra (paper, Use of AI)</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25258056">doi:10.5281/zenodo.25258056</a>
+    <span class="chip">preprint, version 1, published 15 Dec 2026 · CC BY 4.0</span>
+    <span class="chip">Brouwer's table: all four pairs “?” when checked on 15 Dec 2026</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-no" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">srg(640,243,66,108), srg(690,273,80,126), srg(726,300,95,144), srg(736,315,106,156)</dd></div>
+<div><dt>Result</dt><dd>Joint work · nonexistence</dd></div>
+<div><dt>Authors</dt><dd>D. Plummer, A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>15 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25258056">10.5281/zenodo.25258056</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>“?” for all four pairs when checked on 15 Dec 2026</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">parts by hand</span><span class="chip">computer-assisted</span><span class="chip">exact certificates</span><span class="chip">controls on graphs that exist</span><span class="chip">independent programs on two sides</span><span class="chip">blind referee</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25258056">Paper and data</a><a href="papers.html#no-h">Cite</a><a href="verify.html#v640">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">Why no graph with these parameters exists</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Result</dt><dd>No strongly regular graph has parameters (640,243,66,108), (690,273,80,126), (726,300,95,144) or (736,315,106,156), and none has the complementary parameters. Joint paper of D. Plummer and A. Kovaľ.</dd></div><div><dt>Idea</dt><dd>The vertices become vectors in a space of dimension 45 and generate a lattice. A bound on fourth moments shows that the vectors of its dual lattice cannot be short. Adding a lattice of rank 3 gives an even unimodular lattice of rank 48, and there the theta series leave too little freedom: the length gaps and the vectors that the graph supplies do not fit together.</dd></div><div><dt>Check</dt><dd>The proof for 640 vertices can be read on paper. The other three reduce to finitely many cases, each closed by a certificate in exact arithmetic: <a href="verify.html#v640">verify it yourself</a>.</dd></div></dl></div>
+    <figure><div class="fig"><svg viewBox="0 0 960 96" role="img" aria-label="Proof flow: the graph gives vertex vectors in an eigenspace of dimension 45; they generate an even lattice of rank 45 with few possible discriminant forms; a lattice of rank 3 is glued to it to give even unimodular lattices of rank 48; harmonic theta series give linear relations; the contradiction is by hand for 640 vertices and by exact certificates for 690, 726 and 736 vertices."><rect class="bx" x="8.0" y="12" width="174.4" height="72" rx="8"/><text x="95.2" y="36" text-anchor="middle">Graph</text><text class="s" x="95.2" y="54" text-anchor="middle">vertex vectors in</text><text class="s" x="95.2" y="70" text-anchor="middle">dimension 45</text><path class="ln" d="M184.4 48h9"/><path class="ah" d="M199.4 48l-7 -4v8z"/><rect class="bh" x="200.4" y="12" width="174.4" height="72" rx="8"/><text x="287.6" y="36" text-anchor="middle">Even lattice</text><text class="s" x="287.6" y="54" text-anchor="middle">no short dual vectors,</text><text class="s" x="287.6" y="70" text-anchor="middle">few discriminant forms</text><path class="ln" d="M376.8 48h9"/><path class="ah" d="M391.8 48l-7 -4v8z"/><rect class="bh" x="392.8" y="12" width="174.4" height="72" rx="8"/><text x="480.0" y="36" text-anchor="middle">Gluing</text><text class="s" x="480.0" y="54" text-anchor="middle">even unimodular</text><text class="s" x="480.0" y="70" text-anchor="middle">lattices of rank 48</text><path class="ln" d="M569.2 48h9"/><path class="ah" d="M584.2 48l-7 -4v8z"/><rect class="bh" x="585.2" y="12" width="174.4" height="72" rx="8"/><text x="672.4" y="36" text-anchor="middle">Theta series</text><text class="s" x="672.4" y="54" text-anchor="middle">relations between the</text><text class="s" x="672.4" y="70" text-anchor="middle">numbers of vectors</text><path class="ln" d="M761.6 48h9"/><path class="ah" d="M776.6 48l-7 -4v8z"/><rect class="bk" x="777.6" y="12" width="174.4" height="72" rx="8"/><text x="864.8" y="36" text-anchor="middle">No graph</text><text class="s" x="864.8" y="54" text-anchor="middle">640 by hand; 690, 726,</text><text class="s" x="864.8" y="70" text-anchor="middle">736 by certificates</text></svg></div><figcaption>The first four steps are common to the four proofs and are argued in the text of the paper. They differ in the last step. For 736 vertices the list of discriminant forms also rests on a lemma that uses computer certificates.</figcaption></figure>
+  </div>
+</section>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">The rows</div>
+  <h2 id="row-h">What was known</h2>
+  <p>All four sets pass the usual tests: integral eigenvalues and multiplicities, the Krein conditions and the absolute bound. All four pairs were marked “?” in Brouwer's table when the authors checked it on 15 December 2026. The row of (640,243,66,108) carries a comment there that a Krein parameter vanishes (q<sup>2</sup><sub>22</sub> = 0); for the other three the corresponding Krein parameter is positive but small. The restricted eigenvalues, with multiplicities as exponents:</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>parameters</th><th>eigenvalues</th><th>complement</th><th>eigenvalues</th></tr></thead>
+    <tbody>
+      <tr><td class="num">(640,243,66,108)</td><td class="num">3<sup>594</sup>, −45<sup>45</sup></td><td class="num">(640,396,260,220)</td><td class="num">44<sup>45</sup>, −4<sup>594</sup></td></tr>
+      <tr><td class="num">(690,273,80,126)</td><td class="num">3<sup>644</sup>, −49<sup>45</sup></td><td class="num">(690,416,268,224)</td><td class="num">48<sup>45</sup>, −4<sup>644</sup></td></tr>
+      <tr><td class="num">(726,300,95,144)</td><td class="num">3<sup>680</sup>, −52<sup>45</sup></td><td class="num">(726,425,268,221)</td><td class="num">51<sup>45</sup>, −4<sup>680</sup></td></tr>
+      <tr><td class="num">(736,315,106,156)</td><td class="num">3<sup>690</sup>, −53<sup>45</sup></td><td class="num">(736,420,260,212)</td><td class="num">52<sup>45</sup>, −4<sup>690</sup></td></tr>
+    </tbody>
+  </table></div>
+  <p>The paper notes that for these sets the discriminant-form condition behind our <a href="bmv.html">70 pairs</a> does not decide the question on its own. It uses the same lattice side and adds the fourth moment and the theta series.</p>
+</section>
+
+<section aria-labelledby="m-h">
+  <div class="eyebrow">Method</div>
+  <h2 id="m-h">The common part</h2>
+  <ol>
+    <li><strong>Vectors.</strong> Projecting the vertices to the eigenspace of dimension 45, suitably scaled, gives vectors p<sub>1</sub>, …, p<sub>n</sub> whose differences generate an even lattice. Every vector x of the dual lattice has inner products ⟨x, p<sub>i</sub>⟩ that all lie in one residue class modulo 1.</li>
+    <li><strong>A fourth-moment bound (Lemma 2.1).</strong> The sum of the fourth powers of these inner products is bounded in terms of the length of x, and the bound becomes sharper, by a penalty in the cubic moment, when the Krein parameter is small. Together with the residue class it forces every nonzero dual vector to be long: for all four graphs its squared length is above 2.7, so it is longer than a root.</li>
+    <li><strong>Few discriminant forms.</strong> A maximal even overlattice has an anisotropic discriminant form, and Milgram's formula leaves two possible forms for 640 vertices and four each for 690 and 726. For 736 vertices two remain after the extra step described below.</li>
+    <li><strong>Rank 48.</strong> Gluing an explicit lattice of rank 3 gives an even unimodular lattice of rank 48. Its theta series with harmonic coefficients are modular forms for SL<sub>2</sub>(ℤ), which gives linear relations between the numbers of vectors of squared length 0, 2, 4 and 6.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="four-h">
+  <div class="eyebrow">The four proofs</div>
+  <h2 id="four-h">What is by hand and what is a certificate</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>vertices</th><th>how the contradiction arises</th><th>kind of proof</th></tr></thead>
+    <tbody>
+      <tr><td class="num">640<br>Theorem 1.1</td><td>The cubic moment vanishes. A translate of the rank-48 lattice must contain at least 1280 vectors of squared length 7/2, two for each vertex, while a theta identity allows at most 428.</td><td><strong>By hand</strong>, complete in the text; a program checks the arithmetic</td></tr>
+      <tr><td class="num">690<br>Theorem 1.2</td><td>Four discriminant forms, with lattice determinants 184, 598, 2392 and 7774. For each, an integer combination of the theta relations and inequalities must be nonpositive, although all its coefficients are positive and the zero vector is counted once.</td><td>Reduction in the text; <strong>four exact integer linear certificates</strong></td></tr>
+      <tr><td class="num">726<br>Theorem 1.3</td><td>Linear information is not enough. The proof also follows products of the cubic and quartic moments and the inner products of their gradients, which span a space of polynomials closed under the Laplacian. Four discriminant forms, one of determinant 242, two of determinant 1210 and one of determinant 6050.</td><td>Reduction in the text; <strong>four exact certificates</strong> that combine linear equations with positive semidefinite moment matrices</td></tr>
+      <tr><td class="num">736<br>Theorem 1.4</td><td>A second lift turns the graph into 736 equiangular lines in dimension 46. A lemma on its integral lift in rank 47 fixes the 7-part of the discriminant form, and two forms remain, of determinants 644 and 5152. The theta relations allow at most 142 and 629 vectors in the class of the vertices; a graph needs 736.</td><td>Reduction in the text; <strong>six exact certificates</strong> with finite enumerations for the lemma and <strong>two exact certificates</strong> for the bounds</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="sch-h">
+  <div class="eyebrow">Beyond strongly regular graphs</div>
+  <h2 id="sch-h">A scheme on 1092 points (Theorem 7.1)</h2>
+  <p>There is no Q-polynomial association scheme with Krein array {21, 20, 245/13, 14; 1, 28/13, 7, 21}, the entry ⟨1092,21⟩ in the tables of feasible Q-bipartite four-class schemes. More generally, no srg(546,225,96,90) has a symmetric signing W of its adjacency matrix (each edge gets one sign ±1) with W<sup>2</sup> = 72W + 225I. The proof works in rank 24: the lattice of rank 21 is completed to an odd unimodular lattice whose even neighbour has no roots, a moment of degree eight forces the known graph on 162 points, srg(162,56,10,24), and a count then gives 5184 ≤ 5120. One lemma, the list of 840 admissible lines, is a computer enumeration.</p>
+  <p><strong>Still open.</strong> The theorem does not decide srg(546,225,96,90) itself: whether a graph with these parameters exists, without the signing, remains open, and so does the scheme ⟨1092,26⟩. The proof for 736 vertices also rules out certain equitable partitions of an srg(736,364,204,156) and an srg(735,416,256,208) (Remark 6.2); it does not exclude those graphs.</p>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Who did what</h2>
+  <p>The paper is joint, with D. Plummer as first author. As its section on the use of AI states: GPT-6.3 Astra (OpenAI) found the five proofs and wrote first notes with the programs; Claude Opus 5.5 (Anthropic) audited the proofs, wrote a set of independent checks and drafted the text; D. Plummer verified every proof and every computational claim. The lemma used for 736 vertices adapts certificates from earlier unpublished work of D. Plummer.</p>
+  <p>A. Kovaľ's part, as the paper describes it: the lattice side grows out of the method of Bannai, Munemasa and Venkov in the form he extended to strongly regular graphs (<a href="bmv.html">70 pairs</a>), used before in the joint proofs for <a href="srg232.html">232</a> and <a href="srg225_261.html">225 and 261</a> vertices; and he made the independent verification described below. The fourth moment and the case of a vanishing Krein parameter continue two earlier preprints of D. Plummer (<a href="https://doi.org/10.5281/zenodo.25239815">doi:10.5281/zenodo.25239815</a>, <a href="https://doi.org/10.5281/zenodo.24747905">doi:10.5281/zenodo.24747905</a>).</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Programs in the repository.</strong> For each of the five results a program checks the constants and rebuilds and sums the certificates in exact arithmetic; for 690, 726, 736 and the scheme a second calculation repeats the decisive part.</li>
+    <li><strong>Controls.</strong> The moment bounds are tested on the triangular graph T(5), and the theta relations on known even unimodular lattices. In the checks written from the text for 726 and 736, negative controls are included; for 726, changing a single convention makes the check fail.</li>
+    <li><strong>Checks written from the text.</strong> A further directory of the repository rebuilds the lists of discriminant forms and all certificate systems from the description in the paper.</li>
+    <li><strong>The second author's verification.</strong> A. Kovaľ's separate implementation, written with Claude Opus 5.5 from the text of the paper and without the first author's programs, covers every certificate of the paper and reproduced all of them.</li>
+    <li><strong>Blind reading.</strong> A blind reading of the draft by a second model, Claude Fable, found no mathematical error.</li>
+  </ul>
+  <p class="muted">The independent checks in the repository and the second author's implementation were both written with Claude Opus 5.5, so they are separate in authorship and code, not in the model used. The paper is a preprint and has not been peer-reviewed.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files</h2>
+  <p>The paper is archived on Zenodo, <a href="https://doi.org/10.5281/zenodo.25258056">doi:10.5281/zenodo.25258056</a>. The certificates and programs are in the repository <a href="https://github.com/dylan-plummer/srg-unimodular-theta-nonexistence">github.com/dylan-plummer/srg-unimodular-theta-nonexistence</a>. Nothing is copied to this site. The paper describes these directories:</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>path</th><th>content</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">verify/srg640/</td><td>arithmetic of the proof for 640 vertices: adjacency algebra, length gaps, discriminant forms, theta expansions</td></tr>
+      <tr><td class="mono">verify/srg690/</td><td>the four linear systems and their integer certificates, with a second implementation of the rows used</td></tr>
+      <tr><td class="mono">verify/srg726/</td><td>the four certificates with moment matrices, the list of completions, and a second calculation</td></tr>
+      <tr><td class="mono">verify/srg736/</td><td>the six certificates of the lemma, the two bounds for the vertex class, and a second calculation</td></tr>
+      <tr><td class="mono">verify/qbip1092/</td><td>the graph on 162 points and the enumeration of the 840 admissible lines</td></tr>
+      <tr><td class="mono">verify/independent/</td><td>the checks written independently from the text, for all five results</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>D. Plummer and A. Kovaľ, <em>Four strongly regular graphs excluded by theta series of even unimodular lattices</em>, preprint, version 1, Zenodo, 15 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25258056">doi:10.5281/zenodo.25258056</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25258055">doi:10.5281/zenodo.25258055</a>). Repository: <a href="https://github.com/dylan-plummer/srg-unimodular-theta-nonexistence">github.com/dylan-plummer/srg-unimodular-theta-nonexistence</a>.</p>
+  <p class="muted">As stated in the paper: GPT-6.3 Astra (OpenAI) found the proofs and wrote first notes and programs; Claude Opus 5.5 (Anthropic) audited the proofs, wrote the independent checks and drafted the text; the first author verified every proof and every computational claim; the second author's separate implementation, written with Claude Opus 5.5 from the text, reproduced every certificate; a blind reading by a second model (Claude Fable) found no mathematical error.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint paper: <a href="https://doi.org/10.5281/zenodo.25258056">doi:10.5281/zenodo.25258056</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab.html">A. E. Brouwer</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 16 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

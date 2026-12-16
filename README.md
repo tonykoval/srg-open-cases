@@ -15,6 +15,14 @@ automorphisms, joint work and the open questions our papers state:
   (261,176,112,132) and no partial geometry pg(8,21,6): A. Kovaľ and D. Plummer, published 7 December 2026
   (doi:10.5281/zenodo.24905903); the paper states that the nonexistence for 225 is the result of D. Plummer, and the
   exclusions for 261 were found independently on both sides (page `srg225_261.html`).
+- **No graph exists, joint work**: srg(640,243,66,108), srg(690,273,80,126), srg(726,300,95,144) and
+  srg(736,315,106,156), hence also (640,396,260,220), (690,416,268,224), (726,425,268,221) and (736,420,260,212):
+  D. Plummer and A. Kovaľ, published 15 December 2026 (doi:10.5281/zenodo.25258056,
+  https://github.com/dylan-plummer/srg-unimodular-theta-nonexistence). Theta series of even unimodular lattices of
+  rank 48; 640 is a proof by hand, the other three end in exact certificates. As the paper states, GPT-6.3 Astra found
+  the proofs, and A. Kovaľ's separate implementation, written from the text, reproduced every certificate. The paper
+  also excludes the Q-bipartite four-class scheme <1092,21>; srg(546,225,96,90) itself stays open
+  (page `srg640_736.html`).
 - **Related joint results**: distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test
   (D. Plummer and A. Kovaľ, public note, https://github.com/dylan-plummer/2-adic-frame-test; page `drg.html`).
 - **Joint paper, orders above the table**: conference graphs from signed weighing-matrix units: J. Yip's template
@@ -95,7 +103,7 @@ beyond them.
 | `srg442.html` | the joint census with D. Plummer on 442 points |
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
 | `srg868.html` | the joint note with D. Plummer: more than 2^206 graphs srg(868,300,110,100) over the complement of srg(217,66,15,22) |
-| `srg232.html`, `srg225_261.html` | the two joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21) |
+| `srg232.html`, `srg225_261.html`, `srg640_736.html` | the three joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21); (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156) |
 | `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
@@ -209,6 +217,7 @@ sets of the full archive that are not copied here.
 | A. Kovaľ and J. Yip, Conference graphs from signed weighing-matrix units | [10.5281/zenodo.25087381](https://doi.org/10.5281/zenodo.25087381) |
 | A. Kovaľ and I. Hetman, Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs | [10.5281/zenodo.25137352](https://doi.org/10.5281/zenodo.25137352) |
 | D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (868,300,110,100) | [10.5281/zenodo.25233831](https://doi.org/10.5281/zenodo.25233831) |
+| D. Plummer and A. Kovaľ, Four strongly regular graphs excluded by theta series of even unimodular lattices | [10.5281/zenodo.25258056](https://doi.org/10.5281/zenodo.25258056) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
