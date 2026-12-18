@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>No generalized quadrangle of order (4,12)</title>
+<meta name="description" content="Joint note of D. Plummer and A. Kovaľ: there is no generalized quadrangle of order (4,12), and none of order (12,4). A local theorem on strongly regular graphs with parameters (245,52,3,13) and a neighbourhood 13K4, proved by projecting the eigenspace of −13 to signed triples in Z^9; the parameter set (245,52,3,13) itself stays open.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html" aria-current="page">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-two Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Generalized quadrangles · nonexistence · joint work with D. Plummer</div>
+<h1>There is no generalized quadrangle of order (4,12)</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">The point graph of a generalized quadrangle of order (4,12) would be a strongly regular graph with parameters (245,52,3,13) in which the neighbours of every point form 13 disjoint cliques K<sub>4</sub>. The joint note of Dylan Plummer and Anton Kovaľ proves a local statement about such graphs that the quadrangle cannot satisfy, so there is no generalized quadrangle of order (4,12), and by duality none of order (12,4). No symmetry is assumed. The note excludes the quadrangle, not the graph: <strong>the parameter set (245,52,3,13) stays open.</strong></p>
+  <div class="chips">
+    <span class="chip kill">no generalized quadrangle of order (4,12) or (12,4)</span>
+    <span class="chip">srg(245,52,3,13) and its complement (245,192,152,144) remain open</span>
+    <span class="chip hand">proof by hand; finite steps checked by exact programs</span>
+    <span class="chip">Section 4 proof found by GPT-6.3 Astra (note, use of AI)</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25393020">doi:10.5281/zenodo.25393020</a>
+    <span class="chip">preprint, version 1.0 of 17 Dec 2026, published 18 Dec 2026 · CC BY 4.0</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-no" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">GQ(4,12) and GQ(12,4); point graph parameters (245,52,3,13), which stay open</dd></div>
+<div><dt>Result</dt><dd>Joint work · nonexistence (geometry; the srg row stays open)</dd></div>
+<div><dt>Authors</dt><dd>D. Plummer, A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>18 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25393020">10.5281/zenodo.25393020</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>the row (245,52,3,13) stays open: the note excludes the quadrangle, not every graph with these parameters</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">proof by hand</span><span class="chip">computer-assisted</span><span class="chip">independent programs on two sides</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25393020">Paper and data</a><a href="papers.html#joint-h">Cite</a><a href="verify.html#vgq412">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">Why the quadrangle cannot exist</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Result</dt><dd>No generalized quadrangle of order (4,12) or (12,4) exists. More precisely: in a strongly regular graph with parameters (245,52,3,13), a vertex whose neighbourhood is 13K<sub>4</sub> always has, outside itself and its neighbours, an edge whose two ends do not have exactly one common neighbour in that neighbourhood. In the point graph of the quadrangle every such edge has exactly one, so the quadrangle is impossible.</dd></div><div><dt>Idea</dt><dd>Project the eigenspace of the eigenvalue −13 away from a point and its 52 neighbours. The 192 remaining vertices give vectors that a short lattice argument identifies as signed triples in ℤ<sup>9</sup>. If every exterior edge had exactly one common neighbour in the neighbourhood, two moment inequalities would put the supports of these triples on the lines of the affine plane AG(2,3), and a trace identity on the neighbourhoods of the neighbours would give every exterior vertex at least 13 neighbours with its own support, while the averages allow only 3.</dd></div><div><dt>Check</dt><dd>The proof is by hand. Its finite steps were checked in exact arithmetic by separate programs on both sides; the programs are public.</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">Context</div>
+  <h2 id="row-h">What was known</h2>
+  <p>By the divisibility conditions and Higman's inequality a generalized quadrangle of order (4,t) has t ∈ {1, 2, 4, 6, 8, 11, 12, 16}. Before this note the orders (4,11) and (4,12) were the open cases with first parameter 4, and among the quadrangles of order (q, q² − q), open for every q ≥ 4, (4,12) was the first. Our earlier note on <a href="gq.html">two discriminant conditions</a> does not reach (4,12), because s + t = 16 is divisible by four, and Afton and Swartz had shown that the automorphism group of such a quadrangle would be intransitive on points and on lines.</p>
+  <p>The point graph would be an srg(245,52,3,13), a parameter set marked “?” in Brouwer's table. A graph with these parameters need not come from a quadrangle: its neighbourhoods need not be 13K<sub>4</sub>, and even when one is, the edges outside it need not behave as lines do. The note decides neither the graph nor its complement (245,192,152,144).</p>
+</section>
+
+<section aria-labelledby="m-h">
+  <div class="eyebrow">Method</div>
+  <h2 id="m-h">The proof in four steps</h2>
+  <ol>
+    <li><strong>Projection at a point (Section 2).</strong> The Gram matrix of the eigenvalue −13 has rank 49. Fix a vertex x whose neighbourhood is 13K<sub>4</sub>. Every other vertex has one neighbour in each K<sub>4</sub>, which records a word of length 13 over four letters; the 192 words form an orthogonal array OA(192,13,4,2). Projecting away from x and its neighbours leaves a residual space of dimension 9.</li>
+    <li><strong>Signed triples (Section 3).</strong> Twice the residual vectors span an integral lattice of rank 9 whose determinant is a power of 2. Passing to overlattices and using the classification of unimodular lattices of rank 9 and 10, every case except ℤ<sup>9</sup> is excluded, one of them by a short bound on integral eigenvectors. So each of the 192 vertices carries a vector with three entries ±1 and six zeros.</li>
+    <li><strong>Supports on AG(2,3) (Section 4).</strong> Assume that every edge outside x and its neighbours has exactly one common neighbour among them. Averages of products of positive semidefinite kernels then force every pair of coordinates into exactly 16 supports, and the distinct supports form a Steiner triple system on nine points, each used 16 times.</li>
+    <li><strong>The contradiction (Section 4).</strong> On the 48 exterior neighbours of a neighbour of x a trace identity shows that a vertex and its three neighbours there have triples summing to zero. Since a Steiner triple system on nine points contains no Pasch configuration, every exterior vertex then has at least 13 neighbours with its own support, whereas the moment identities give 3 on average. In the point graph of a quadrangle the assumption holds (Section 5), so no quadrangle exists.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="open-h">
+  <div class="eyebrow">What remains open</div>
+  <h2 id="open-h">The graph srg(245,52,3,13)</h2>
+  <p>The note states that the strongly regular graphs with parameters (245,52,3,13) remain undecided. It records what its local theorem says about them: an edge on a 5-clique always has exactly one common neighbour in such a neighbourhood, so a vertex with neighbourhood 13K<sub>4</sub> has at least two neighbours whose neighbourhoods are not 13K<sub>4</sub>, and not every edge of the graph lies in a 5-clique. For this neighbourhood type it also gives a converse: a graph with a vertex of neighbourhood 13K<sub>4</sub> exists if and only if an orthogonal array OA(192,13,4,2) and a signed-triple matrix exist with three stated matrix conditions. A two-point linear program on the product of the Hamming scheme H(13,4) and the scheme of signed triples is feasible without the quadrangle assumption.</p>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Who did what</h2>
+  <p>The note is joint, with D. Plummer as first author. As its section on checks and AI use states, the proof of the local theorem in Section 4 was found by GPT-6.3 Astra (OpenAI) during a review of an earlier version, whose proof used an exact certificate of a two-point linear program together with the lines of the quadrangle; A. Kovaľ had first found the exact average of three same-support collinear points as the value at the single feasible point of that program, which the hand proof now recovers. On D. Plummer's side the programs, checks and drafts were produced with Claude Opus 5.5 (Anthropic) under his direction; on A. Kovaľ's side Claude Opus and Claude Fable (Anthropic) were used.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>First author.</strong> Two independently written programs check in exact arithmetic the kernel formulas on all ordered pairs of the 672 signed triples, the moment identities on all pair types, and the local step of the proof over all signed triples on AG(2,3); one of them also checks that no Steiner triple system on nine points contains a Pasch configuration and that the averaged constraints have a unique solution. A third program verifies exactly that the two-point program is feasible.</li>
+    <li><strong>Second author.</strong> From the text of the published version, A. Kovaľ re-derived Sections 4 and 5 by hand, taking Theorem 3.1 and the residual identity of Section 2 as given, and checked with a separately written program in exact integer arithmetic the kernel formula and the cube expansion on all ordered pairs of the 672 signed triples, the absence of Pasch configurations in all 840 labelled Steiner triple systems on nine points, the local step over all signed triples on AG(2,3), and the uniqueness of the averaged pair-type table. The two-point program was not re-run on this side.</li>
+    <li><strong>Earlier version.</strong> From an earlier version, the second author checked the constructions of Sections 2 and 3 (the residual Gram matrix and its rank, and agreement in exactly one position on lines) on the known quadrangles of orders (4,1), (4,2), (4,4), (4,8) and (4,16). The lattice step of Section 3 has no counterpart on these.</li>
+  </ul>
+  <p class="muted">The two sets of checks were made without access to each other's code, but partly with models of the same family, so, as the note says, they are independent in procedure, not in tools. The classification of unimodular lattices of rank 9 and 10 is used as cited. The note is a preprint and has not been peer-reviewed.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files</h2>
+  <p>The note and its checks are archived on Zenodo, <a href="https://doi.org/10.5281/zenodo.25393020">doi:10.5281/zenodo.25393020</a>. The repository is <a href="https://github.com/dylan-plummer/gq412">github.com/dylan-plummer/gq412</a>. Nothing is copied to this site.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>D. Plummer and A. Kovaľ, <em>There is no generalized quadrangle of order (4,12)</em>, preprint, version 1.0 (17 December 2026), Zenodo, published 18 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25393020">doi:10.5281/zenodo.25393020</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25393019">doi:10.5281/zenodo.25393019</a>). Repository: <a href="https://github.com/dylan-plummer/gq412">github.com/dylan-plummer/gq412</a>.</p>
+  <p class="muted">As stated in the note: both authors used AI assistance in writing the programs and in checking the proof line by line; the proof of Theorem 1.1 in Section 4 was found by GPT-6.3 Astra (OpenAI), which also wrote two of the check programs; the authors are responsible for all content.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint note: <a href="https://doi.org/10.5281/zenodo.25393020">doi:10.5281/zenodo.25393020</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab.html">A. E. Brouwer</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 18 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

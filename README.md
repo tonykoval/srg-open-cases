@@ -30,8 +30,15 @@ automorphisms, joint work and the open questions our papers state:
   determinant 36 over the 36 general Bacher-Venkov lattices of rank 28. As the note states, the proof was found on
   D. Plummer's side with GPT-6.3 Astra and the rank-30 computation is his; A. Kovaľ checked the hand proof and the
   rank-28 computation independently (page `srg189.html`).
+- **Joint work, no row decided**: there is no generalized quadrangle of order (4,12), and none of order (12,4):
+  D. Plummer and A. Kovaľ, published 18 December 2026 (doi:10.5281/zenodo.25393020, https://github.com/dylan-plummer/gq412).
+  A local theorem on srg(245,52,3,13) with a neighbourhood 13K4 (signed triples in Z^9, supports on AG(2,3), a trace
+  identity); the parameter set (245,52,3,13) itself stays open. As the note states, the proof of the local theorem was
+  found by GPT-6.3 Astra; A. Kovaľ re-derived Sections 4 and 5 by hand and checked their finite steps with a separately
+  written exact program (page `gq412.html`).
 - **Related joint results**: distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test
-  (D. Plummer and A. Kovaľ, public note, https://github.com/dylan-plummer/2-adic-frame-test; page `drg.html`).
+  (D. Plummer and A. Kovaľ, draft public since 2 December 2026, version 1.0 published 18 December 2026,
+  doi:10.5281/zenodo.25394238, https://github.com/dylan-plummer/2-adic-frame-test; page `drg.html`).
 - **Joint paper, orders above the table**: conference graphs from signed weighing-matrix units: J. Yip's template
   (Paley(q^2) fibres over a conference graph, joined by line incidences) in general form; a conference graph on
   q^2(3q+4) vertices for every prime power q ≡ 7 (mod 8) with 3q+4 prime, and conference graphs on 51,313, 426,337
@@ -120,6 +127,8 @@ beyond them.
 | `srg868.html` | the joint note with D. Plummer: more than 2^206 graphs srg(868,300,110,100) over the complement of srg(217,66,15,22) |
 | `srg196_75.html` | the joint note with D. Plummer: six graphs srg(196,75,26,30) on four 7 x 7 rook graphs with reflected links |
 | `srg232.html`, `srg225_261.html`, `srg640_736.html`, `srg189.html` | the four joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21); (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156); (189,60,27,15) |
+| `gq412.html` | the joint note with D. Plummer: no generalized quadrangle of order (4,12); the row (245,52,3,13) stays open |
+| `drg.html` | the joint note with D. Plummer on distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test |
 | `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
@@ -227,7 +236,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, Strongly regular graphs on 442 points from line pieces in two conference two-graphs | [10.5281/zenodo.24480463](https://doi.org/10.5281/zenodo.24480463) |
 | A. Kovaľ and D. Plummer, There is no strongly regular graph with parameters (232,77,36,20) | [10.5281/zenodo.24731839](https://doi.org/10.5281/zenodo.24731839) |
 | A. Kovaľ and D. Plummer, There are no strongly regular graphs with parameters (225,96,51,33) and (261,84,39,21) | [10.5281/zenodo.24905903](https://doi.org/10.5281/zenodo.24905903) |
-| D. Plummer and A. Kovaľ, Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test (note) | [github.com/dylan-plummer/2-adic-frame-test](https://github.com/dylan-plummer/2-adic-frame-test) |
+| D. Plummer and A. Kovaľ, Distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test | [10.5281/zenodo.25394238](https://doi.org/10.5281/zenodo.25394238) |
 | D. Plummer and A. Kovaľ, New strongly regular graphs of negative Latin square type NL_13(36) | [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712) |
 | A. Kovaľ and D. Plummer, Line-matching strongly regular graphs over GF(Q)^2: uniformity, obstructions, and Cayley graphs on the Frobenius group 2^8:3 | [10.5281/zenodo.24841496](https://doi.org/10.5281/zenodo.24841496) |
 | A. Kovaľ and J. Yip, Conference graphs from signed weighing-matrix units | [10.5281/zenodo.25087381](https://doi.org/10.5281/zenodo.25087381) |
@@ -236,6 +245,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, Four strongly regular graphs excluded by theta series of even unimodular lattices | [10.5281/zenodo.25258056](https://doi.org/10.5281/zenodo.25258056) |
 | D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (196,75,26,30) | [10.5281/zenodo.25301633](https://doi.org/10.5281/zenodo.25301633) |
 | D. Plummer and A. Kovaľ, There is no strongly regular graph with parameters (189,60,27,15) | [10.5281/zenodo.25336374](https://doi.org/10.5281/zenodo.25336374) |
+| D. Plummer and A. Kovaľ, There is no generalized quadrangle of order (4,12) | [10.5281/zenodo.25393020](https://doi.org/10.5281/zenodo.25393020) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

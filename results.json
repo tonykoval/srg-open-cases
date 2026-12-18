@@ -43,6 +43,38 @@
  },
  "results": [
   {
+   "id": "gq412",
+   "title": "No generalized quadrangle of order (4,12)",
+   "type": "joint",
+   "kind": "nonexistence (geometry; the srg row stays open)",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "GQ(4,12) and GQ(12,4); point graph parameters (245,52,3,13), which stay open",
+   "date": "2026-12-18",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25393020",
+   "concept_doi": "10.5281/zenodo.25393019",
+   "method_tag": "local-eigenspace-projection",
+   "badges": [
+    "hand-proof",
+    "computer-assisted",
+    "two-sides-independent-programs"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": "?",
+    "date": null,
+    "note": "the row (245,52,3,13) stays open: the note excludes the quadrangle, not every graph with these parameters"
+   },
+   "page": "gq412.html",
+   "code_url": "https://github.com/dylan-plummer/gq412",
+   "credit": "As the note states, the proof of the local theorem in Section 4 was found by GPT-6.3 Astra during a review of an earlier version; A. Kovaľ first found the exact average that the hand proof recovers, re-derived Sections 4 and 5 by hand and checked their finite steps with a separately written exact program, and earlier checked the constructions of Sections 2 and 3 on the known quadrangles of order (4,t).",
+   "summary": "In a strongly regular graph with parameters (245,52,3,13), a vertex with neighbourhood 13K4 always has an exterior edge whose ends do not have exactly one common neighbour in that neighbourhood; projecting the (−13)-eigenspace gives signed triples in Z^9, moment inequalities put their supports on AG(2,3), and a trace identity gives a contradiction. Hence no generalized quadrangle of order (4,12) or (12,4). The strongly regular graphs (245,52,3,13) remain undecided."
+  },
+  {
    "id": "srg189",
    "title": "No srg(189,60,27,15)",
    "type": "joint",
@@ -424,11 +456,11 @@
    ],
    "rows": [],
    "parameters": "distance-regular arrays and Q-polynomial schemes",
-   "date": "2026-12-02",
-   "date_precision": "public since (note dated 1 Dec 2026)",
-   "doi": null,
+   "date": "2026-12-18",
+   "date_precision": "published (public draft since 2 Dec 2026)",
+   "doi": "10.5281/zenodo.25394238",
    "url": "https://github.com/dylan-plummer/2-adic-frame-test",
-   "concept_doi": null,
+   "concept_doi": "10.5281/zenodo.25394237",
    "method_tag": "2-adic-frame-test",
    "badges": [
     "both-authors-independent-programs",
@@ -442,7 +474,7 @@
     "note": "outside Brouwer’s table of strongly regular graphs"
    },
    "page": "drg.html",
-   "summary": "No distance-regular graph with intersection array {50,42,9; 1,2,42}; 101 antipodal covers of Kₙ with n ≤ 1300 fail the test, 63 of them new as far as known; six open entries of Williford’s tables fail."
+   "summary": "No distance-regular graph with intersection array {50,42,9; 1,2,42}; 101 antipodal covers of Kₙ with n ≤ 1300 fail the test, 55 of them outside the comparisons with classical conditions, Dakessian’s rank congruence and Kovaľ’s theorem on pseudo-generalized quadrangles; three infinite families of covers; six open entries of Williford’s tables fail."
   },
   {
    "id": "srg1296_nl13",
