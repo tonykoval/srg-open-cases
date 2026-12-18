@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -42,6 +42,44 @@
   "correction-published": "correction published"
  },
  "results": [
+  {
+   "id": "srg189",
+   "title": "No srg(189,60,27,15)",
+   "type": "joint",
+   "kind": "nonexistence",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [189,60,27,15]
+   ],
+   "parameters": "(189,60,27,15) and (189,128,82,96)",
+   "date": "2026-12-18",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25336374",
+   "concept_doi": "10.5281/zenodo.25336373",
+   "method_tag": "lattice-classification",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "exact-certificates",
+    "two-sides-independent-programs",
+    "independent-audit"
+   ],
+   "status_current": "joint",
+   "map_status": "joint",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-16",
+    "note": "“?” on 16 Dec 2026, with the comment “pg(8,15,6)?” on the complementary row"
+   },
+   "page": "srg189.html",
+   "flagship": true,
+   "code_url": "https://github.com/dylan-plummer/srg189-nonexistence",
+   "credit": "As the note states, the proof and the programs in verify/ are due to D. Plummer, found with GPT-6.3 Astra, and the rank-30 computation was carried out by him; A. Kovaľ contributed the lattice method and the ledger of attempts from which the work started, and checked the hand proof and the rank-28 computation independently.",
+   "summary": "The 15-eigenspace gives an even lattice of rank 28 without roots and of determinant 9 or 36. For determinant 9 it glues to a unimodular lattice of rank 30 whose two characteristic lines of norm 6 put the vertex vectors in a slice of 315 vectors, and none of the 82,323,107 lattices of the Chenevier–Taïbi classification admits them; for determinant 36 harmonic theta series give a fourth-moment identity modulo 3 that fails on all 36 general Bacher–Venkov lattices of rank 28. Hence also no partial geometry pg(8,15,6)."
+  },
   {
    "id": "srg196_75",
    "title": "Strongly regular graphs with parameters (196,75,26,30)",

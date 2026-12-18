@@ -23,6 +23,13 @@ automorphisms, joint work and the open questions our papers state:
   the proofs, and A. Kovaľ's separate implementation, written from the text, reproduced every certificate. The paper
   also excludes the Q-bipartite four-class scheme <1092,21>; srg(546,225,96,90) itself stays open
   (page `srg640_736.html`).
+- **No graph exists, joint work**: srg(189,60,27,15), hence also (189,128,82,96) and no partial geometry pg(8,15,6):
+  D. Plummer and A. Kovaľ, published 18 December 2026 (doi:10.5281/zenodo.25336374,
+  https://github.com/dylan-plummer/srg189-nonexistence). The 15-eigenspace gives an even rootless lattice of rank 28 and determinant 9
+  or 36; determinant 9 is closed over the 82,323,107 lattices of rank 30 of the Chenevier-Taibi classification,
+  determinant 36 over the 36 general Bacher-Venkov lattices of rank 28. As the note states, the proof was found on
+  D. Plummer's side with GPT-6.3 Astra and the rank-30 computation is his; A. Kovaľ checked the hand proof and the
+  rank-28 computation independently (page `srg189.html`).
 - **Related joint results**: distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test
   (D. Plummer and A. Kovaľ, public note, https://github.com/dylan-plummer/2-adic-frame-test; page `drg.html`).
 - **Joint paper, orders above the table**: conference graphs from signed weighing-matrix units: J. Yip's template
@@ -112,7 +119,7 @@ beyond them.
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
 | `srg868.html` | the joint note with D. Plummer: more than 2^206 graphs srg(868,300,110,100) over the complement of srg(217,66,15,22) |
 | `srg196_75.html` | the joint note with D. Plummer: six graphs srg(196,75,26,30) on four 7 x 7 rook graphs with reflected links |
-| `srg232.html`, `srg225_261.html`, `srg640_736.html` | the three joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21); (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156) |
+| `srg232.html`, `srg225_261.html`, `srg640_736.html`, `srg189.html` | the four joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21); (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156); (189,60,27,15) |
 | `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
@@ -228,6 +235,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (868,300,110,100) | [10.5281/zenodo.25233831](https://doi.org/10.5281/zenodo.25233831) |
 | D. Plummer and A. Kovaľ, Four strongly regular graphs excluded by theta series of even unimodular lattices | [10.5281/zenodo.25258056](https://doi.org/10.5281/zenodo.25258056) |
 | D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (196,75,26,30) | [10.5281/zenodo.25301633](https://doi.org/10.5281/zenodo.25301633) |
+| D. Plummer and A. Kovaľ, There is no strongly regular graph with parameters (189,60,27,15) | [10.5281/zenodo.25336374](https://doi.org/10.5281/zenodo.25336374) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
