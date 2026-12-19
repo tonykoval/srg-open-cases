@@ -160,7 +160,7 @@ const badgeLabels = {
   'ai-referee': 'referee session, own code', 'same-model-control': 'controls on graphs that exist', 'graph6-verifier': 'graph6 + verifier', 'second-build': 'rebuilt from the definition', 'two-canonicalisers': 'two canonical-labelling programs',
   'standalone-checker': 'standalone checker', 'replayed-by-both-authors': 'replayed by both authors', 'two-sides-independent-programs': 'independent programs on two sides', 'both-authors-independent-programs': 'computed independently by both authors',
   'blind-recount': 'blind recount', 'two-or-three-methods': 'two or three methods per group', 'correction-published': 'correction published' };
-const out = { title: 'Public results of the programme on open cases of Brouwer’s table of strongly regular graphs', updated: '2026-12-18',
+const out = { title: 'Public results of the programme on open cases of Brouwer’s table of strongly regular graphs', updated: '2026-12-19',
   note: 'One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.',
   types: ['construction', 'nonexistence', 'classification', 'joint', 'restriction'], badge_labels: badgeLabels, results: R };
 fs.writeFileSync(site + '/results.json', JSON.stringify(out, null, 1).replace(/\[\n\s+(\d+),\n\s+(\d+),\n\s+(-?\d+),\n\s+(\d+)\n\s+\]/g, '[$1,$2,$3,$4]') + '\n');
