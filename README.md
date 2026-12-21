@@ -60,7 +60,7 @@ automorphisms, joint work and the open questions our papers state:
 - **Infinite families of directed strongly regular graphs, no row of the table**: a covering version of S. Gyurki's
   pi-join (arXiv:1504.00161, Theorem 4): vertex sets of a DSRG that cover every vertex c times, possibly overlapping,
   join 1 + uq copies into a DSRG(nv, k+uqb, t+ucb, lambda+ucb, mu+ucb): A. Kovaľ, published 21 December 2026
-  (doi:10.5281/zenodo.25500930; page `cover_pijoin.html`). From DSRG(85,18,6,3,4): DSRG(85(17h+1), 18+340h, 6+80h,
+  (doi:10.5281/zenodo.25501897; page `cover_pijoin.html`). From DSRG(85,18,6,3,4): DSRG(85(17h+1), 18+340h, 6+80h,
   3+80h, 4+80h) for every h >= 0, e.g. (1530,358,86,83,84); beyond the Brouwer–Hobart DSRG table (v <= 110), no open
   row met. Construction and first proof by JetBrains Junie with GPT-6.3 Astra; checks, literature comparison and note
   with Claude; blind audit confirmed theorem and instance.
@@ -263,7 +263,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, There is no strongly regular graph with parameters (189,60,27,15) | [10.5281/zenodo.25336374](https://doi.org/10.5281/zenodo.25336374) |
 | D. Plummer and A. Kovaľ, There is no generalized quadrangle of order (4,12) | [10.5281/zenodo.25393020](https://doi.org/10.5281/zenodo.25393020) |
 | A directed strongly regular graph with parameters (85,18,6,3,4) | [10.5281/zenodo.25489524](https://doi.org/10.5281/zenodo.25489524) |
-| A covering version of the π-join and infinite families of directed strongly regular graphs | [10.5281/zenodo.25500930](https://doi.org/10.5281/zenodo.25500930) |
+| A covering version of the π-join and infinite families of directed strongly regular graphs | [10.5281/zenodo.25501897](https://doi.org/10.5281/zenodo.25501897) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

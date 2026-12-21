@@ -47,14 +47,14 @@
 <div class="wrap">
 <section class="intro has-facts" aria-label="Overview">
 <div class="intro-main">
-  <p class="lead">A note of Anton Kovaľ, version 1.0, Zenodo, 21 December 2026, extends Š. Gyürki's π-join of directed strongly regular graphs: the vertex sets that the join uses may now overlap, as long as they cover every vertex the same number of times. Applied to the <a href="dsrg85.html">directed strongly regular graph (85,18,6,3,4)</a>, it gives one infinite family, DSRG(85(17h+1), 18+340h, 6+80h, 3+80h, 4+80h) for every h ≥ 0, for example (1530,358,86,83,84) and (2975,698,166,163,164). These graphs lie beyond the Brouwer–Hobart DSRG table, which stops at 110 vertices; they are directed, so no row of Brouwer's table of strongly regular graphs changes and this site's <a href="map.html">map</a> is unchanged.</p>
+  <p class="lead">A note of Anton Kovaľ, version 1.1, Zenodo, 21 December 2026, extends Š. Gyürki's π-join of directed strongly regular graphs: the vertex sets that the join uses may now overlap, as long as they cover every vertex the same number of times. Applied to the <a href="dsrg85.html">directed strongly regular graph (85,18,6,3,4)</a>, it gives one infinite family, DSRG(85(17h+1), 18+340h, 6+80h, 3+80h, 4+80h) for every h ≥ 0, for example (1530,358,86,83,84) and (2975,698,166,163,164). These graphs lie beyond the Brouwer–Hobart DSRG table, which stops at 110 vertices; they are directed, so no row of Brouwer's table of strongly regular graphs changes and this site's <a href="map.html">map</a> is unchanged.</p>
   <div class="chips">
     <span class="chip ok">an infinite family from DSRG(85,18,6,3,4)</span>
     <span class="chip">the π-join with overlapping sets</span>
     <span class="chip hand">proof by hand</span>
     <span class="chip comp">blind audit with its own code</span>
-    <a class="chip" href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a>
-    <span class="chip">preprint, version 1.0 · CC BY 4.0</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25501897">doi:10.5281/zenodo.25501897</a>
+    <span class="chip">preprint, version 1.1 · CC BY 4.0</span><a class="chip" href="https://doi.org/10.5281/zenodo.25500930">version 1.0: doi:10.5281/zenodo.25500930</a>
     <span class="chip">AI-assisted; not peer-reviewed</span>
   </div>
 </div>
@@ -66,11 +66,11 @@
 <div><dt>Result</dt><dd>Construction · infinite families of directed strongly regular graphs, no row of the table</dd></div>
 <div><dt>Author</dt><dd>A. Kovaľ</dd></div>
 <div><dt>Date</dt><dd>21 December 2026 <span class="muted">· published</span></dd></div>
-<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25500930">10.5281/zenodo.25500930</a></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25501897">10.5281/zenodo.25501897</a></dd></div>
 <div><dt>Brouwer's table</dt><dd>not a row of Brouwer’s table of strongly regular graphs: directed strongly regular graphs, and the new members have more than 110 vertices, beyond the Brouwer–Hobart DSRG table; no open row of that table is met</dd></div>
 <div><dt>Checked by</dt><dd><span class="chips"><span class="chip">proof by hand</span><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">standalone checker</span><span class="chip">blind audit</span></span></dd></div>
 </dl>
-<div class="acts"><a href="https://doi.org/10.5281/zenodo.25500930">Paper and data</a><a href="papers.html#dsrg-h">Cite</a><a href="verify.html#vcover">Verify</a></div>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25501897">Paper and data</a><a href="papers.html#dsrg-h">Cite</a><a href="verify.html#vcover">Verify</a></div>
 </aside>
 <!-- /shell:facts -->
 </section>
@@ -99,6 +99,14 @@
   <p>There are 22 such sets Z, pairwise inequivalent under the automorphism group of the seed (order 34). All members with h ≥ 1 have more than 110 vertices and so lie beyond the Brouwer–Hobart DSRG table: they are not rows of that table, and the map is unchanged.</p>
 </section>
 
+<section aria-labelledby="t6-h">
+<div class="wrap">
+  <h2 id="t6-h">An open row: (90,38,20,16,16) from T(6)</h2>
+  <p>Version 1.1 adds this section. The seed may also be an undirected strongly regular graph (t = k); its lift is a directed one. Take the triangular graph T(6) = srg(15,8,4,4) (the 2-subsets of a 6-set, adjacent when they meet) and b = 6: every vertex must have 2 neighbours in each set containing it and 4 in each other. An exhaustive search finds exactly 70 such 6-sets, and 4976 multisets of five of them cover every vertex twice. Each gives, with six copies (q = 5, c = 2, u = 1), a directed strongly regular graph with parameters (90,38,20,16,16); all 4976 were checked exactly. Invariants split them into 167 classes, so there are at least 167 pairwise non-isomorphic such graphs; their complements have parameters (90,51,33,28,30).</p>
+  <p>When this version was written the pair was marked “?” in the Brouwer–Hobart DSRG table. Existence had been claimed in rStation.ai paper 36 without public data; a graph we built from that paper’s description has invariants different from all 167 classes, so at least 168 pairwise non-isomorphic graphs with these parameters are known. Among all seeds known to exist, the arithmetic of the theorem points to a “?” row on at most 110 vertices only for T(6) (and its complement) and for the Petersen graph and T(5), where no admissible set exists.</p>
+</div>
+</section>
+
 <section aria-labelledby="cen-h">
   <div class="eyebrow">Census</div>
   <h2 id="cen-h">Other seeds</h2>
@@ -125,21 +133,21 @@
 <section aria-labelledby="files-h">
   <div class="eyebrow">Data</div>
   <h2 id="files-h">Files</h2>
-  <p>The note and its data archive are in the Zenodo record <a href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a> (<a href="https://zenodo.org/records/25500930">zenodo.org/records/25500930</a>). The README of the archive lists the files and the commands of the builder and checker.</p>
+  <p>The note and its data archive are in the Zenodo record <a href="https://doi.org/10.5281/zenodo.25501897">doi:10.5281/zenodo.25501897</a> (<a href="https://zenodo.org/records/25501897">zenodo.org/records/25501897</a>). The README of the archive lists the files and the commands of the builder and checker.</p>
 </section>
 
 <section aria-labelledby="cite-h">
   <div class="eyebrow">Record</div>
   <h2 id="cite-h">Citation</h2>
-  <p>A. Kovaľ, <em>A covering version of the π-join and infinite families of directed strongly regular graphs</em>, preprint, version 1.0, Zenodo, 21 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25500929">doi:10.5281/zenodo.25500929</a>).</p>
+  <p>A. Kovaľ, <em>A covering version of the π-join and infinite families of directed strongly regular graphs</em>, preprint, version 1.1, Zenodo, 21 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25501897">doi:10.5281/zenodo.25501897</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25500929">doi:10.5281/zenodo.25500929</a>).</p>
   <div class="formula">@misc{koval2026coverpijoin,
   author    = {Kova{\v{l}}, Anton},
   title     = {A covering version of the {$\pi$}-join and infinite families of directed strongly regular graphs},
   year      = {2026},
   publisher = {Zenodo},
   version   = {1.0},
-  doi       = {10.5281/zenodo.25500930},
-  url       = {https://doi.org/10.5281/zenodo.25500930}
+  doi       = {10.5281/zenodo.25501897},
+  url       = {https://doi.org/10.5281/zenodo.25501897}
 }</div>
   <p>Table of parameter sets: A. E. Brouwer and S. A. Hobart, <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">Parameters of directed strongly regular graphs</a>.</p>
 </section>
@@ -150,7 +158,7 @@
 <div class="wrap">
 <div class="page-foot">
   <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
-  <div>Record: <a href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a> · Seed: <a href="dsrg85.html">DSRG(85,18,6,3,4)</a> · DSRG table: <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">A. E. Brouwer and S. A. Hobart</a> · Text CC BY 4.0</div>
+  <div>Record: <a href="https://doi.org/10.5281/zenodo.25501897">doi:10.5281/zenodo.25501897</a> · Seed: <a href="dsrg85.html">DSRG(85,18,6,3,4)</a> · DSRG table: <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">A. E. Brouwer and S. A. Hobart</a> · Text CC BY 4.0</div>
 </div>
 <!-- shell:foot -->
 <div class="foot-grid">
