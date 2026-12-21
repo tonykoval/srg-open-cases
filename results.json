@@ -43,6 +43,38 @@
  },
  "results": [
   {
+   "id": "cover_pijoin",
+   "title": "A covering version of the π-join and infinite families of directed strongly regular graphs",
+   "type": "construction",
+   "kind": "infinite families of directed strongly regular graphs, no row of the table",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "DSRG(85(17h+1), 18+340h, 6+80h, 3+80h, 4+80h) for every h ≥ 0, from DSRG(85,18,6,3,4); e.g. (1530,358,86,83,84)",
+   "date": "2026-12-21",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25500930",
+   "concept_doi": "10.5281/zenodo.25500929",
+   "method_tag": "covering-pi-join",
+   "badges": [
+    "hand-proof",
+    "computer-assisted",
+    "two-programs",
+    "standalone-checker",
+    "blind-audit"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a row of Brouwer’s table of strongly regular graphs: directed strongly regular graphs, and the new members have more than 110 vertices, beyond the Brouwer–Hobart DSRG table; no open row of that table is met"
+   },
+   "page": "cover_pijoin.html",
+   "credit": "The construction was found and the theorem first proved by the coding agent Junie (JetBrains) with GPT-6.3 Astra; the checks, the literature comparison and the note were done with Claude (Anthropic); the author is responsible for all content.",
+   "summary": "If a DSRG(v,k,t,λ,μ) has vertex sets S_1,…,S_q of size b covering every vertex exactly c times, each with s_a A = μ1 + (b+λ−μ−k)s_a, then n = 1+uq copies of A joined by the rank-one blocks 1ᵀs_a give a DSRG(nv, k+uqb, t+ucb, λ+ucb, μ+ucb). For c = 1 this is Š. Gyürki’s π-join; here the sets may overlap. On DSRG(85,18,6,3,4), 17 cyclic translates of a 20-set cover every vertex 4 times, giving DSRG(85(17h+1), 18+340h, 6+80h, 3+80h, 4+80h) for every h ≥ 0. Cyclic coverings exist on 32 of 65 verified DSRGs on at most 110 vertices."
+  },
+  {
    "id": "dsrg85",
    "title": "A directed strongly regular graph with parameters (85,18,6,3,4)",
    "type": "construction",

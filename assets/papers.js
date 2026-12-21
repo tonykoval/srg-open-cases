@@ -94,7 +94,7 @@
 
   /* ---- verification badges and verify links from results.json ---- */
   var CLS = { 'hand-proof': 'hand', 'hand-proof-part': 'hand', 'computer-assisted': 'comp', 'lean': 'ok', 'farkas': 'ok', 'exact-certificates': 'ok', 'lrat': 'ok', 'checked-unsat-proofs': 'ok', 'graph6-verifier': 'ok' };
-  var VER = { srg217: 'v217', srg833: 'v833', srg288_112: 'v288', srg381: 'v381', newgraphs9: 'v9', twoorbit4: 'v4', multiorbit5: 'v5', srg300_117: 'v300', srg232_77: 'v232', srg225_261: 'v225', srg640_736: 'v640', srg189: 'v189', gq412: 'vgq412', dsrg85: 'vdsrg85', srg196_75: 'v196_75', bmv70: 'vbmv', srg154: 'v154', srg288_105: 'v288n', srg476: 'v476', srg196: 'v196',
+  var VER = { srg217: 'v217', srg833: 'v833', srg288_112: 'v288', srg381: 'v381', newgraphs9: 'v9', twoorbit4: 'v4', multiorbit5: 'v5', srg300_117: 'v300', srg232_77: 'v232', srg225_261: 'v225', srg640_736: 'v640', srg189: 'v189', gq412: 'vgq412', dsrg85: 'vdsrg85', cover_pijoin: 'vcover', srg196_75: 'v196_75', bmv70: 'vbmv', srg154: 'v154', srg288_105: 'v288n', srg476: 'v476', srg196: 'v196',
     srg69: 'vrest', srg99_42: 'vrest', srg105: 'vrest', srg162: 'vrest', srg405: 'vrest', uniq243_253: 'vu243', twographs126_176: 'vutg', srg442: 'v442', lm_line_matching: 'vlm', drg_frame_test: 'vdrg', gq65: 'vgq', cayley_conference: 'vcay', aut_orders: 'vaut' };
   fetch('results.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (J) {
     if (!J) return;

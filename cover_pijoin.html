@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A covering version of the π-join and infinite families of directed strongly regular graphs</title>
+<meta name="description" content="A. Kovaľ (Zenodo, CC BY 4.0): a covering version of Š. Gyürki's π-join. Vertex sets that cover every vertex of a directed strongly regular graph the same number of times, possibly overlapping, give directed strongly regular graphs on many copies of it. From DSRG(85,18,6,3,4): DSRG(85(17h+1), 18+340h, 6+80h, 3+80h, 4+80h) for every h ≥ 0.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html" aria-current="page">Covering π-join<small>infinite families of directed srg</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-two Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Directed strongly regular graphs · construction · not a row of Brouwer's table</div>
+<h1>A covering version of the π-join and infinite families of directed strongly regular graphs</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A note of Anton Kovaľ, version 1.0, Zenodo, 21 December 2026, extends Š. Gyürki's π-join of directed strongly regular graphs: the vertex sets that the join uses may now overlap, as long as they cover every vertex the same number of times. Applied to the <a href="dsrg85.html">directed strongly regular graph (85,18,6,3,4)</a>, it gives one infinite family, DSRG(85(17h+1), 18+340h, 6+80h, 3+80h, 4+80h) for every h ≥ 0, for example (1530,358,86,83,84) and (2975,698,166,163,164). These graphs lie beyond the Brouwer–Hobart DSRG table, which stops at 110 vertices; they are directed, so no row of Brouwer's table of strongly regular graphs changes and this site's <a href="map.html">map</a> is unchanged.</p>
+  <div class="chips">
+    <span class="chip ok">an infinite family from DSRG(85,18,6,3,4)</span>
+    <span class="chip">the π-join with overlapping sets</span>
+    <span class="chip hand">proof by hand</span>
+    <span class="chip comp">blind audit with its own code</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a>
+    <span class="chip">preprint, version 1.0 · CC BY 4.0</span>
+    <span class="chip">AI-assisted; not peer-reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">DSRG(85(17h+1), 18+340h, 6+80h, 3+80h, 4+80h) for every h ≥ 0, from DSRG(85,18,6,3,4); e.g. (1530,358,86,83,84)</dd></div>
+<div><dt>Result</dt><dd>Construction · infinite families of directed strongly regular graphs, no row of the table</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>21 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25500930">10.5281/zenodo.25500930</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>not a row of Brouwer’s table of strongly regular graphs: directed strongly regular graphs, and the new members have more than 110 vertices, beyond the Brouwer–Hobart DSRG table; no open row of that table is met</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">proof by hand</span><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">standalone checker</span><span class="chip">blind audit</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25500930">Paper and data</a><a href="papers.html#dsrg-h">Cite</a><a href="verify.html#vcover">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">The result</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Setting</dt><dd>A is the adjacency matrix of a directed strongly regular graph with parameters (v, k, t, λ, μ) in the sense of Duval, and δ = λ − μ. S<sub>1</sub>, …, S<sub>q</sub> are vertex sets of size b, 0 &lt; b &lt; v, that cover every vertex exactly c times (so qb = cv), and each indicator vector s<sub>a</sub> satisfies s<sub>a</sub>A = μ·1 + (b + δ − k)·s<sub>a</sub>: every vertex has λ + b − k in-neighbours in each S<sub>a</sub> that contains it and μ in each other.</dd></div><div><dt>Theorem</dt><dd>Take n = 1 + uq copies of the graph: A on the diagonal and, off the diagonal, rank-one blocks B<sub>a</sub> = 1<sup>T</sup>s<sub>a</sub>, each label a used u times in every block column. The block matrix is a directed strongly regular graph with parameters (nv, k + uqb, t + ucb, λ + ucb, μ + ucb).</dd></div><div><dt>Proof</dt><dd>Four identities: B<sub>a</sub>B<sub>d</sub> = bB<sub>d</sub>, AB<sub>a</sub> = kB<sub>a</sub>, B<sub>a</sub>A = μJ + rB<sub>a</sub> with r = b + δ − k, and ΣB<sub>a</sub> = cJ.</dd></div><div><dt>What is new</dt><dd>For c = 1 the sets form a partition and the construction is Š. Gyürki's π-join (<a href="https://arxiv.org/abs/1504.00161">arXiv:1504.00161</a>, Theorem 4), which is formalised in Lean in rStation.ai paper 44. The point of the note is that the sets may overlap.</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="inst-h">
+  <div class="eyebrow">Instance</div>
+  <h2 id="inst-h">An infinite family from DSRG(85,18,6,3,4)</h2>
+  <p>On the <a href="dsrg85.html">directed strongly regular graph (85,18,6,3,4)</a> (<a href="https://doi.org/10.5281/zenodo.25489524">doi:10.5281/zenodo.25489524</a>), the 17 cyclic translates of a set Z of 20 vertices cover every vertex 4 times: q = 17, b = 20, c = 4. With u = h the theorem gives</p>
+  <div class="formula">DSRG(85(17h+1), 18+340h, 6+80h, 3+80h, 4+80h)   for every h ≥ 0</div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>h</th><th>copies n</th><th>parameters</th></tr></thead>
+    <tbody>
+      <tr><td class="num">0</td><td class="num">1</td><td class="mono">(85, 18, 6, 3, 4), the seed</td></tr>
+      <tr><td class="num">1</td><td class="num">18</td><td class="mono">(1530, 358, 86, 83, 84)</td></tr>
+      <tr><td class="num">2</td><td class="num">35</td><td class="mono">(2975, 698, 166, 163, 164)</td></tr>
+    </tbody>
+  </table></div>
+  <p>There are 22 such sets Z, pairwise inequivalent under the automorphism group of the seed (order 34). All members with h ≥ 1 have more than 110 vertices and so lie beyond the Brouwer–Hobart DSRG table: they are not rows of that table, and the map is unchanged.</p>
+</section>
+
+<section aria-labelledby="cen-h">
+  <div class="eyebrow">Census</div>
+  <h2 id="cen-h">Other seeds</h2>
+  <p>Cyclic coverings of this kind exist on 32 of the 65 directed strongly regular graphs on at most 110 vertices that we verified; the 107 witnesses were re-checked by an independent program. The smallest new member has 144 vertices. None of the graphs obtained meets an open row of the Brouwer–Hobart table.</p>
+</section>
+
+<section aria-labelledby="lit-h">
+  <div class="eyebrow">Literature</div>
+  <h2 id="lit-h">What was compared</h2>
+  <p>The covering version was not found in Š. Gyürki, <a href="https://arxiv.org/abs/1504.00161">arXiv:1504.00161</a>; in F. Adams, A. Gendreau, O. Olmez and S. Y. Song, <a href="https://arxiv.org/abs/1311.0494">arXiv:1311.0494</a>; in A. M. Duval, J. Combin. Theory Ser. A 47 (1988), Sections 5–7 (quadratic-residue blocks, permutation blocks, the Kronecker products A ⊗ J<sub>m</sub> when t = μ and A ⊗ J<sub>m</sub> + I ⊗ (J<sub>m</sub> − I) when λ = t − 1); nor in rStation.ai papers 44, 47, 48, 88 and 134. This is absence of evidence only; the note makes no priority claim beyond what it states.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Proof by hand.</strong> The four block identities and the parameter count were checked by hand.</li>
+    <li><strong>Blind audit.</strong> A blind audit (Claude, with its own code) CONFIRMED the theorem and the instance; the cases h = 1 and h = 2 were checked exactly.</li>
+    <li><strong>Data archive.</strong> The record ships a data archive with a builder and checker that need only the Python 3 standard library; the 1530-vertex case is checked in seconds. See <a href="verify.html#vcover">Verify it yourself</a>.</li>
+  </ul>
+  <p class="muted">Use of AI: the construction was found and the theorem first proved by the coding agent Junie (JetBrains) with the model GPT-6.3 Astra; the checks, the literature comparison and the note were done with Claude (Anthropic). The author is responsible for all content. The note is a preprint and has not been peer-reviewed.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files</h2>
+  <p>The note and its data archive are in the Zenodo record <a href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a> (<a href="https://zenodo.org/records/25500930">zenodo.org/records/25500930</a>). The README of the archive lists the files and the commands of the builder and checker.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ, <em>A covering version of the π-join and infinite families of directed strongly regular graphs</em>, preprint, version 1.0, Zenodo, 21 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25500929">doi:10.5281/zenodo.25500929</a>).</p>
+  <div class="formula">@misc{koval2026coverpijoin,
+  author    = {Kova{\v{l}}, Anton},
+  title     = {A covering version of the {$\pi$}-join and infinite families of directed strongly regular graphs},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25500930},
+  url       = {https://doi.org/10.5281/zenodo.25500930}
+}</div>
+  <p>Table of parameter sets: A. E. Brouwer and S. A. Hobart, <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">Parameters of directed strongly regular graphs</a>.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Record: <a href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a> · Seed: <a href="dsrg85.html">DSRG(85,18,6,3,4)</a> · DSRG table: <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">A. E. Brouwer and S. A. Hobart</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 21 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>
