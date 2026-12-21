@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -42,6 +42,38 @@
   "correction-published": "correction published"
  },
  "results": [
+  {
+   "id": "dsrg85",
+   "title": "A directed strongly regular graph with parameters (85,18,6,3,4)",
+   "type": "construction",
+   "kind": "directed strongly regular graph, no row of the table",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "DSRG(85,18,6,3,4) and its complement DSRG(85,66,54,51,52)",
+   "date": "2026-12-21",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25489524",
+   "concept_doi": "10.5281/zenodo.25489523",
+   "method_tag": "prescribed-dihedral-group-dsrg-search",
+   "badges": [
+    "computer-assisted",
+    "two-programs",
+    "standalone-checker",
+    "blind-audit",
+    "same-model-control"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a row of Brouwer’s table of strongly regular graphs: a directed strongly regular graph; both parameter sets were marked “?” in the DSRG table of A. E. Brouwer and S. A. Hobart on 21 December 2026"
+   },
+   "page": "dsrg85.html",
+   "credit": "The search program, written for the purpose in C++, was written and run by the coding agent Junie (JetBrains) with GPT-6.3 Astra; the graph was verified by A. Kovaľ’s own DSRG checker and by a blind audit (Claude) with its own code.",
+   "summary": "A directed strongly regular graph (Duval) with parameters (85,18,6,3,4), and hence one with (85,66,54,51,52), both marked “?” in the Brouwer–Hobart DSRG table on 21 December 2026. Vertices (a,x) with a in {0,…,4} and x in Z17, arcs given by 25 connection sets, each closed under x → −x. Spectrum 18¹, 1⁵⁰, (−2)³⁴; full automorphism group dihedral of order 34 with five vertex orbits of length 17. Found by a computer search with a prescribed dihedral group; verified by two programs independent of the search."
+  },
   {
    "id": "gq412",
    "title": "No generalized quadrangle of order (4,12)",

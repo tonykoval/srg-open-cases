@@ -50,6 +50,13 @@ automorphisms, joint work and the open questions our papers state:
   Handbook of Combinatorial Designs (2007): A. Kovaľ and I. Hetman, 13 December 2026 (doi:10.5281/zenodo.25137352;
   page `steiner22.html`). The main ingredients are I. Hetman's S(2,8,225), S(2,9,289) and S(2,9,369). No row of
   Brouwer's table changes (the block graphs have at least 10,573 vertices).
+- **Directed strongly regular graph, no row of the table**: a directed strongly regular graph (Duval) with parameters
+  (85,18,6,3,4), and hence one with (85,66,54,51,52), both marked "?" in the DSRG table of A. E. Brouwer and
+  S. A. Hobart on 21 December 2026: A. Kovaľ, published 21 December 2026 (doi:10.5281/zenodo.25489524; page
+  `dsrg85.html`, data in `data/dsrg85/`). A 5 x 5 block-circulant digraph over Z_17 with connection sets closed under
+  x -> -x; full automorphism group dihedral of order 34. Found by a search with a prescribed dihedral group (C++
+  program written by JetBrains Junie with GPT-6.3 Astra), verified by our own checker and a blind audit. A directed
+  graph is not a row of Brouwer's table of strongly regular graphs.
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -130,6 +137,7 @@ beyond them.
 | `gq412.html` | the joint note with D. Plummer: no generalized quadrangle of order (4,12); the row (245,52,3,13) stays open |
 | `drg.html` | the joint note with D. Plummer on distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test |
 | `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
+| `dsrg85.html` | the directed strongly regular graph (85,18,6,3,4): construction table, properties, how it was found and verified, status in the Brouwer–Hobart DSRG table, files, citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
@@ -147,7 +155,7 @@ beyond them.
 | `assets/site.css` | shared stylesheet: colour tokens (light and dark theme), top bar and menus, title band, key-facts box, cards, tables, footer |
 | `assets/site.js` | menu button, closing of the menus, theme switch (the pages work without it) |
 | `tools/site_shell.mjs` | writes the shared shell into every page: head links, top bar, drawing behind the title, key-facts box (from `results.json`), footer; on `index.html` also the map teaser and the latest results |
-| `data/` | graph6 files of the new graphs (first paper: one file per set; third paper: `G160.g6` … `G280b.g6`, one graph per file, hashes in `SHA256SUMS_twoorbit`; also a fourth srg(160,54,18,18) and an srg(400,171,74,72) outside the Hadamard family, found 12–13 Oct 2026, covered by versions 1.1 of 29 Nov 2026; later papers: srg217…, srg288_112… (two graphs), srg243_22… (three graphs), srg833…, srg381_140_55_49.g6 with the blocks of the S(2,7,127) in S27_127_blocks.txt); `verma85/` contains Verma's 86 descendants, 10 class representatives and a root mapping; the verifier `verify_srg.py`, `README.txt`, `SHA256SUMS`; `bmv_table1.json` and `bmv_table1.csv` (Table 1 of the 70-pair paper) |
+| `data/` | graph6 files of the new graphs (first paper: one file per set; third paper: `G160.g6` … `G280b.g6`, one graph per file, hashes in `SHA256SUMS_twoorbit`; also a fourth srg(160,54,18,18) and an srg(400,171,74,72) outside the Hadamard family, found 12–13 Oct 2026, covered by versions 1.1 of 29 Nov 2026; later papers: srg217…, srg288_112… (two graphs), srg243_22… (three graphs), srg833…, srg381_140_55_49.g6 with the blocks of the S(2,7,127) in S27_127_blocks.txt); `verma85/` contains Verma's 86 descendants, 10 class representatives and a root mapping; `dsrg85/` contains the adjacency matrix and connection sets of the DSRG(85,18,6,3,4) with its check program `verify.py` and `SHA256SUMS` (the files of the record's data archive); the verifier `verify_srg.py`, `README.txt`, `SHA256SUMS`; `bmv_table1.json` and `bmv_table1.csv` (Table 1 of the 70-pair paper) |
 | `tools/bmv_table1.mjs` | regenerates the two Table 1 files from the paper's LaTeX source and embeds the JSON in `bmv.html` (Node 18+, no packages) |
 | `img/graphs/` | header drawings of our public graphs (light and dark WebP), made by `tools/graph_art.py`; one-line captions in `captions.txt` and on each page |
 | `tools/graph_art.py` | draws `img/graphs/` from the graph6 files in `data/` (Python 3 with numpy, matplotlib, pillow, pynauty) |
@@ -246,6 +254,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (196,75,26,30) | [10.5281/zenodo.25301633](https://doi.org/10.5281/zenodo.25301633) |
 | D. Plummer and A. Kovaľ, There is no strongly regular graph with parameters (189,60,27,15) | [10.5281/zenodo.25336374](https://doi.org/10.5281/zenodo.25336374) |
 | D. Plummer and A. Kovaľ, There is no generalized quadrangle of order (4,12) | [10.5281/zenodo.25393020](https://doi.org/10.5281/zenodo.25393020) |
+| A directed strongly regular graph with parameters (85,18,6,3,4) | [10.5281/zenodo.25489524](https://doi.org/10.5281/zenodo.25489524) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
