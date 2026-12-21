@@ -66,9 +66,9 @@
    ],
    "status_current": "no row decided",
    "brouwer": {
-    "mark": null,
-    "date": null,
-    "note": "not a row of Brouwer’s table of strongly regular graphs: a directed strongly regular graph; both parameter sets were marked “?” in the DSRG table of A. E. Brouwer and S. A. Hobart on 21 December 2026"
+    "mark": "M20",
+    "date": "2026-12-21",
+    "note": "not a row of Brouwer’s table of strongly regular graphs: a directed strongly regular graph; both parameter sets were marked “?” in the DSRG table of A. E. Brouwer and S. A. Hobart on 21 December 2026, and M20 (reported by Anton Kovaľ, graphs checked by Brouwer) since the same day"
    },
    "page": "dsrg85.html",
    "credit": "The search program, written for the purpose in C++, was written and run by the coding agent Junie (JetBrains) with GPT-6.3 Astra; the graph was verified by A. Kovaľ’s own DSRG checker and by a blind audit (Claude) with its own code.",
