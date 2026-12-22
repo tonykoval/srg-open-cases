@@ -32,7 +32,7 @@ const MENU = [
   { t: 'Results', mega: true, cols: [
     { h: 'New graphs', items: [P('srg217.html', '(217, 66, 15, 22)'), P('srg288_112.html', '(288, 112, 36, 48)'), P('srg833.html', '(833, 416, 207, 208)'), P('srg381.html', '(381, 140, 55, 49)', 'and S(2,7,127)'), L('graphs.html', 'Eighteen further sets', '160 to 1296 vertices'), P('srg243_22.html', '(243, 22, 1, 2)', 'found again'), L('dsrg85.html', 'Directed srg (85, 18, 6, 3, 4)', 'not a row of the table'), L('cover_pijoin.html', 'Covering π-join', 'infinite families of directed srg')] },
     { h: 'No graph exists', wide: true, items: [P('srg69.html', '(69, 20, 7, 5)'), P('srg99_42.html', '(99, 42, 21, 15)'), P('srg105.html', '(105, 52, 21, 30)'), P('srg154.html', '(154, 72, 26, 40)'), P('srg162.html', '(162, 69, 36, 24)'), P('srg196.html', '(196, 81, 42, 27)'), P('srg288.html', '(288, 105, 52, 30)'), P('srg300.html', '(300, 117, 60, 36)'), P('srg405.html', '(405, 132, 63, 33)'), P('srg476.html', '(476, 133, 60, 28)'), L('bmv.html', '70 pairs', 'one lattice condition')] },
-    { h: 'Uniqueness and restrictions', items: [L('twographs.html', 'Two-graphs on 126 and 176 points'), L('uniq243_253.html', 'srg on 243 and 253 vertices'), L('aut_orders.html', 'Prime-order automorphisms'), L('cayley_conference.html', 'Cayley conference graphs'), L('gq.html', 'Generalized quadrangles')] },
+    { h: 'Uniqueness and restrictions', items: [L('twographs.html', 'Two-graphs on 126 and 176 points'), L('uniq243_253.html', 'srg on 243 and 253 vertices'), L('aut_orders.html', 'Prime-order automorphisms'), L('cayley_conference.html', 'Cayley conference graphs'), L('gq.html', 'Generalized quadrangles')], h2: 'Corollaries', items2: [L('books_ramsey.html', 'Book and K<sub>2,n</sub> Ramsey numbers', 'from conference graphs; no row of the table')] },
     { h: 'Joint work', items: [P('srg232.html', '(232, 77, 36, 20)', 'no graph'), P('srg225_261.html', '(225, 96, 51, 33)', 'and (261, 84, 39, 21): no graph'), P('srg640_736.html', '(640, 243, 66, 108)', 'and three on 690, 726, 736: no graph'), P('srg189.html', '(189, 60, 27, 15)', 'no graph, no pg(8,15,6)'), L('gq412.html', 'No GQ(4,12)', 'srg(245,52,3,13) stays open'), P('srg196_75.html', '(196, 75, 26, 30)', 'six graphs'), P('srg868.html', '(868, 300, 110, 100)', 'more than 2²⁰⁶ graphs'), P('srg1296_nl13.html', '(1296, 481, 172, 182)', '38 graphs'), L('srg442.html', '442 points', 'census'), L('drg.html', 'Distance-regular graphs'), L('lm.html', 'Line-matching graphs', 'theory, 768 and 1024'), L('conference_units.html', 'Conference graphs from weighing-matrix units', 'with J. Yip'), L('steiner22.html', 'Twenty-two Steiner systems', 'k = 8 and 9, with I. Hetman')], h2: 'Settled by another author', items2: [P('srg85_42.html', '(85, 42, 20, 21)', 'confirmed')] },
   ], all: [['papers.html', 'All papers and data'], ['index.html#glance-h', 'Results at a glance']] },
   { t: 'Explore', items: [L('map.html', 'Map of Brouwer\'s table'), L('timeline.html', 'Timeline'), L('open.html', 'Open leads'), L('https://tonykoval.github.io/srg-database/', 'SRG Library', 'external')] },
@@ -74,8 +74,10 @@ const HEAD = f => {
 const ART = f => { const a = artOf(f); return a ? `<figure class="band-art" aria-hidden="true"><img src="img/graphs/${a}-dark.webp" alt="" width="760" height="760" decoding="async"${f === 'index.html' ? ' fetchpriority="high"' : ''}></figure>` : ''; };
 
 // ---------- key facts ----------
-const TYPE = { nonexistence: 'Nonexistence', construction: 'Construction', classification: 'Classification', restriction: 'Restriction', joint: 'Joint work' };
-const VER = { srg217: 'v217', srg833: 'v833', srg288_112: 'v288', srg381: 'v381', srg300_117: 'v300', srg232_77: 'v232', srg225_261: 'v225', srg640_736: 'v640', srg189: 'v189', gq412: 'vgq412', dsrg85: 'vdsrg85', cover_pijoin: 'vcover', bmv70: 'vbmv', srg154: 'v154', srg288_105: 'v288n', srg476: 'v476', srg196: 'v196', srg69: 'vrest', srg99_42: 'vrest', srg105: 'vrest', srg162: 'vrest', srg405: 'vrest', uniq243_253: 'vu243', twographs126_176: 'vutg', srg442: 'v442', srg1296_nl13: 'v1296nl', srg868: 'v868', srg196_75: 'v196_75', lm_line_matching: 'vlm', yip_conference_units: 'vyip', steiner22_hetman: 'vsteiner22', drg_frame_test: 'vdrg', gq65: 'vgq', cayley_conference: 'vcay', aut_orders: 'vaut' };
+const TYPE = { nonexistence: 'Nonexistence', construction: 'Construction', classification: 'Classification', restriction: 'Restriction', joint: 'Joint work', corollary: 'Corollary' };
+// colour class of a result: no (red), res (restriction), cor (corollary, neutral), yes (green)
+const CLS = (r, kind) => /nonexistence/.test(kind) ? 'no' : r.type === 'restriction' ? 'res' : r.type === 'corollary' ? 'cor' : 'yes';
+const VER = { srg217: 'v217', srg833: 'v833', srg288_112: 'v288', srg381: 'v381', srg300_117: 'v300', srg232_77: 'v232', srg225_261: 'v225', srg640_736: 'v640', srg189: 'v189', gq412: 'vgq412', dsrg85: 'vdsrg85', cover_pijoin: 'vcover', books_ramsey: 'vbooks', bmv70: 'vbmv', srg154: 'v154', srg288_105: 'v288n', srg476: 'v476', srg196: 'v196', srg69: 'vrest', srg99_42: 'vrest', srg105: 'vrest', srg162: 'vrest', srg405: 'vrest', uniq243_253: 'vu243', twographs126_176: 'vutg', srg442: 'v442', srg1296_nl13: 'v1296nl', srg868: 'v868', srg196_75: 'v196_75', lm_line_matching: 'vlm', yip_conference_units: 'vyip', steiner22_hetman: 'vsteiner22', drg_frame_test: 'vdrg', gq65: 'vgq', cayley_conference: 'vcay', aut_orders: 'vaut' };
 const papers = rd('papers.html'); const verify = rd('verify.html');
 const citeAnchor = doi => {   // the section of papers.html that lists this DOI
   if (!doi) return ''; const i = papers.indexOf('doi.org/' + doi); if (i < 0) return '';
@@ -84,7 +86,7 @@ const citeAnchor = doi => {   // the section of papers.html that lists this DOI
 const FACTS = f => {
   const rs = RES.results.filter(r => r.page === f); if (rs.length !== 1) return '';
   const r = rs[0]; const kind = r.kind || r.type;
-  const cls = /nonexistence/.test(kind) ? 'no' : (r.type === 'restriction' ? 'res' : 'yes');
+  const cls = CLS(r, kind);
   const row = (dt, dd, c) => `<div><dt>${dt}</dt><dd${c ? ` class="${c}"` : ''}>${dd}</dd></div>`;
   let h = `<aside class="facts f-${cls}" aria-labelledby="facts-h">\n<h2 id="facts-h">Key facts</h2>\n<dl>\n`;
   if (r.parameters) h += row('Parameters', esc(r.parameters), 'pm') + '\n';
@@ -125,7 +127,7 @@ const TEASER = () => {
   return `<a class="teaser" href="map.html">${s}<span class="tt"><span class="eyebrow">Status of ${fmt(MAP.generated)}</span><span class="lead">${n} complementary pairs with at most 1300 vertices, each one point; ${c[0]} are still open.</span><span class="tk"><span><i style="background:var(--ok)"></i>${c[1]} realised by us, ${c[6]} with exactly one graph</span><span><i style="background:var(--kill)"></i>${c[2]} excluded by us</span><span><i style="background:var(--comp)"></i>${c[3]} joint work</span></span><span class="go">Open the interactive map →</span></span></a>`;
 };
 const LATEST = () => '<ul class="latest">\n' + [...RES.results].sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0).slice(0, 6).map(r => {
-  const kind = r.kind || r.type, cls = /nonexistence/.test(kind) ? 'no' : r.type === 'restriction' ? 'res' : 'yes';
+  const kind = r.kind || r.type, cls = CLS(r, kind);
   return `<li><a class="l-${cls}" href="${r.page}"><time datetime="${r.date}">${fmt(r.date)}</time><b>${esc(r.title)}</b><span>${esc(TYPE[r.type] || r.type)}${r.kind ? ' · ' + esc(r.kind) : ''} · ${esc(r.authors.join(', '))}</span></a></li>`;
 }).join('\n') + '\n</ul>';
 

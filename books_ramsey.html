@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book and K₂,ₙ Ramsey numbers from conference graphs</title>
+<meta name="description" content="A. Kovaľ (Zenodo, 23 December 2026, CC BY 4.0): the exact book and K₂,ₙ Ramsey numbers that follow, by classical criteria of Rousseau and Sheehan and of Exoo, Harborth and Mengersen, from the conference graphs of non-prime-power order whose data or construction is public, with their constructors credited; for example R(B₂₀₈,B₂₀₈) = 834 from srg(833,416,207,208). The theorems are those of the cited authors; the note collects their consequences.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a><div class="gh">Corollaries</div><a href="books_ramsey.html" aria-current="page">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-two Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Ramsey numbers · a corollary note · not a row of Brouwer's table</div>
+<h1>Book and K<sub>2,n</sub> Ramsey numbers from conference graphs</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A note of Anton Kovaľ, Zenodo, 23 December 2026, collects the exact Ramsey numbers that known conference graphs give through classical criteria. The book B<sub>n</sub> is n triangles that share one edge. By results of C. C. Rousseau and J. Sheehan and of G. Exoo, H. Harborth and I. Mengersen, R(B<sub>n</sub>, B<sub>n</sub>) ≤ 4n + 2 and R(K<sub>2,n+1</sub>, K<sub>2,n+1</sub>) ≤ 4n + 2, with equality in both cases when a conference graph srg(4n+1, 2n, n−1, n) exists. The note lists the values given by the conference graphs of non-prime-power order whose data or construction is public, and credits their constructors; for example R(B<sub>110</sub>, B<sub>110</sub>) = R(K<sub>2,111</sub>, K<sub>2,111</sub>) = 442 from R. Mathon's graph on 441 vertices and R(B<sub>208</sub>, B<sub>208</sub>) = R(K<sub>2,209</sub>, K<sub>2,209</sub>) = 834 from our <a href="srg833.html">srg(833,416,207,208)</a>. The values 66 and 86 were stated earlier, by I. D'Ambrosio and T. Vergeres and by A. Mahmud and M. I. H. Saikot. The theorems are those of the cited authors; the note only collects their consequences. It is not a new graph: no row of Brouwer's table changes, and this site's <a href="map.html">map</a> is unchanged.</p>
+  <div class="chips">
+    <span class="chip">exact values from public conference graphs, constructors credited</span>
+    <span class="chip">R(K<sub>2,n−1</sub>, K<sub>2,n</sub>) = 4n − 4 for 3 ≤ n ≤ 107</span>
+    <span class="chip">66 and 86 stated earlier by other authors</span>
+    <span class="chip">the theorems are the cited authors'</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25546630">doi:10.5281/zenodo.25546630</a>
+    <span class="chip">preprint · CC BY 4.0</span>
+    <span class="chip">AI-assisted; not peer-reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-cor" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">R(Bₙ,Bₙ) = R(K₂,ₙ₊₁,K₂,ₙ₊₁) = v+1 with n = (v−1)/4, for the conference graphs on v = 45, 65, 85, 225, 441, 833, 1225 vertices, e.g. R(B₂₀₈,B₂₀₈) = 834; R(K₂,ₙ₋₁,K₂,ₙ) = 4n−4 for 3 ≤ n ≤ 107</dd></div>
+<div><dt>Result</dt><dd>Corollary · exact Ramsey numbers from known conference graphs, no row of the table</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>23 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25546630">10.5281/zenodo.25546630</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>not a row of Brouwer’s table: Ramsey numbers that follow from conference graphs already known, so no row changes; for each conference order the table marks as undecided, the smallest being 145, the corresponding Ramsey numbers stay open</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">parts by hand</span><span class="chip">checked against the cited sources</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25546630">Paper and data</a><a href="papers.html#ramsey-h">Cite</a><a href="verify.html#vbooks">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">The criteria</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Setting</dt><dd>R(G, H) is the least N such that every colouring of the edges of K<sub>N</sub> in red and blue contains a red G or a blue H. A conference graph is a strongly regular graph with parameters (4n+1, 2n, n−1, n); its complement has the same parameters. For a prime power 4n + 1 the Paley graph is one; for other orders constructions are rare, and Brouwer's table marks most such orders as undecided.</dd></div><div><dt>Books</dt><dd>R(B<sub>n</sub>, B<sub>n</sub>) ≤ 4n + 2 (C. C. Rousseau and J. Sheehan, 1978), and a conference graph on 4n + 1 vertices gives equality. The note writes out the case of equality of the counting argument: equality holds only if such a graph exists. It did not find this stated in the sources it could read, and claims no novelty for it.</dd></div><div><dt>K<sub>2,m</sub></dt><dd>R(K<sub>2,m</sub>, K<sub>2,m</sub>) ≤ 4m − 2, with equality if an srg(4m−3, 2m−2, m−2, m−1) exists (G. Exoo, H. Harborth and I. Mengersen, 1991). With m = n + 1 this is the conference graph on 4n + 1 vertices.</dd></div><div><dt>Colouring</dt><dd>Colour the edges of a conference graph red and the other edges blue. A red edge lies in n − 1 red triangles and a blue edge in n − 1 blue ones, so there is no monochromatic B<sub>n</sub>; two vertices have at most n common neighbours of each colour, so there is no monochromatic K<sub>2,n+1</sub>. With the two upper bounds above, R(B<sub>n</sub>, B<sub>n</sub>) = R(K<sub>2,n+1</sub>, K<sub>2,n+1</sub>) = 4n + 2 (Corollary 2.3 of the note).</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="val-h">
+  <div class="eyebrow">Values</div>
+  <h2 id="val-h">Exact values from public conference graphs</h2>
+  <p>The table lists the conference graphs of non-prime-power order v ≤ 1300 that Brouwer's table marks as existing (read on 22 December 2026) and whose graph data or construction is public: 7 of the 76 orders v ≤ 1300 with v ≡ 1 (mod 4) that are sums of two squares but not prime powers. Each row gives R(B<sub>n</sub>, B<sub>n</sub>) = R(K<sub>2,n+1</sub>, K<sub>2,n+1</sub>) = v + 1 with n = (v − 1)/4. Brouwer's table also records conference graphs on 117, 153, 185 and 405 vertices whose data are not public, so they are not used here.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>v</th><th>n</th><th>value v + 1</th><th>conference graph</th><th>in the survey</th><th>stated earlier</th></tr></thead>
+    <tbody>
+      <tr><td class="num">45</td><td class="num">11</td><td class="num">46</td><td>R. Mathon, 1978</td><td>B, K</td><td>V. Nikiforov and C. C. Rousseau; the survey</td></tr>
+      <tr><td class="num">65</td><td class="num">16</td><td class="num">66</td><td>O. Gritsenko, 2021 (<a href="https://arxiv.org/abs/2102.05432">arXiv:2102.05432</a>)</td><td>B, K open</td><td>K: I. D'Ambrosio and T. Vergeres; B: A. Mahmud and M. I. H. Saikot</td></tr>
+      <tr><td class="num">85</td><td class="num">21</td><td class="num">86</td><td>H. Verma, 2026 (<a href="https://arxiv.org/abs/2610.08893">arXiv:2610.08893</a>; <a href="srg85_42.html">confirmed here</a>)</td><td>B open</td><td>A. Mahmud and M. I. H. Saikot</td></tr>
+      <tr><td class="num">225</td><td class="num">56</td><td class="num">226</td><td>from a skew Hadamard matrix of order 16 (N. A. Balonin and J. Seberry; Brouwer's table)</td><td>B</td><td>B: V. Nikiforov and C. C. Rousseau</td></tr>
+      <tr><td class="num">441</td><td class="num">110</td><td class="num">442</td><td>R. Mathon, 1978</td><td>–</td><td>–</td></tr>
+      <tr><td class="num">833</td><td class="num">208</td><td class="num">834</td><td>A. Kovaľ, 2026 (<a href="srg833.html">page</a>)</td><td>–</td><td>–</td></tr>
+      <tr><td class="num">1225</td><td class="num">306</td><td class="num">1226</td><td>from a skew Hadamard matrix of order 36 (N. A. Balonin and J. Seberry; D. Ž. Đoković, I. S. Kotsireas, K. Kumar, P. Ó Catháin and J. Seberry; Brouwer's table)</td><td>–</td><td>–</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">B, K: the values R(B<sub>n</sub>, B<sub>n</sub>) and R(K<sub>2,n+1</sub>, K<sub>2,n+1</sub>). “The survey” is S. P. Radziszowski's dynamic survey <em>Small Ramsey numbers</em> (Electron. J. Combin. DS1, revision 18, 24 April 2026, <a href="https://doi.org/10.37236/21">doi:10.37236/21</a>), where the values are listed as exact (Table IXb, item 3.3.1(h)) or as open between v and v + 1 (items 5.3(f), 3.3.1(h)). “–”: not listed, or not found in the note's searches of arXiv, Zenodo and the web (22 December 2026). The graphs on 225 and 1225 vertices come from the symmetric conference matrices of order (h − 1)<sup>2</sup> + 1, for h the order of a skew Hadamard matrix, listed by Balonin and Seberry, with h = 16 and h = 36; skew Hadamard matrices of these orders exist (Đoković et al.).</p>
+  <p>In particular the first open diagonal case of item 3.3.1(h) of the survey is settled: R(K<sub>2,17</sub>, K<sub>2,17</sub>) = 66, as first stated by D'Ambrosio and Vergeres; and R(K<sub>2,57</sub>, K<sub>2,57</sub>) = 226 comes from the graph that gives R(B<sub>56</sub>, B<sub>56</sub>) = 226 in Table IXb. With items 5.3(f), (g) of the survey, the rows 45, 65 and 85 settle R(B<sub>n</sub>, B<sub>n</sub>) for all n ≤ 21: it is 4n + 2 when 4n + 1 is a prime power or one of 45, 65, 85, and 4n + 1 for n = 5, 8, 14, 17, 19. This is implicit in the note of Mahmud and Saikot.</p>
+  <p>Families of conference graphs of non-prime-power order give further values in the same way: Mathon's graphs on q<sup>2</sup>(q + 2) vertices, q ≡ 3 (mod 4) a prime power and q + 2 the order of a conference graph (q = 11 gives R(B<sub>393</sub>, B<sub>393</sub>) = 1574); the graphs on p<sup>2</sup>(2p + 3) vertices of our <a href="srg833.html">833 paper</a>, p ≡ 7 (mod 8) a prime and 2p + 3 a prime power; and the graphs on q<sup>2</sup>(3q + 4) vertices of the <a href="conference_units.html">joint paper with J. Yip</a>, q ≡ 7 (mod 8) a prime power and 3q + 4 a prime. Single further orders are 2009 (833 paper) and 51,313, 426,337 and 10,338,689 (joint paper). The note does not know whether any of these three families is infinite; for the last two this is stated as open in the 833 paper and in the joint paper.</p>
+</section>
+
+<section aria-labelledby="had-h">
+  <div class="eyebrow">Near the diagonal</div>
+  <h2 id="had-h">K<sub>2,n−1</sub> versus K<sub>2,n</sub></h2>
+  <p>R. Lortz and I. Mengersen proved R(K<sub>2,n−1</sub>, K<sub>2,n</sub>) ≤ 4n − 4 for n ≥ 3, with equality if a symmetric Hadamard matrix of order 4n − 4 exists; the note includes a short proof of the lower bound, which needs no condition on the diagonal of the matrix. The survey, item 3.3.2(i), lists n = 30, 40, 44, 48 as the open cases with 3 ≤ n ≤ 58. D'Ambrosio and Vergeres closed them with the symmetric Hadamard matrices of orders 116, 156, 172 and 188 from the literature, so R(K<sub>2,n−1</sub>, K<sub>2,n</sub>) = 4n − 4 for 3 ≤ n ≤ 58. The recent census of skew and symmetric Hadamard matrices by D. Ž. Đoković, I. S. Kotsireas, K. Kumar, P. Ó Catháin and J. Seberry (<a href="https://arxiv.org/abs/2612.12658">arXiv:2612.12658</a>) states that the smallest order 4w, w odd, for which no symmetric Hadamard matrix is known is 428 (w = 107), and a Kronecker product of symmetric Hadamard matrices is symmetric. Every order 4k ≤ 424 is 2<sup>a</sup> · 4w with w ≤ 105 odd, hence (Corollary 4.1 of the note)</p>
+  <div class="formula">R(K<sub>2,n−1</sub>, K<sub>2,n</sub>) = 4n − 4   for every 3 ≤ n ≤ 107</div>
+  <p>This extends the range n ≤ 58 of D'Ambrosio and Vergeres. The first case not covered by this route is n = 108 (order 428); since the theorem gives only a sufficient condition, the note does not claim that it is open.</p>
+</section>
+
+<section aria-labelledby="dl-h">
+  <div class="eyebrow">One below the bound</div>
+  <h2 id="dl-h">Two values through the theorem of Dai and Lin</h2>
+  <p>L. Dai and Q. Lin (<a href="https://arxiv.org/abs/2606.07214">arXiv:2606.07214</a>) proved that R(B<sub>n</sub>, B<sub>n</sub>) ≥ 4n + 1 if a conference graph exists on 2n − 1 or on n vertices. The order of a conference graph is a sum of two squares (Belevitch), so the book criterion gives R(B<sub>n</sub>, B<sub>n</sub>) ≤ 4n + 1 when 4n + 1 is not a sum of two squares, and then the value is exactly 4n + 1. Dai and Lin apply this with Paley graphs and Mathon's graphs; the graphs of the table above give two further values.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>source graph</th><th>used as a graph on</th><th>n</th><th>R(B<sub>n</sub>, B<sub>n</sub>) = 4n + 1</th><th>factorisation</th></tr></thead>
+    <tbody>
+      <tr><td>O. Gritsenko's graph on 65 vertices</td><td>2n − 1 vertices</td><td class="num">33</td><td class="num">133</td><td class="mono">7 · 19</td></tr>
+      <tr><td>our <a href="srg833.html">srg(833,416,207,208)</a></td><td>n vertices</td><td class="num">833</td><td class="num">3333</td><td class="mono">3 · 11 · 101</td></tr>
+    </tbody>
+  </table></div>
+  <p>The other choices for the graphs of the table either have 4n + 1 a sum of two squares or are already covered by Corollary 1.1 of Dai and Lin (n = 23, 85, 113, 221, 613). At n = 33 the same graph, as a graph on 2n − 1 vertices, gives the gap-one value R(B<sub>n−1</sub>, B<sub>n</sub>) = 4n − 1 of S. Chung and W. J. Wesley (<a href="https://arxiv.org/abs/2610.36522">arXiv:2610.36522</a>, Theorem 2 and Appendix A); the diagonal value is not stated there.</p>
+</section>
+
+<section aria-labelledby="open-h">
+  <div class="eyebrow">Open</div>
+  <h2 id="open-h">The open conference orders as open Ramsey numbers</h2>
+  <p>The non-prime-power orders v ≤ 400 with v ≡ 1 (mod 4) that are sums of two squares, and for which Brouwer's table marks the conference graph as undecided (22 December 2026), are the following, with n = (v − 1)/4:</p>
+  <div class="tbl-wrap"><table>
+    <tbody>
+      <tr><th scope="row">v</th><td class="num">145</td><td class="num">205</td><td class="num">221</td><td class="num">245</td><td class="num">261</td><td class="num">265</td><td class="num">305</td><td class="num">325</td><td class="num">333</td><td class="num">365</td><td class="num">369</td><td class="num">377</td></tr>
+      <tr><th scope="row">n</th><td class="num">36</td><td class="num">51</td><td class="num">55</td><td class="num">61</td><td class="num">65</td><td class="num">66</td><td class="num">76</td><td class="num">81</td><td class="num">83</td><td class="num">91</td><td class="num">92</td><td class="num">94</td></tr>
+    </tbody>
+  </table></div>
+  <p>For each of them:</p>
+  <ul>
+    <li>R(B<sub>n</sub>, B<sub>n</sub>) ≤ v + 1, with equality if and only if srg(v, 2n, n − 1, n) exists. For v = 205, 221, 245, 261, 325 and 365 a conference graph on 2n − 1 or on n vertices is known (on 2n − 1 vertices the Paley graphs on 101, 109, 121 and 181 vertices for v = 205, 221, 245, 365; on n vertices Gritsenko's graph on 65 and the Paley graph on 81 vertices for v = 261, 325), so R(B<sub>n</sub>, B<sub>n</sub>) is v or v + 1 by the theorem of Dai and Lin.</li>
+    <li>v − 1 ≤ R(K<sub>2,n+1</sub>, K<sub>2,n+1</sub>) ≤ v + 1, the lower bound being R(K<sub>2,n</sub>, K<sub>2,n+1</sub>) = 4n from the range above. The value is v + 1 if the graph exists and, by the statement of the survey (item 3.3.2(g)), only then; item 3.3.2(h) of the survey records the conjecture that it is at least v.</li>
+  </ul>
+  <p>For the smallest of these orders, v = 145: R(B<sub>36</sub>, B<sub>36</sub>) = 146, and R(K<sub>2,37</sub>, K<sub>2,37</sub>) = 146 (by the statement of the survey), if and only if srg(145,72,35,36) exists. It is not the smallest undetermined diagonal case, since for 4n + 1 not a sum of two squares the lower bound may be open. The other 53 open conference orders up to 1300 are 425, 445, 477, 481, 485, 493, 505, 533, 545, 549, 565, 585, 605, 629, 637, 657, 685, 689, 697, 725, 745, 765, 785, 793, 801, 845, 865, 873, 901, 905, 909, 925, 949, 965, 981, 985, 1017, 1025, 1037, 1053, 1073, 1089, 1105, 1125, 1145, 1157, 1165, 1189, 1205, 1233, 1241, 1261 and 1285.</p>
+</section>
+
+<section aria-labelledby="cr-h">
+  <div class="eyebrow">Credit</div>
+  <h2 id="cr-h">What is ours and what is earlier</h2>
+  <ul>
+    <li><strong>The theorems</strong> are those of the cited authors: C. C. Rousseau and J. Sheehan (books, 1978), G. Exoo, H. Harborth and I. Mengersen (K<sub>2,m</sub>, 1991), R. Lortz and I. Mengersen (K<sub>2,n−1</sub> versus K<sub>2,n</sub>, 2002) and L. Dai and Q. Lin (2026). The note only collects their consequences. It could not consult the papers of Rousseau and Sheehan, of Exoo, Harborth and Mengersen, of Lortz and Mengersen and of Mathon; it quotes the first three as the survey states them and Mathon as Balonin and Seberry and Dai and Lin state him, and for this reason it includes the short arguments for the book criterion and for the Hadamard lower bound.</li>
+    <li><strong>The conference graphs</strong> are their constructors': R. Mathon (45 and 441 vertices), O. Gritsenko (65), H. Verma (85), the symmetric conference matrices from skew Hadamard matrices listed by N. A. Balonin and J. Seberry (225 and 1225), and A. Kovaľ (833).</li>
+    <li><strong>Stated earlier.</strong> V. Nikiforov and C. C. Rousseau (J. Graph Theory, 2005) read the book values for 45 and 225 off Brouwer's table; they are in Table IXb of the survey. The values 66 and 86 were stated before the note: I. D'Ambrosio and T. Vergeres (Zenodo, August 2026, <a href="https://doi.org/10.5281/zenodo.21878986">doi:10.5281/zenodo.21878986</a>) stated R(K<sub>2,17</sub>, K<sub>2,17</sub>) = 66 and R(K<sub>2,n−1</sub>, K<sub>2,n</sub>) = 4n − 4 for 3 ≤ n ≤ 58; A. Mahmud and M. I. H. Saikot (Zenodo, dated 15 November 2026, record created 9 December 2026, <a href="https://doi.org/10.5281/zenodo.24996192">doi:10.5281/zenodo.24996192</a>) stated R(B<sub>16</sub>, B<sub>16</sub>) = 66 and R(B<sub>21</sub>, B<sub>21</sub>) = R(K<sub>2,22</sub>, K<sub>2,22</sub>) = 86.</li>
+    <li><strong>Related work.</strong> W. J. Wesley gives R(B<sub>16</sub>, B<sub>16</sub>) ≥ 65 by a block-circulant colouring. Dai and Lin give R(B<sub>n</sub>, B<sub>n</sub>) = 4n + 1 for infinitely many n from Paley and Mathon graphs, and ask which other classes of strongly regular graphs or conference matrices can yield further infinite families; the note adds single values of this kind, not an infinite family. S. Chung and W. J. Wesley give R(B<sub>n−1</sub>, B<sub>n</sub>) = 4n − 1 for infinite families of n from conference graphs; they mention the graphs of Gritsenko and Verma and the K<sub>2,m</sub> criterion, without diagonal consequences, and the table in their Appendix A, which takes the existence of conference graphs from Brouwer's table, uses among others the graphs on 65, 85 and 225 vertices for gap-one values. In December 2026 latenights054 obtained off-diagonal book values (<a href="https://doi.org/10.5281/zenodo.25462864">doi:10.5281/zenodo.25462864</a>, <a href="https://doi.org/10.5281/zenodo.25470065">doi:10.5281/zenodo.25470065</a>).</li>
+    <li><strong>What the note adds.</strong> The list of values with their constructors, and, as far as its searches of arXiv and Zenodo up to 22 December 2026 found, values no earlier work states: the diagonal values given by the graphs on 225, 441, 833 and 1225 vertices (apart from the book value 226, which is in the survey), the range 59 ≤ n ≤ 107 for K<sub>2,n−1</sub> versus K<sub>2,n</sub>, and the two values 133 and 3333. Two of them rest on our own graph: R(B<sub>208</sub>, B<sub>208</sub>) = R(K<sub>2,209</sub>, K<sub>2,209</sub>) = 834 and R(B<sub>833</sub>, B<sub>833</sub>) = 3333.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>By hand.</strong> The note gives the short arguments for the book criterion with its case of equality (Goodman's count of monochromatic triangles) and for the lower bound of the Lortz–Mengersen theorem; the corollaries are arithmetic.</li>
+    <li><strong>Against the sources.</strong> The author checked the statements against the primary sources cited, except those the note quotes from the survey, from Balonin and Seberry and from Dai and Lin, as it says; a separate pass checked the draft against the sources.</li>
+    <li><strong>The colourings.</strong> Each value v + 1 rests on a conference graph, and checking that the graph is an srg(4n+1, 2n, n−1, n) checks the colouring. Two of the graphs are on this site: our <a href="srg833.html">srg(833,416,207,208)</a> and H. Verma's graphs on 85 vertices (<a href="srg85_42.html">page</a>). See <a href="verify.html#vbooks">Verify it yourself</a>.</li>
+  </ul>
+  <p class="muted">Use of AI: Claude Opus 5.5 (Anthropic) coordinated the literature checks, ran the small arithmetic checks, drafted the note and checked the draft against the sources in a separate pass. The author is responsible for the content. The note is a preprint and has not been peer-reviewed.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files</h2>
+  <p>The note, as PDF and LaTeX source, is in the Zenodo record <a href="https://doi.org/10.5281/zenodo.25546630">doi:10.5281/zenodo.25546630</a> (<a href="https://zenodo.org/records/25546630">zenodo.org/records/25546630</a>). It has no data archive: the values follow from the cited theorems and from conference graphs published elsewhere.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ, <em>Book and K<sub>2,n</sub> Ramsey numbers from conference graphs</em>, preprint, Zenodo, 23 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25546630">doi:10.5281/zenodo.25546630</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25546629">doi:10.5281/zenodo.25546629</a>).</p>
+  <div class="formula">@misc{koval2026books,
+  author    = {Kova{\v{l}}, Anton},
+  title     = {Book and {$K_{2,n}$} {R}amsey numbers from conference graphs},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25546630},
+  url       = {https://doi.org/10.5281/zenodo.25546630}
+}</div>
+  <p>Survey: S. P. Radziszowski, <a href="https://doi.org/10.37236/21">Small Ramsey numbers</a>, Electron. J. Combin., Dynamic Survey DS1. Table of parameter sets: A. E. Brouwer, <a href="https://aeb.win.tue.nl/graphs/srg/">Parameters of strongly regular graphs</a>.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Record: <a href="https://doi.org/10.5281/zenodo.25546630">doi:10.5281/zenodo.25546630</a> · Our graph: <a href="srg833.html">srg(833,416,207,208)</a> · Survey: <a href="https://doi.org/10.37236/21">S. P. Radziszowski, DS1</a> · Table: <a href="https://aeb.win.tue.nl/graphs/srg/">A. E. Brouwer</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 23 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

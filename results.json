@@ -1,13 +1,14 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
   "nonexistence",
   "classification",
   "joint",
-  "restriction"
+  "restriction",
+  "corollary"
  ],
  "badge_labels": {
   "hand-proof": "proof by hand",
@@ -39,9 +40,39 @@
   "both-authors-independent-programs": "computed independently by both authors",
   "blind-recount": "blind recount",
   "two-or-three-methods": "two or three methods per group",
-  "correction-published": "correction published"
+  "correction-published": "correction published",
+  "sources-checked": "checked against the cited sources"
  },
  "results": [
+  {
+   "id": "books_ramsey",
+   "title": "Book and K₂,ₙ Ramsey numbers from conference graphs",
+   "type": "corollary",
+   "kind": "exact Ramsey numbers from known conference graphs, no row of the table",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "R(Bₙ,Bₙ) = R(K₂,ₙ₊₁,K₂,ₙ₊₁) = v+1 with n = (v−1)/4, for the conference graphs on v = 45, 65, 85, 225, 441, 833, 1225 vertices, e.g. R(B₂₀₈,B₂₀₈) = 834; R(K₂,ₙ₋₁,K₂,ₙ) = 4n−4 for 3 ≤ n ≤ 107",
+   "date": "2026-12-23",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25546630",
+   "concept_doi": "10.5281/zenodo.25546629",
+   "method_tag": "ramsey-from-conference-graphs",
+   "badges": [
+    "hand-proof-part",
+    "sources-checked"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a row of Brouwer’s table: Ramsey numbers that follow from conference graphs already known, so no row changes; for each conference order the table marks as undecided, the smallest being 145, the corresponding Ramsey numbers stay open"
+   },
+   "page": "books_ramsey.html",
+   "credit": "The theorems are those of the cited authors (Rousseau and Sheehan; Exoo, Harborth and Mengersen; Lortz and Mengersen; Dai and Lin), and the conference graphs are their constructors’ (Mathon; Gritsenko; Verma; the symmetric conference matrices listed by Balonin and Seberry; Kovaľ for 833); the values 66 and 86 were stated earlier by D’Ambrosio and Vergeres and by Mahmud and Saikot. Claude Opus 5.5 (Anthropic) coordinated the literature checks, ran the small arithmetic checks, drafted the note and checked the draft against the sources in a separate pass; the author checked the statements against the primary sources cited, except those the note quotes from Radziszowski’s survey, from Balonin and Seberry and from Dai and Lin, and is responsible for all content.",
+   "summary": "By classical criteria of Rousseau and Sheehan and of Exoo, Harborth and Mengersen, R(Bₙ,Bₙ) ≤ 4n+2 and R(K₂,ₙ₊₁,K₂,ₙ₊₁) ≤ 4n+2, with equality when a conference graph srg(4n+1,2n,n−1,n) exists; for books only then. The note collects the exact values given by the conference graphs of non-prime-power order v ≤ 1300 whose data or construction is public (v = 45, 65, 85, 225, 441, 833, 1225), credits their constructors, and records that 66 and 86 were stated earlier by D’Ambrosio and Vergeres and by Mahmud and Saikot; e.g. R(B₁₁₀,B₁₁₀) = 442 from Mathon’s graph and R(B₂₀₈,B₂₀₈) = 834 from srg(833,416,207,208). From the census of symmetric Hadamard matrices (arXiv:2612.12658) and the Lortz–Mengersen bound, R(K₂,ₙ₋₁,K₂,ₙ) = 4n−4 for 3 ≤ n ≤ 107, extending the range n ≤ 58 of D’Ambrosio and Vergeres. The theorem of Dai and Lin gives R(B₃₃,B₃₃) = 133 and R(B₈₃₃,B₈₃₃) = 3333. For each conference order the table marks as undecided, the smallest being 145, it is open whether the bound is attained."
+  },
   {
    "id": "cover_pijoin",
    "title": "A covering version of the π-join and infinite families of directed strongly regular graphs",

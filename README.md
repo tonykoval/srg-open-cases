@@ -64,6 +64,17 @@ automorphisms, joint work and the open questions our papers state:
   3+80h, 4+80h) for every h >= 0, e.g. (1530,358,86,83,84); beyond the Brouwer–Hobart DSRG table (v <= 110), no open
   row met. Construction and first proof by JetBrains Junie with GPT-6.3 Astra; checks, literature comparison and note
   with Claude; blind audit confirmed theorem and instance.
+- **Ramsey numbers, a corollary note, no row of the table**: book and K_{2,n} Ramsey numbers from conference graphs:
+  A. Kovaľ, published 23 December 2026 (doi:10.5281/zenodo.25546630; page `books_ramsey.html`). By the classical
+  criteria of Rousseau and Sheehan and of Exoo, Harborth and Mengersen, a conference graph srg(4n+1,2n,n-1,n) gives
+  R(B_n,B_n) = R(K_{2,n+1},K_{2,n+1}) = 4n+2. The note collects the values from the conference graphs of
+  non-prime-power order whose data or construction is public and credits their constructors (Mathon 45 and 441,
+  Gritsenko 65, Verma 85, the symmetric conference matrices listed by Balonin and Seberry 225 and 1225, our 833), e.g.
+  R(B_208,B_208) = 834; the values 66 and 86 were stated earlier by D'Ambrosio and Vergeres and by Mahmud and Saikot.
+  From the census of symmetric Hadamard matrices (arXiv:2612.12658), R(K_{2,n-1},K_{2,n}) = 4n-4 for 3 <= n <= 107,
+  extending the range n <= 58 of D'Ambrosio and Vergeres; through the theorem of Dai and Lin, R(B_33,B_33) = 133 and
+  R(B_833,B_833) = 3333; for each open conference order, the smallest 145, it is open whether the bound 4n+2 is
+  attained. The theorems are those of the cited authors; not a new graph.
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -146,6 +157,7 @@ beyond them.
 | `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
 | `dsrg85.html` | the directed strongly regular graph (85,18,6,3,4): construction table, properties, how it was found and verified, status in the Brouwer–Hobart DSRG table, files, citation |
 | `cover_pijoin.html` | the covering version of the π-join: theorem, the infinite family from DSRG(85,18,6,3,4), census of other seeds, literature compared, verification, citation |
+| `books_ramsey.html` | the note on book and K_{2,n} Ramsey numbers from conference graphs: the criteria, the table of values with the constructors of the graphs, K_{2,n-1} versus K_{2,n}, the two values through Dai and Lin, the open conference orders, credit, verification, citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
@@ -264,6 +276,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, There is no generalized quadrangle of order (4,12) | [10.5281/zenodo.25393020](https://doi.org/10.5281/zenodo.25393020) |
 | A directed strongly regular graph with parameters (85,18,6,3,4) | [10.5281/zenodo.25489524](https://doi.org/10.5281/zenodo.25489524) |
 | A covering version of the π-join and infinite families of directed strongly regular graphs | [10.5281/zenodo.25501897](https://doi.org/10.5281/zenodo.25501897) |
+| Book and K_{2,n} Ramsey numbers from conference graphs | [10.5281/zenodo.25546630](https://doi.org/10.5281/zenodo.25546630) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
