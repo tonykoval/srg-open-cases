@@ -45,6 +45,38 @@
  },
  "results": [
   {
+   "id": "cayley_open_rows",
+   "title": "No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices",
+   "type": "restriction",
+   "kind": "no Cayley graph on six open rows; the rows stay open",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "(343,162,81,72), (375,176,94,72), (495,190,85,65), (875,190,45,40), (875,322,105,126), (875,342,145,126) and their complements: no Cayley graph on any group; a Cayley srg(351,126,45,45) on SmallGroup(351,12)",
+   "date": "2026-12-23",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25577077",
+   "concept_doi": "10.5281/zenodo.25577076",
+   "method_tag": "pds-character-theory",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "two-programs",
+    "same-model-control",
+    "blind-audit"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a statement about existence: the six rows stay “?” (checked 23 Dec 2026); only Cayley graphs are excluded"
+   },
+   "page": "cayley_open_rows.html",
+   "credit": "S. R. Nelson and E. Swartz (arXiv:2507.23039) developed the character-theoretic tests the note uses and listed the six cells on 343, 375 and 495 vertices in Appendix C as too computationally expensive to compute; as the note reads Appendix C, the other groups of these orders are already excluded by their Algorithm CCI. Spence (351,126,45) difference sets on SmallGroup(351,12) were known from Drisko (1998) and Davis, Polhill, Smith, Swartz and Webster (2025, Cor. 2.2); the reversible ones are new as far as the note knows. Z. Jia studied (351,126,45) difference sets (2000, 2002). K. Kumar’s repository GSI-R-0021 (7 December 2026) gives partial difference sets for the “?” cells (273,102,41,36), (505,120,39,25) and (755,174,53,36) of Nelson and Swartz; these cells are his. The conference row (1125,562,280,281) is covered by the author’s earlier note (doi:10.5281/zenodo.24658580). The note was prepared with substantial assistance from AI agents: Claude Opus 5.5 (Anthropic) and GPT-6.3 Astra (OpenAI) in OpenAI Codex and in JetBrains Junie; blind audits were done across model families, with the exceptions the note states. The author is responsible for all content.",
+   "summary": "No strongly regular graph with parameters (343,162,81,72), (375,176,94,72), (495,190,85,65), (875,190,45,40), (875,322,105,126) or (875,342,145,126), or with the complementary parameters, is a Cayley graph, on any group of the order; the six rows stay open, since graphs that are not Cayley graphs are not touched. This settles the six cells of Appendix C of Nelson and Swartz listed as too computationally expensive to compute. Orders 375, 495 and 875, the abelian groups of order 343 and SmallGroup(343,4) by hand proofs (standard arguments for the abelian groups, a 7-adic rank argument for SmallGroup(343,4); the others audited blind, except one with a single blind audit); SmallGroup(343,3) by hand reductions and a complete computation by two implementations and an independent re-implementation, with a positive control in the same model (57,281 Cayley srg(343,54,5,9) found unseeded). Also a reversible (351,126,45) difference set on SmallGroup(351,12), a Cayley srg(351,126,45,45) not isomorphic to the classical one, and a proof that the classical srg(351,126,45,45) is not a Cayley graph."
+  },
+  {
    "id": "designs49",
    "title": "Two symmetric designs of order 49",
    "type": "corollary",

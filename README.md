@@ -87,6 +87,18 @@ automorphisms, joint work and the open questions our papers state:
   already covered by Braić, Golemac, Mandić and Vučičić, 2011); eight parameter sets of order 49 with no known
   design. Blind computational audit by JetBrains Junie with GPT-6.3 Astra. The rows were realised in October 2026;
   no row changes.
+- **Restriction, the rows stay open**: no Cayley strongly regular graphs for six open parameter sets on 343, 375,
+  495 and 875 vertices: A. Kovaľ, published 23 December 2026 (doi:10.5281/zenodo.25577077; page
+  `cayley_open_rows.html`). No srg with parameters (343,162,81,72), (375,176,94,72), (495,190,85,65),
+  (875,190,45,40), (875,322,105,126) or (875,342,145,126), or the complementary ones, is a Cayley graph, on any group
+  of the order; this settles the six cells that S. R. Nelson and E. Swartz (arXiv:2507.23039, Appendix C) list as too
+  computationally expensive to compute. Hand proofs (character theory; a 7-adic rank argument for SmallGroup(343,4))
+  for every group except SmallGroup(343,3), which is excluded by hand reductions and a complete computation by two
+  implementations and an independent re-implementation, with a positive control in the same model (57,281 Cayley
+  srg(343,54,5,9) found unseeded). Also a reversible (351,126,45) difference set on SmallGroup(351,12) (Spence sets
+  on that group were known from Drisko and from Davis, Polhill, Smith, Swartz and Webster) and a proof that the
+  classical srg(351,126,45,45) is not a Cayley graph. The partial difference sets on the cells 273, 505 and 755 of
+  Nelson and Swartz are K. Kumar's (GSI-R-0021). All six rows stay "?": non-Cayley graphs are not touched.
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -170,6 +182,7 @@ beyond them.
 | `dsrg85.html` | the directed strongly regular graph (85,18,6,3,4): construction table, properties, how it was found and verified, status in the Brouwer–Hobart DSRG table, files, citation |
 | `cover_pijoin.html` | the covering version of the π-join: theorem, the infinite family from DSRG(85,18,6,3,4), census of other seeds, literature compared, verification, citation |
 | `books_ramsey.html` | the note on book and K_{2,n} Ramsey numbers from conference graphs: the criteria, the table of values with the constructors of the graphs, K_{2,n-1} versus K_{2,n}, the two values through Dai and Lin, the open conference orders, credit, verification, citation |
+| `cayley_open_rows.html` | the note on six open rows with no Cayley graph: the theorem, the rows and the evidence group by group, the proofs for order 343 and the computation for SmallGroup(343,3) with its control, orders 375, 495 and 875, the (351,126,45) difference set and the classical graph, what stays open, credit, verification with a short program, files, citation |
 | `designs49.html` | the note on two symmetric designs of order 49: the correspondence with strongly regular graphs, the 18 + 8 designs with their automorphism groups, polarities and certificate, the four further srg(280,63,14,14), the point-primitive case, the fifteen parameter sets of order 49, credit, related papers, verification with a short program, files, citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
@@ -291,6 +304,7 @@ sets of the full archive that are not copied here.
 | A covering version of the π-join and infinite families of directed strongly regular graphs | [10.5281/zenodo.25501897](https://doi.org/10.5281/zenodo.25501897) |
 | Book and K_{2,n} Ramsey numbers from conference graphs | [10.5281/zenodo.25546630](https://doi.org/10.5281/zenodo.25546630) |
 | Two symmetric designs of order 49 | [10.5281/zenodo.25565799](https://doi.org/10.5281/zenodo.25565799) |
+| No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices | [10.5281/zenodo.25577077](https://doi.org/10.5281/zenodo.25577077) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

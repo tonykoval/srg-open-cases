@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>No Cayley graphs on six open rows</title>
+<meta name="description" content="A. Kovaľ (Zenodo, 23 December 2026, CC BY 4.0): no strongly regular graph with parameters (343,162,81,72), (375,176,94,72), (495,190,85,65), (875,190,45,40), (875,322,105,126) or (875,342,145,126), or with the complementary parameters, is a Cayley graph, on any group; the six rows stay open in Brouwer's table. This settles the six cells that Nelson and Swartz list as too computationally expensive to compute. Also a reversible (351,126,45) difference set on SmallGroup(351,12) and a proof that the classical srg(351,126,45,45) is not a Cayley graph.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="cayley_open_rows.html" aria-current="page">No Cayley graph on six open rows<small>343, 375, 495 and 875 vertices; the rows stay open</small></a><a href="gq.html">Generalized quadrangles</a><div class="gh">Corollaries</div><a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a><a href="designs49.html">Symmetric designs of order 49<small>2-(280,63,14) and 2-(261,65,16); no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-two Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Strongly regular graphs · Cayley graphs and partial difference sets · a restriction; the rows stay open</div>
+<h1>No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A note of Anton Kovaľ, version 1.0, Zenodo, 23 December 2026, shows that no strongly regular graph with parameters (343,162,81,72), (375,176,94,72), (495,190,85,65), (875,190,45,40), (875,322,105,126) or (875,342,145,126), or with the complementary parameters, is a Cayley graph, whatever the group. A strongly regular graph is a Cayley graph exactly when some group of its automorphisms acts regularly on the vertices, that is, when it comes from a regular partial difference set. All six rows are marked “?” in Brouwer's table, and they stay open: graphs that are not Cayley graphs are not touched, so this site's <a href="map.html">map</a> is unchanged. The note settles the six cells that S. R. Nelson and E. Swartz list in Appendix C of <a href="https://arxiv.org/abs/2507.23039">arXiv:2507.23039</a> as too computationally expensive to compute. It also records a reversible (351,126,45) difference set on SmallGroup(351,12), which gives a Cayley srg(351,126,45,45) there, and proves that the classical srg(351,126,45,45) is not a Cayley graph.</p>
+  <div class="chips">
+    <span class="chip">no Cayley graph on six open rows, on any group of the order</span>
+    <span class="chip">the six rows stay “?”</span>
+    <span class="chip">settles the six cells of Nelson and Swartz, Appendix C</span>
+    <span class="chip">a reversible (351,126,45) difference set</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25577077">doi:10.5281/zenodo.25577077</a>
+    <span class="chip">preprint, version 1.0 · 12 pages · CC BY 4.0</span>
+    <span class="chip">AI-assisted; blind audits; not peer-reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-res" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">(343,162,81,72), (375,176,94,72), (495,190,85,65), (875,190,45,40), (875,322,105,126), (875,342,145,126) and their complements: no Cayley graph on any group; a Cayley srg(351,126,45,45) on SmallGroup(351,12)</dd></div>
+<div><dt>Result</dt><dd>Restriction · no Cayley graph on six open rows; the rows stay open</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>23 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25577077">10.5281/zenodo.25577077</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>not a statement about existence: the six rows stay “?” (checked 23 Dec 2026); only Cayley graphs are excluded</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">parts by hand</span><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">controls on graphs that exist</span><span class="chip">blind audit</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25577077">Paper and data</a><a href="papers.html#aut-h">Cite</a><a href="verify.html#vcayrows">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">The result</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Cayley graphs</dt><dd>For a group G with identity e and a set D ⊆ G ∖ {e} with D = D<sup>−1</sup>, the Cayley graph Cay(G,D) has vertex set G, and x ∼ y when yx<sup>−1</sup> ∈ D. It is an srg(v,k,λ,μ) exactly when D is a <em>regular partial difference set</em>: D<sup>2</sup> = (k − μ)e + (λ − μ)D + μG in the group ring ℤ[G]. Equivalently, a strongly regular graph is a Cayley graph if and only if some group of automorphisms acts regularly on its vertices. The complement of Cay(G,D) is a Cayley graph on the same group, so a row and its complement have the same answer.</dd></div><div><dt>Theorem 1.1</dt><dd>Let (v,k,λ,μ) be one of (343,162,81,72), (375,176,94,72), (495,190,85,65), (875,190,45,40), (875,322,105,126), (875,342,145,126). No group of order v contains a regular partial difference set with these parameters or with the complementary parameters. Equivalently, no strongly regular graph with these parameters, or with the complementary ones, is a Cayley graph.</dd></div><div><dt>Scope</dt><dd>Every group of each order is covered: 5 groups of order 343, 7 of order 375, 4 of order 495 and 5 of order 875. The theorem says nothing about strongly regular graphs that are not Cayley graphs, so all six rows remain open.</dd></div><div><dt>Nelson and Swartz</dt><dd>S. R. Nelson and E. Swartz developed character-theoretic tests for partial difference sets in nonabelian groups and ran them on the rows of Brouwer's table with at most 1300 vertices, subject to conditions on the discriminant. The first table of Appendix C of their paper lists six cells as too computationally expensive to compute: (343,162,81,72) on SmallGroup(343,3) and (343,4), (375,176,94,72) on SmallGroup(375,4) and (375,5), and (495,190,85,65) on SmallGroup(495,1) and (495,3). The note settles all six. As the note reads Appendix C, the other groups of these three orders are already excluded by their Algorithm CCI; the note gives short independent proofs for them. The three rows on 875 vertices are outside the scope of their appendices.</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="rows-h">
+  <div class="eyebrow">Brouwer's table</div>
+  <h2 id="rows-h">The six rows</h2>
+  <p>Each row with its complement, the restricted eigenvalues r and s (both integers here) and the number of groups of order v. The marks are those of Brouwer's table, checked on 23 December 2026 for the note; they do not change.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>row</th><th>complement</th><th>r, s</th><th>groups of order v</th><th>Brouwer's table</th></tr></thead>
+    <tbody>
+      <tr><td class="num">(343,162,81,72)</td><td class="num">(343,180,89,100)</td><td class="num">15, −6</td><td class="num">5</td><td>“?”, stays open</td></tr>
+      <tr><td class="num">(375,176,94,72)</td><td class="num">(375,198,93,117)</td><td class="num">26, −4</td><td class="num">7</td><td>“?”, stays open</td></tr>
+      <tr><td class="num">(495,190,85,65)</td><td class="num">(495,304,178,200)</td><td class="num">25, −5</td><td class="num">4</td><td>“?”, stays open</td></tr>
+      <tr><td class="num">(875,190,45,40)</td><td class="num">(875,684,533,540)</td><td class="num">15, −10</td><td class="num">5</td><td>“?”, stays open</td></tr>
+      <tr><td class="num">(875,322,105,126)</td><td class="num">(875,552,355,336)</td><td class="num">7, −28</td><td class="num">5</td><td>“?”, stays open</td></tr>
+      <tr><td class="num">(875,342,145,126)</td><td class="num">(875,532,315,336)</td><td class="num">27, −8</td><td class="num">5</td><td>“?”, stays open</td></tr>
+    </tbody>
+  </table></div>
+  <p>How each group is excluded (Table 1 of the note). “NS” marks the six cells of the first table of Appendix C of Nelson and Swartz. The note uses three levels of evidence: a <em>hand proof</em> is written out in full; it is <em>audited blind</em> when an AI agent of a model family different from the one that wrote the argument checked every step from the statement and the proof alone, and a further agent re-derived it; a <em>complete computation</em> is an exhaustive exact search whose pruning rules are proved in the note, run by two implementations, with a positive control in the same model.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>order</th><th>SmallGroup ids</th><th>argument</th><th>evidence</th></tr></thead>
+    <tbody>
+      <tr><td class="num">343</td><td>1, 2, 5 (abelian)</td><td>Proposition 2.4</td><td>hand proof (standard argument)</td></tr>
+      <tr><td class="num">343</td><td>4 = 7<sup>1+2</sup><sub>−</sub> (NS)</td><td>Theorem 3.1</td><td>hand proof, audited blind; checked three more times</td></tr>
+      <tr><td class="num">343</td><td>3 = 7<sup>1+2</sup><sub>+</sub> (NS)</td><td>Theorem 3.2</td><td>hand reductions, audited blind, and a complete computation (two implementations and an independent re-implementation; same-model control)</td></tr>
+      <tr><td class="num">375</td><td>1, 3, 7 (abelian)</td><td>Proposition 2.4</td><td>hand proof (standard argument)</td></tr>
+      <tr><td class="num">375</td><td>4, 5 (NS)</td><td>Theorem 4.1</td><td>hand proof, audited blind; complete enumerations agree</td></tr>
+      <tr><td class="num">375</td><td>2, 6</td><td>Proposition 4.2</td><td>hand proof, one blind audit (other model family); two independent complete enumerations with controls agree</td></tr>
+      <tr><td class="num">495</td><td>2, 4 (abelian)</td><td>Proposition 2.4</td><td>hand proof (standard argument)</td></tr>
+      <tr><td class="num">495</td><td>1, 3 (NS)</td><td>Theorem 4.3</td><td>hand proof, audited blind; complete enumerations agree</td></tr>
+      <tr><td class="num">875</td><td>1, …, 5</td><td>Theorem 5.1</td><td>hand proof, audited blind; an enumeration with controls agrees on ids 1–4</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="o343-h">
+  <div class="eyebrow">Order 343</div>
+  <h2 id="o343-h">The abelian groups and the two extraspecial groups</h2>
+  <ul>
+    <li><strong>Abelian groups (Proposition 2.4).</strong> If G is abelian and r, s are integers, then r − s divides v: the standard duality for abelian partial difference sets (S. L. Ma's survey). Here r − s = 21 does not divide 343; the same argument removes the abelian groups of orders 375 and 495 (r − s = 30) and the complements. The note shows by the pentagon Cay(ℤ<sub>5</sub>, {±1}) that the hypothesis r, s ∈ ℤ is needed.</li>
+    <li><strong>Profile lemma (Lemma 2.5).</strong> In both extraspecial groups 7<sup>1+2</sup><sub>±</sub> a (343,162,81,72) partial difference set misses the centre Z; in each of the six representations of degree 7 the eigenvalue 15 of ρ(D) has multiplicity 2, so B = ρ(D) + 6I is positive semidefinite with B<sup>2</sup> = 21B, rank 2 and trace 42; and there is a line L of G/Z ≅ 𝔽<sub>7</sub><sup>2</sup> such that every coset of Z meets D in 6 elements over L ∖ {0} and in 3 elements off L.</li>
+    <li><strong>SmallGroup(343,4) = 7<sup>1+2</sup><sub>−</sub>, exponent 49 (Theorem 3.1), by hand.</strong> A 7-adic rank argument over ℚ(ξ), ξ a primitive 7th root of unity: the twist X<sup>7</sup> = ξI of the degree-7 representation makes X − 1 a uniformiser, and a valuation count forces rank B ≥ 6 for each of the seven non-vertical lines L; for the vertical line it forces B to be diagonal with entries in {0, 7}, so B<sup>2</sup> = 21B gives B = 0, against tr B = 42. The finite case analyses of the vertical case were also enumerated exhaustively.</li>
+    <li><strong>SmallGroup(343,3) = 7<sup>1+2</sup><sub>+</sub>, exponent 7 (Theorem 3.2), computer-assisted.</strong> Without the twist the rank bound collapses, so this group needs a computation. Hand reductions (R1)–(R8) pin the line, sort the 343 possible choices of the part of D in the normal subgroup N ≅ C<sub>7</sub><sup>2</sup> into five orbits (“M-cubes”, of sizes 7, 126, 42, 126, 42), leave three slices of 21 points as free data, and give the pruning rules: an extremal diagonal, a slice-energy identity, vanishing 3 × 3 minors of a rank-2 matrix, and the reconstruction of a slice from its seven “rays”. Symmetry is used only to choose one representative per orbit, never to discard sets with a nontrivial stabiliser.</li>
+  </ul>
+  <p><strong>Three implementations.</strong> P: in cube 0 a join of balanced slices on exact keys, with a screen modulo 29 and exact checks in ℤ[X]/(Φ<sub>7</sub>) and in the group ring; in cubes 1–4 an integer search on rays. Q: a replay written by the same agent, with a separate table loader and other methods (a join on the 49 coefficients of D<sup>2</sup> on N in cube 0; a row enumeration with determinants modulo a large prime in cubes 1–4). A: an independent re-implementation, written blind from the problem statement by an agent of the other model family, in another coordinate convention; cube 0 fully exact, cubes 1–4 in double precision with one-sided safety margins and exact final checks. P and Q share their writer, input data and proof ideas; A shares only the mathematics.</p>
+  <p><strong>Positive control in the same model.</strong> The parameters (343,54,5,9) have a forced profile of the same kind, so the same five cubes cover every such connection set. Every implementation ran this control to completion before the target, without reading any known set, and all three return the same labelled sets: 1,127 in cube 0 and 147 in each of cubes 1–4. Weighted by the orbit sizes this gives 7 · 1127 + (126 + 42 + 126 + 42) · 147 = 57,281 connection sets of Cayley srg(343,54,5,9) on SmallGroup(343,3), in 7 orbits under its automorphism group, of sizes 49, 2352, 5488, 7056, 7056, 2352 and 32928.</p>
+  <p><strong>The target (343,162,81,72).</strong> All three implementations end with 0 solutions in every cube (Table 2 of the note):</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>cube</th><th>orbit of M</th><th>first slices after two-row bounds (P = Q = A)</th><th>all seven band-2 lists nonempty (P / A)</th><th>ray 7-tuples (P)</th><th>slices S<sub>2</sub> found</th></tr></thead>
+    <tbody>
+      <tr><td>M<sub>1</sub></td><td class="num">126</td><td class="num">802,363</td><td class="num">0 / 0</td><td class="num">0</td><td class="num">0</td></tr>
+      <tr><td>M<sub>2</sub></td><td class="num">42</td><td class="num">683,587</td><td class="num">0 / 0</td><td class="num">0</td><td class="num">0</td></tr>
+      <tr><td>M<sub>3</sub></td><td class="num">126</td><td class="num">2,377,843</td><td class="num">0 / 0</td><td class="num">0</td><td class="num">0</td></tr>
+      <tr><td>M<sub>4</sub></td><td class="num">42</td><td class="num">3,917,856</td><td class="num">24,472 / 16,385</td><td class="num">41,613,032</td><td class="num">0</td></tr>
+    </tbody>
+  </table></div>
+  <p>In cube M<sub>0</sub> (orbit 7) there are 310,198 balanced slices per slice index, 2,838 distinct keys and 65 key triples; 2,848,996,416 slice triples were tested, with 0 exact solutions in P, Q and A. (A's count 16,385 in cube 4 is smaller because its first-slice stage also applies a row-energy bound; with the two-row bound alone, A's first-slice counts equal P's in all four cubes, the third column of the table.) Further checks: a grid-versus-exhaustive comparison of A's band-2 solver on 53,249 queries with 0 mismatches; an exact recomputation on 7,607 sampled survivors; a full re-run of A's cubes 1–4 with the numerical margins widened 20 times, with identical lists; planted solutions (42 for P and Q, 6 for A), each recovered; and 1,715 negative tests, all rejected. The decisive runs take about 2–3 CPU-minutes for P and for Q and about 50 CPU-minutes for A.</p>
+  <p class="muted">Caveats stated in the note: a positive control of rank 2 in cubes 1–4 cannot exist, since it would be a solution, so the control runs the rank-3 path while the target uses the order-3 minor after one band; that step is validated by the comparisons and the planted tests. Floating point enters only A's cubes 1–4. An optional exact band-2 pass over all 7,633,798 survivors of A's first-slice stage was not run.</p>
+</section>
+
+<section aria-labelledby="o375-h">
+  <div class="eyebrow">Orders 375, 495 and 875</div>
+  <h2 id="o375-h">Short character-theoretic proofs</h2>
+  <ul>
+    <li><strong>Order 375</strong>, (r, s) = (26, −4). Ids 1, 3, 7 are abelian; id 4 ≅ C<sub>3</sub> × 5<sup>1+2</sup><sub>+</sub> and id 5 ≅ C<sub>3</sub> × 5<sup>1+2</sup><sub>−</sub>; ids 2 and 6 have a centre of order 5 with quotient the Frobenius group C<sub>5</sub><sup>2</sup> ⋊ C<sub>3</sub>. <em>Theorem 4.1</em> (ids 4, 5): with the characters ψ × θ of degree 5, the power rule (Lemma 2.2) and Fourier inversion over C<sub>3</sub> force (ψ × θ)(D) ∈ {0, −5}, which is not of the form −20 + 30t. <em>Proposition 4.2</em> (ids 2, 6): two central-block identities; the first shows that D misses the centre, the second then requires 90T ∈ {60, 120} for an integer T.</li>
+    <li><strong>Order 495</strong>, (r, s) = (25, −5). Ids 2, 4 are abelian; id 1 ≅ C<sub>9</sub> × F<sub>55</sub> and id 3 ≅ C<sub>3</sub><sup>2</sup> × F<sub>55</sub>, F<sub>55</sub> = C<sub>11</sub> ⋊ C<sub>5</sub>. <em>Theorem 4.3</em> (ids 1, 3): the same scheme with the characters of degree 5 of F<sub>55</sub> gives (ψ × θ)(D) ∈ [−5, 0], not of the form −25 + 30t.</li>
+    <li><strong>Order 875</strong>, (r, s) = (15, −10), (7, −28) and (27, −8). Every group is C<sub>7</sub> × P with |P| = 125. <em>Theorem 5.1</em>: for P abelian (ids 1, 2, 5) the power rule splits D into two layers over C<sub>7</sub>, and the character values of the layers contradict their sizes (directly for (875,190,45,40), by Parseval's identity for the other two rows); for P extraspecial (ids 3, 4) the coset weights and the integrality of the linear characters leave only the third row, where an inversion over C<sub>7</sub> would need W<sub>0</sub>(v) − W<sub>c</sub>(v) = 7 for counts between 0 and 5.</li>
+  </ul>
+  <p><strong>Enumerations.</strong> Independently of the hand proofs, the class counts n<sub>C</sub> = |D ∩ C| of a partial difference set satisfy integer linear conditions from the power rule and the character values. Several programs, written separately by different agents, enumerate all integer solutions (“profiles”) exactly; the positive control in this model is the family Cay(G, G ∖ H) with |H| = p prime, an srg(v, v − p, v − 2p, v − p), whose class-count vectors must all be found. A verifier's program, in the record, finds 0 profiles for (375,176,94,72) on ids 1–6 and for (495,190,85,65) on ids 1–4, with all controls passing; on each of these groups at least one further program by a different agent also finds 0. On SmallGroup(375,7) the verifier's program also gives 0, but its controls time out, so that group rests on Proposition 2.4. For the three rows on 875 vertices the verifier's program finds 0 profiles on ids 1–4, with its controls (p = 5, 7) passing; id 5 is too large for it and rests on the hand proof.</p>
+</section>
+
+<section aria-labelledby="o351-h">
+  <div class="eyebrow">Order 351 · a row that was already realised</div>
+  <h2 id="o351-h">A reversible (351,126,45) difference set, and the classical graph</h2>
+  <p>Appendix C of Nelson and Swartz marks (351,126,45,45) on SmallGroup(351,12) ≅ 𝔽<sub>27</sub> ⋊ C<sub>13</sub> with “?”. A regular partial difference set with λ = μ is the same as a reversible difference set (D = D<sup>−1</sup>) omitting the identity.</p>
+  <p><strong>Theorem 6.1.</strong> Let V = 𝔽<sub>27</sub> = 𝔽<sub>3</sub>[t]/(t<sup>3</sup> − t − 1), where t has order 13, and G = V ⋊ ⟨t⟩ with (x,i)(y,j) = (x + t<sup>i</sup>y, i + j), i, j ∈ ℤ<sub>13</sub>; then G ≅ SmallGroup(351,12). Let L<sub>i</sub>(x) be the constant coefficient of t<sup>i</sup>x. Choose b ∈ ℤ<sub>13</sub>, a partition of ℤ<sub>13</sub> ∖ {b} into pairs {i<sub>s</sub>, i<sub>s</sub> + s}, s = 1, …, 6, and z<sub>1</sub>, …, z<sub>6</sub> ∈ 𝔽<sub>3</sub>, and put D<sub>0</sub> = {(x,0) : L<sub>b</sub>(x) ≠ 0}, D<sub>s</sub> = {(x,s) : L<sub>i<sub>s</sub></sub>(x) = z<sub>s</sub>} and D<sub>−s</sub> = D<sub>s</sub><sup>−1</sup>. Then the union D of these 13 sets is a reversible (351,126,45) difference set omitting the identity, so Cay(G,D) is an srg(351,126,45,45).</p>
+  <ul>
+    <li>The family has 13 · 133 · 3<sup>6</sup> = 1,260,441 distinct sets. The record contains the member with b = 3, (i<sub>1</sub>, …, i<sub>6</sub>) = (12, 9, 4, 2, 5, 8) and z = (0, 2, 2, 2, 2, 2), as coordinates and GAP words, and its graph in graph6 format; this fills the “?” cell of Appendix C.</li>
+    <li>The graph is not isomorphic to the classical srg(351,126,45,45), the orthogonality graph on the 351 points ⟨x⟩ of 𝔽<sub>3</sub><sup>7</sup> with Q(x) = 2 (its complement has the parameters of NO<sup>−</sup>(7,3)): the number of edges among the 45 common neighbours of an edge ranges from 348 to 378, taking six values, on our graph and is constant 270 on the classical one, and nauty gives automorphism groups of orders 351 and 9,170,703,360 = |SO(7,3)|. The family contains at least nine pairwise non-isomorphic graphs; whether they are new was not checked.</li>
+    <li><strong>Proposition 6.2.</strong> The automorphism group of the classical graph is PO(7,3) ≅ SO(7,3), and no group of automorphisms acts regularly on its vertices; so neither the classical srg(351,126,45,45) nor its complement is a Cayley graph, on any group. The proof was found in the blind audit of the note; the note does not know whether it was known before.</li>
+    <li><strong>Earlier work.</strong> Spence difference sets with these parameters exist on every group of order 351 with a normal elementary abelian subgroup of order 27, by A. A. Drisko's theorem on transversals (1998), see Corollary 2.2 of J. A. Davis, J. Polhill, K. Smith, E. Swartz and J. Webster (2025); in particular on SmallGroup(351,12). Their reversibility is not addressed there. Z. Jia studied (351,126,45) difference sets (2000) and gave conditions on the groups of difference sets without self-conjugacy (2002); reversibility is not considered in the paper of 2002 either. The sets of Theorem 6.1 have the hyperplane form of Theorem 2.1 of Davis et al.; what is new, as far as the note knows, is only the choice that makes them reversible.</li>
+    <li><strong>Brouwer's table.</strong> The row (351,126,45,45) was already realised (“+”), for instance by the classical graph, so no row changes.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="not-h">
+  <div class="eyebrow">Limits</div>
+  <h2 id="not-h">What the note does not settle</h2>
+  <ul>
+    <li><strong>The six rows stay open.</strong> Only Cayley graphs are excluded. A strongly regular graph with one of these parameter sets whose automorphism group contains no regular subgroup, for instance a vertex-transitive graph that is not a Cayley graph, or a graph with a small automorphism group, is not touched. The note is a restriction, not a nonexistence result, and nothing should be read into it about the existence of the graphs.</li>
+    <li><strong>The conference row (1125,562,280,281)</strong>, also “?”, has no Cayley graph either, but that is a case of our earlier <a href="cayley_conference.html">note on Cayley conference graphs</a> (Table 1 there); the note gives a direct argument and claims nothing new.</li>
+    <li><strong>Order 351.</strong> The row was realised before; the note has not checked whether its graphs are new, nor the literature on symmetric 2-(351,126,45) designs with a polarity without absolute points, and it does not know whether Proposition 6.2 was known before.</li>
+    <li><strong>Evidence below the full standard.</strong> Proposition 4.2 has had one blind audit, by an agent of the other model family, and no further re-derivation, so it is not “audited blind” in the full sense of the note; it agrees with two independent complete enumerations. Theorem 6.1 had a blind audit within one model family and a re-derivation by a Claude critic. Proposition 6.2 was checked, not blind. On SmallGroup(375,7) and on id 5 of order 875 no enumeration with passing controls backs the hand proof.</li>
+  </ul>
+  <p>Further open points are listed on <a href="open.html#cayrows">Open leads</a>.</p>
+</section>
+
+<section aria-labelledby="cr-h">
+  <div class="eyebrow">Credit</div>
+  <h2 id="cr-h">What is ours and what is not</h2>
+  <ul>
+    <li><strong>S. R. Nelson and E. Swartz</strong>, <em>Character theoretic techniques for nonabelian partial difference sets</em>, <a href="https://arxiv.org/abs/2507.23039">arXiv:2507.23039</a>: the character-theoretic tests (Lemma 2.1 of the note is their Lemmas 3.2 and 3.4), the tables of Appendix C that guided the choice of cells, and, as the note reads Appendix C, the exclusion of the groups of orders 343, 375 and 495 that it does not list.</li>
+    <li><strong>K. Kumar</strong>, repository GSI-R-0021 <a href="https://github.com/Generalised-Superintelligence/Partial-Difference-Sets">Partial-Difference-Sets</a> (Generalised Superintelligence, 7 December 2026): partial difference sets for the “?” cells (273,102,41,36) on SmallGroup(273,3) and (273,4), (505,120,39,25) on SmallGroup(505,1) and (755,174,53,36) on SmallGroup(755,1) of Nelson and Swartz. A later search of ours found sets with the same base blocks; these cells are Kumar's.</li>
+    <li><strong>A. A. Drisko</strong> (1998) and <strong>J. A. Davis, J. Polhill, K. Smith, E. Swartz and J. Webster</strong> (2025): the existence of Spence (351,126,45) difference sets on SmallGroup(351,12), and the hyperplane form that the sets of Theorem 6.1 take; <strong>E. Spence</strong> (1977): the family of difference sets; <strong>Z. Jia</strong> (2000, 2002): (351,126,45) difference sets and conditions on their groups.</li>
+    <li><strong>S. L. Ma</strong> (1994): the standard duality for abelian partial difference sets behind Proposition 2.4.</li>
+    <li><strong>latenights054</strong>, <em>Rank-six proper Jordan schemes on p<sup>3</sup> points from half-sets of 𝔽<sub>p</sub><sup>*</sup></em>, <a href="https://doi.org/10.5281/zenodo.25431007">doi:10.5281/zenodo.25431007</a>: the note came to the cell (343,162,81,72) while reading this deposit, whose S-ring on the Heisenberg group of order p<sup>3</sup> also suggested the positive control srg(343,54,5,9).</li>
+    <li><strong>Ours</strong>, found and checked with the AI agents named in the use of AI below: the profile lemma and the proofs of Theorems 3.1, 4.1, 4.3 and 5.1 and of Proposition 4.2; the reductions and the three implementations for SmallGroup(343,3) with the positive control; the enumerations; the reversible family of Theorem 6.1 and Proposition 6.2. The note claims nothing new for the abelian groups (a standard argument) or for the conference row on 1125 vertices.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Literature</div>
+  <h2 id="rel-h">Related papers</h2>
+  <ul>
+    <li>S. R. Nelson and E. Swartz, Character theoretic techniques for nonabelian partial difference sets, <a href="https://arxiv.org/abs/2507.23039">arXiv:2507.23039</a> (v3, 2026).</li>
+    <li>K. Kumar (Generalised Superintelligence), GSI-R-0021, repository <a href="https://github.com/Generalised-Superintelligence/Partial-Difference-Sets">Partial-Difference-Sets</a>, 7 December 2026.</li>
+    <li>J. A. Davis, J. Polhill, K. Smith, E. Swartz and J. Webster, New Spence difference sets, <em>Des. Codes Cryptogr.</em> 93 (2025), 879–888, <a href="https://doi.org/10.1007/s10623-024-01446-2">doi:10.1007/s10623-024-01446-2</a>.</li>
+    <li>A. A. Drisko, Transversals in row-Latin rectangles, <em>J. Combin. Theory Ser. A</em> 84 (1998), 181–195, <a href="https://doi.org/10.1006/jcta.1998.2894">doi:10.1006/jcta.1998.2894</a>.</li>
+    <li>Z. Jia, On (351,126,45)-difference sets, <em>Ars Combin.</em> 57 (2000), 293–300.</li>
+    <li>Z. Jia, New necessary conditions for the existence of difference sets without self-conjugacy, <em>J. Combin. Theory Ser. A</em> 98 (2002), 312–327, <a href="https://doi.org/10.1006/jcta.2001.3239">doi:10.1006/jcta.2001.3239</a>.</li>
+    <li>E. Spence, A family of difference sets, <em>J. Combin. Theory Ser. A</em> 22 (1977), 103–106, <a href="https://doi.org/10.1016/0097-3165(77)90068-1">doi:10.1016/0097-3165(77)90068-1</a>.</li>
+    <li>S. L. Ma, A survey of partial difference sets, <em>Des. Codes Cryptogr.</em> 4 (1994), 221–261, <a href="https://doi.org/10.1007/BF01388454">doi:10.1007/BF01388454</a>.</li>
+    <li>A. Kovaľ, Cayley conference graphs of nonsquare order have prime-power order, <a href="https://doi.org/10.5281/zenodo.24658580">doi:10.5281/zenodo.24658580</a> (<a href="cayley_conference.html">on this site</a>).</li>
+  </ul>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Hand proofs.</strong> Theorems 3.1, 4.1, 4.3 and 5.1 were audited blind (statement and proof only) by agents of the other model family and re-derived separately; Theorem 3.1 was checked three more times. Proposition 4.2 had one blind audit across model families. The arithmetic of the hand proofs is re-checked exactly by a program in the record.</li>
+    <li><strong>SmallGroup(343,3).</strong> A complete computation by two implementations and an independent re-implementation, with the unseeded positive control of 57,281 connection sets of srg(343,54,5,9) found by all three, and the further checks listed above. A re-run of the suites P and Q from the record layout on 23 December 2026 took 10.5 minutes and reproduced the stored counts and checks exactly (except timings).</li>
+    <li><strong>Orders 375, 495, 875.</strong> Complete profile enumerations with positive controls agree with the hand proofs: on every group of orders 375 and 495 except SmallGroup(375,7) by at least two programs written by different agents, and on ids 1–4 of order 875 by the verifier's program (no enumeration with passing controls on SmallGroup(375,7) and on id 5 of order 875).</li>
+    <li><strong>Order 351.</strong> The deposited set was checked by three separate programs and once more in an own coordinate model (all 126<sup>2</sup> products; the group identified with GAP); 40 random members of the family were checked in full; the theorem, the set and the graph6 file were checked in a blind audit with its own GAP and Python code.</li>
+    <li><strong>The deposited files.</strong> On 23 December 2026, from the files of the record and a fresh unpacking of <span class="mono">code.zip</span>, the program below printed OK, <a href="data/verify_srg.py">verify_srg.py</a> printed 1/1 OK on the graph6 file, <span class="mono">arith_check.py</span> ended with ALL PASS, and the profile enumerations and <span class="mono">check351.py</span> reproduced the expected outputs of the record (up to timings).</li>
+  </ul>
+  <p class="muted">Use of AI, as stated in the note: the work was done with substantial help from AI agents, Claude Opus 5.5 (Anthropic) and GPT-6.3 Astra (OpenAI) in OpenAI Codex and in JetBrains Junie; they are not authors, and the author directed the work and is responsible for the content. The profile lemma and the balance step (R4) were derived by Claude Opus 5.5; the profile lemma was audited blind by GPT-6.3 Astra in Junie, which in the same audit found the proof of Theorem 3.1 without running software; that proof was re-derived by two separate Claude checks, audited blind by Claude Opus 5.5 with its own code for the finite case analyses, and re-derived once more by a Claude verifier. The suites P and Q for SmallGroup(343,3), the band reduction and the gates were written by GPT-6.3 Astra in Codex; the re-implementation A and the audit of the reductions (R1)–(R8) were done blind by Claude Opus 5.5, and the checks of A's floating-point stage by a Claude verifier. Theorems 4.1, 4.3, 5.1 and 6.1 and the searches that found the set of Theorem 6.1 come from a sweep of Cayley cells by GPT-6.3 Astra in Codex; the hand proofs of Theorems 4.1, 4.3 and 5.1 were audited blind by a Claude agent with its own enumerator, a second agent re-implemented the profile test, and a Claude verifier re-derived the proofs and ran the enumerator in the record. Proposition 4.2, the exact arithmetic re-checks and the text were prepared by Claude Opus 5.5; Proposition 4.2 and Theorem 6.1 then had a blind audit by GPT-6.3 Astra in JetBrains Junie, from the note and the two data files only. The proof of Proposition 6.2 comes from that audit and was checked, not blind, by Claude Opus 5.5. The note has not been peer-reviewed.</p>
+</section>
+
+<section aria-labelledby="chk-h">
+  <div class="eyebrow">Check it yourself</div>
+  <h2 id="chk-h">The (351,126,45) connection set in two seconds</h2>
+  <p>Download <span class="mono">srg351_on_SmallGroup351_12.txt</span>, <span class="mono">srg351_on_SmallGroup351_12.g6</span> and <span class="mono">SHA256SUMS</span> from the record <a href="https://zenodo.org/records/25577077">zenodo.org/records/25577077</a>, and save this program as <span class="mono">check_d351.py</span> (Python 3, standard library only). It reads the 126 coordinates (a,b,c,j) of the data file, builds 𝔽<sub>27</sub> ⋊ C<sub>13</sub> as in Theorem 6.1, and checks that D omits the identity, that D = D<sup>−1</sup>, and that every element other than the identity is a product d<sub>1</sub>d<sub>2</sub> of two elements of D in exactly 45 ways, that is, D<sup>2</sup> = 126e + 45(G − e), so that Cay(G,D) is an srg(351,126,45,45):</p>
+  <div class="formula"># check_d351.py FILE: the set D of FILE (column 2, coordinates (a,b,c,j)) is a reversible (351,126,45) difference
+# set in G = F27 : C13 omitting the identity, i.e. D^2 = 126e + 45(G - e), so Cay(G,D) is an srg(351,126,45,45).
+# F27 = F3[t]/(t^3 - t - 1); (a,b,c,j) is (a + b t + c t^2, j); (x,i)(y,j) = (x + t^i y, i + j mod 13).
+import sys, re
+def tmul(x):                         # multiply a + b t + c t^2 by t, using t^3 = t + 1
+    a, b, c = x
+    return (c % 3, (a + c) % 3, b % 3)
+def mul(g, h):
+    (x, i), (y, j) = g, h
+    for _ in range(i):
+        y = tmul(y)
+    return (tuple((p + q) % 3 for p, q in zip(x, y)), (i + j) % 13)
+D = []
+for line in open(sys.argv[1]):
+    m = re.search(r'\((\d),(\d),(\d),(\d+)\)', line)
+    if m and not line.startswith('#'):
+        a, b, c, j = map(int, m.groups())
+        D.append(((a, b, c), j))
+e = ((0, 0, 0), 0)
+G = [((a, b, c), j) for a in range(3) for b in range(3) for c in range(3) for j in range(13)]
+S = set(D)
+cnt = {g: 0 for g in G}
+for d1 in D:
+    for d2 in D:
+        cnt[mul(d1, d2)] += 1
+inv_closed = all(any(mul(d, f) == e for f in D) for d in D)
+ok = (len(D) == len(S) == 126 and e not in S and inv_closed
+      and cnt[e] == 126 and all(cnt[g] == 45 for g in G if g != e))
+print('|D| =', len(S), ' e in D:', e in S, ' D = D^-1:', inv_closed,
+      ' D^2 = 126e + 45(G - e):', cnt[e] == 126 and all(cnt[g] == 45 for g in G if g != e))
+print('OK: Cay(G,D) is an srg(351,126,45,45)' if ok else 'FAIL')</div>
+  <p>Then, in the same folder, with a copy of this site's <a href="data/verify_srg.py">verify_srg.py</a>:</p>
+  <div class="formula">sha256sum -c --ignore-missing SHA256SUMS
+python3 check_d351.py srg351_on_SmallGroup351_12.txt
+python3 verify_srg.py srg351_on_SmallGroup351_12.g6 351 126 45 45</div>
+  <p class="muted">Expected: OK for the two downloaded files from <span class="mono">sha256sum</span> (the option skips the files of the record not downloaded); then <span class="mono">|D| = 126  e in D: False  D = D^-1: True  D^2 = 126e + 45(G - e): True</span> and <span class="mono">OK: Cay(G,D) is an srg(351,126,45,45)</span>; then <span class="mono">srg351_on_SmallGroup351_12.g6: 1/1 OK</span>. A second or two in all. Changing one coordinate of the data file makes the first program print FAIL. Not checked by these commands: that the coordinate model is SmallGroup(351,12) (the note identifies it with GAP; <span class="mono">order_351/id351.g</span> in <span class="mono">code.zip</span>), that the graph6 file is the Cayley graph of this set (checked in the blind audit of the note), and that the graph is not the classical one.</p>
+  <p><strong>Everything else is in <span class="mono">code.zip</span></strong>, whose <span class="mono">README.md</span> gives the build and run commands and the expected outputs of every program: the suites P and Q for SmallGroup(343,3) (<span class="mono">343_gplus_primary/run_all.sh</span>, about 20 minutes, C++20 and Python), the re-implementation A (<span class="mono">343_gplus_independent/run_all.sh</span>, about 50 minutes, C), the case analyses for SmallGroup(343,4) (<span class="mono">343_gminus_checks/gminus_checks.py</span>, seconds), the profile enumerations and the exact arithmetic for orders 375, 495 and 875 (<span class="mono">orders_375_495_875/</span>, about a minute, Python with numpy), and the checks for order 351 (<span class="mono">order_351/</span>, GAP and nauty optional). See also <a href="verify.html#vcayrows">Verify it yourself</a>.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files of the record</h2>
+  <p>All in the Zenodo record <a href="https://doi.org/10.5281/zenodo.25577077">doi:10.5281/zenodo.25577077</a> (<a href="https://zenodo.org/records/25577077">zenodo.org/records/25577077</a>), as single files; the data are not copied to this site. The SHA-256 prefixes are those of <span class="mono">SHA256SUMS</span>.</p>
+  <div class="tbl-wrap"><table class="files">
+    <thead><tr><th>file</th><th>content</th><th>SHA-256 (prefix)</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">cayley_open_rows.pdf</td><td>the note, 12 pages</td><td class="num">aa3d3ac4009ae7ab</td></tr>
+      <tr><td class="mono">cayley_open_rows.tex</td><td>its LaTeX source</td><td class="num">cc61c1a5deb19316</td></tr>
+      <tr><td class="mono">code.zip</td><td>the programs (C/C++, Python, GAP), about 230 KB, with a <span class="mono">README.md</span> giving build and run commands and the expected outputs: the suites P and Q and the re-implementation A for SmallGroup(343,3), the checks of the case analyses for SmallGroup(343,4), the profile enumerator for orders 375, 495 and 875 with the exported character data, an exact re-check of the arithmetic of the hand proofs, the checks for order 351, and the group-structure facts</td><td class="num">66a2d2eccb2ca1b6</td></tr>
+      <tr><td class="mono">srg351_on_SmallGroup351_12.txt</td><td>the 126 elements of the connection set of Theorem 6.1: index in GAP's <span class="mono">AsSSortedList(SmallGroup(351,12))</span> (from 0), coordinates (a,b,c,j), GAP word</td><td class="num">0773ebb3ad044a5c</td></tr>
+      <tr><td class="mono">srg351_on_SmallGroup351_12.g6</td><td>its graph srg(351,126,45,45) in graph6 format; vertices in GAP order, x ∼ y when x<sup>−1</sup>y ∈ D (the relabelling x ↦ x<sup>−1</sup> gives Cay(G,D) in the convention yx<sup>−1</sup> ∈ D)</td><td class="num">514abf5483b52b1f</td></tr>
+      <tr><td class="mono">SHA256SUMS</td><td>SHA-256 of the five files above</td><td>–</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ, <em>No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices</em>, preprint, version 1.0, Zenodo, 23 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25577077">doi:10.5281/zenodo.25577077</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25577076">doi:10.5281/zenodo.25577076</a>).</p>
+  <div class="formula">@misc{koval2026cayleyopenrows,
+  author    = {Kova{\v{l}}, Anton},
+  title     = {No {C}ayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25577077},
+  url       = {https://doi.org/10.5281/zenodo.25577077}
+}</div>
+  <p>Table of parameter sets: A. E. Brouwer, <a href="https://aeb.win.tue.nl/graphs/srg/">Parameters of strongly regular graphs</a>.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Record: <a href="https://doi.org/10.5281/zenodo.25577077">doi:10.5281/zenodo.25577077</a> · Nelson and Swartz: <a href="https://arxiv.org/abs/2507.23039">arXiv:2507.23039</a> · Table: <a href="https://aeb.win.tue.nl/graphs/srg/">A. E. Brouwer</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 23 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>
