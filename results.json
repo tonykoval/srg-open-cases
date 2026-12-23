@@ -45,6 +45,37 @@
  },
  "results": [
   {
+   "id": "designs49",
+   "title": "Two symmetric designs of order 49",
+   "type": "corollary",
+   "kind": "symmetric designs from our strongly regular graphs on 280 and 261 vertices, no row of the table",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "symmetric 2-(280,63,14) designs, at least 18, from srg(280,63,14,14) with N = A; symmetric 2-(261,65,16) designs, at least 8, from srg(261,64,14,16) with N = A + I",
+   "date": "2026-12-23",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25565799",
+   "concept_doi": "10.5281/zenodo.25565798",
+   "method_tag": "designs-from-srg-polarities",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "standalone-checker",
+    "blind-audit"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a row of Brouwer’s table: symmetric designs; the rows (280,63,14,14) and (261,64,14,16) were realised in October 2026 by the graphs the designs come from (“+” since 12 Oct 2026), so no row changes; the row (280,62,12,14), which a polarity with all points absolute would give, stays “?”"
+   },
+   "page": "designs49.html",
+   "credit": "The correspondence between strongly regular graphs with λ = μ or μ = λ + 2 and symmetric designs with a polarity is classical (see Brouwer and Van Maldeghem); Remark 4.1 of the author’s two-orbit paper (version 1.0, 12 October 2026) already noted the 2-(280,63,14) design. M. Gashi studied putative designs of order 49 (2018–2024) and wrote in 2019 that the existence of a 2-(280,63,14) design was still in doubt. The point-primitive case is probably already covered by Braić, Golemac, Mandić and Vučičić (2011). The absence of abelian difference sets is recorded in D. M. Gordon’s La Jolla Difference Sets Repository. The note was prepared with substantial assistance from AI systems: Claude (Anthropic) sessions computed the lifted graphs, the designs, their automorphism groups and polarities and the point-primitive case, re-checked by Claude Fable sessions with their own code; the statements and the data were checked by a blind computational audit by GPT-6.3 Astra in JetBrains Junie. The author is responsible for all content.",
+   "summary": "For λ = μ the adjacency matrix of a strongly regular graph is the incidence matrix of a symmetric design, and for μ = λ + 2 the matrix A + I is (classical). So the author’s srg(280,63,14,14) and srg(261,64,14,16) of October 2026 give symmetric 2-(280,63,14) and 2-(261,65,16) designs; in 2019 M. Gashi wrote that the existence of a 2-(280,63,14) design was “still in doubt as far as we know”, and no earlier 2-(261,65,16) design was found. The graphs in the public data of the two-orbit paper give at least 18 and 8 pairwise non-isomorphic designs, with automorphism groups of orders 588 to 21168 (only the primes 2, 3 and 7, so none admits Gashi’s Frobenius group of order 93), point orbits, 7-ranks and polarities; four further srg(280,63,14,14) from polarities (|Aut| 108, 84, 84, 84) are first published in the record. No symmetric design with either parameter set has a point-primitive automorphism group (probably already covered by Braić, Golemac, Mandić and Vučičić, 2011). Of the 15 parameter sets of order 49, eight have no known design."
+  },
+  {
    "id": "books_ramsey",
    "title": "Book and K₂,ₙ Ramsey numbers from conference graphs",
    "type": "corollary",

@@ -75,6 +75,18 @@ automorphisms, joint work and the open questions our papers state:
   extending the range n <= 58 of D'Ambrosio and Vergeres; through the theorem of Dai and Lin, R(B_33,B_33) = 133 and
   R(B_833,B_833) = 3333; for each open conference order, the smallest 145, it is open whether the bound 4n+2 is
   attained. The theorems are those of the cited authors; not a new graph.
+- **Symmetric designs, a corollary note, no row of the table**: two symmetric designs of order 49: A. Kovaľ,
+  published 23 December 2026 (doi:10.5281/zenodo.25565799; page `designs49.html`). An srg(v,k,lambda,lambda) is a
+  symmetric 2-(v,k,lambda) design with a polarity without absolute points, and for an srg(v,k-1,lambda-2,lambda) the
+  matrix A + I is one with a polarity whose points are all absolute (classical); so our srg(280,63,14,14) and
+  srg(261,64,14,16) of October 2026 give symmetric 2-(280,63,14) and 2-(261,65,16) designs. M. Gashi wrote in 2019
+  (AIMS Math. 4, p. 1259) that the existence of a 2-(280,63,14) design was "still in doubt as far as we know"; no
+  earlier 2-(261,65,16) design was found. At least 18 and 8 pairwise non-isomorphic designs, |Aut| from 588 to 21168
+  (primes 2, 3, 7 only, so none admits Gashi's Frobenius group of order 93); four further srg(280,63,14,14) from
+  polarities (|Aut| 108, 84, 84, 84), first published in the record; no point-primitive automorphism group (probably
+  already covered by Braić, Golemac, Mandić and Vučičić, 2011); eight parameter sets of order 49 with no known
+  design. Blind computational audit by JetBrains Junie with GPT-6.3 Astra. The rows were realised in October 2026;
+  no row changes.
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -158,6 +170,7 @@ beyond them.
 | `dsrg85.html` | the directed strongly regular graph (85,18,6,3,4): construction table, properties, how it was found and verified, status in the Brouwer–Hobart DSRG table, files, citation |
 | `cover_pijoin.html` | the covering version of the π-join: theorem, the infinite family from DSRG(85,18,6,3,4), census of other seeds, literature compared, verification, citation |
 | `books_ramsey.html` | the note on book and K_{2,n} Ramsey numbers from conference graphs: the criteria, the table of values with the constructors of the graphs, K_{2,n-1} versus K_{2,n}, the two values through Dai and Lin, the open conference orders, credit, verification, citation |
+| `designs49.html` | the note on two symmetric designs of order 49: the correspondence with strongly regular graphs, the 18 + 8 designs with their automorphism groups, polarities and certificate, the four further srg(280,63,14,14), the point-primitive case, the fifteen parameter sets of order 49, credit, related papers, verification with a short program, files, citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
@@ -277,6 +290,7 @@ sets of the full archive that are not copied here.
 | A directed strongly regular graph with parameters (85,18,6,3,4) | [10.5281/zenodo.25489524](https://doi.org/10.5281/zenodo.25489524) |
 | A covering version of the π-join and infinite families of directed strongly regular graphs | [10.5281/zenodo.25501897](https://doi.org/10.5281/zenodo.25501897) |
 | Book and K_{2,n} Ramsey numbers from conference graphs | [10.5281/zenodo.25546630](https://doi.org/10.5281/zenodo.25546630) |
+| Two symmetric designs of order 49 | [10.5281/zenodo.25565799](https://doi.org/10.5281/zenodo.25565799) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

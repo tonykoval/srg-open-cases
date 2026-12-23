@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two symmetric designs of order 49</title>
+<meta name="description" content="A. Kovaľ (Zenodo, 23 December 2026, CC BY 4.0): our strongly regular graphs srg(280,63,14,14) and srg(261,64,14,16) of October 2026 give symmetric 2-(280,63,14) and 2-(261,65,16) designs; in 2019 M. Gashi wrote that the existence of a 2-(280,63,14) design was still in doubt. At least 18 and 8 pairwise non-isomorphic designs with their automorphism groups and polarities, four further srg(280,63,14,14) from polarities, no point-primitive automorphism group, and the parameter sets of order 49 with no known design.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="gq.html">Generalized quadrangles</a><div class="gh">Corollaries</div><a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a><a href="designs49.html" aria-current="page">Symmetric designs of order 49<small>2-(280,63,14) and 2-(261,65,16); no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-two Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Symmetric designs · a corollary note · not a row of Brouwer's table</div>
+<h1>Two symmetric designs of order 49</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A note of Anton Kovaľ, version 1.0, Zenodo, 23 December 2026, points out that the strongly regular graphs srg(280,63,14,14) and srg(261,64,14,16) that we constructed in October 2026 (<a href="graphs.html#three-h">third paper on new graphs</a>) give symmetric 2-(280,63,14) and 2-(261,65,16) designs, and studies these designs. For λ = μ the adjacency matrix A of a strongly regular graph is the incidence matrix of a symmetric design, and for μ = λ + 2 the matrix A + I is; this correspondence is classical. Of the 15 admissible parameter sets of symmetric designs of order k − λ = 49 with 2k ≤ v, designs were known for five before 2026, as far as the note knows. Of (280,63,14), M. Gashi wrote in 2019 that its existence was “still in doubt as far as we know”; for (261,65,16) the note found no construction predating our graphs. The graphs in the public data of the third paper give at least 18 and at least 8 pairwise non-isomorphic designs. The two rows of Brouwer's table were realised in October 2026, so no row changes, and this site's <a href="map.html">map</a> is unchanged.</p>
+  <div class="chips">
+    <span class="chip">symmetric 2-(280,63,14) and 2-(261,65,16) designs exist</span>
+    <span class="chip">at least 18 + 8 pairwise non-isomorphic designs</span>
+    <span class="chip">four further srg(280,63,14,14), first published in the record</span>
+    <span class="chip">a corollary of our graphs of October 2026</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25565799">doi:10.5281/zenodo.25565799</a>
+    <span class="chip">preprint, version 1.0 · CC BY 4.0</span>
+    <span class="chip">AI-assisted; blind audit; not peer-reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-cor" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">symmetric 2-(280,63,14) designs, at least 18, from srg(280,63,14,14) with N = A; symmetric 2-(261,65,16) designs, at least 8, from srg(261,64,14,16) with N = A + I</dd></div>
+<div><dt>Result</dt><dd>Corollary · symmetric designs from our strongly regular graphs on 280 and 261 vertices, no row of the table</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>23 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25565799">10.5281/zenodo.25565799</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>not a row of Brouwer’s table: symmetric designs; the rows (280,63,14,14) and (261,64,14,16) were realised in October 2026 by the graphs the designs come from (“+” since 12 Oct 2026), so no row changes; the row (280,62,12,14), which a polarity with all points absolute would give, stays “?”</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">parts by hand</span><span class="chip">computer-assisted</span><span class="chip">standalone checker</span><span class="chip">blind audit</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25565799">Paper and data</a><a href="papers.html#designs-h">Cite</a><a href="verify.html#vdesigns49">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">The result</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Designs</dt><dd>A symmetric 2-(v,k,λ) design has v points and v blocks of size k, any two points lying in exactly λ blocks; its order is n = k − λ. For its v × v incidence matrix N this says N N<sup>⊤</sup> = nI + λJ, with every row sum k. A <em>polarity</em> is an incidence-preserving involution that exchanges points and blocks; a point is <em>absolute</em> if it lies on its image.</dd></div><div><dt>Graphs</dt><dd>Lemma 2.1 of the note, well known (see A. E. Brouwer and H. Van Maldeghem, <em>Strongly Regular Graphs</em>, 2022), with the computation included: A is the adjacency matrix of an srg(v,k,λ,λ) if and only if N = A is the incidence matrix of a symmetric 2-(v,k,λ) design, with a polarity without absolute points; and A is the adjacency matrix of an srg(v,k−1,λ−2,λ) if and only if N = A + I is one, with a polarity for which every point is absolute. Two such polarities give isomorphic graphs if and only if they are conjugate in the automorphism group of the design. So srg(280,63,14,14) gives 2-(280,63,14), and srg(261,64,14,16) gives 2-(261,65,16).</dd></div><div><dt>Theorem</dt><dd>(1) There are at least 18 pairwise non-isomorphic symmetric 2-(280,63,14) designs; each has a polarity without absolute points. (2) There are at least 8 pairwise non-isomorphic symmetric 2-(261,65,16) designs; each has a polarity for which every point is absolute. (3) No symmetric 2-(280,63,14) or 2-(261,65,16) design has an automorphism group that is primitive on points. The complementary designs 2-(280,217,168) and 2-(261,196,147) are covered as well.</dd></div><div><dt>Source</dt><dd>Parts (1) and (2) rest on the four graphs of version 1.0 of the <a href="graphs.html#three-h">third paper</a>, two in each row, and on the further graphs of its version 1.1, obtained from them by lifting quotients; each of the 18 + 8 designs is given by a graph in the data archive of version 1.1. The two graphs of version 1.0 in each row yield isomorphic designs. No classification is claimed: these are the designs carried by the graphs we hold, and a design without a polarity of the two kinds is not reached by this route at all.</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="new-h">
+  <div class="eyebrow">New</div>
+  <h2 id="new-h">What the note adds</h2>
+  <ul>
+    <li><strong>A 2-(280,63,14) design exists.</strong> M. Gashi studied a putative 2-(280,63,14) design with a Frobenius group of order 93 and wrote in 2019 that its existence was “still in doubt as far as we know” (AIMS Mathematics 4 (2019), p. 1259; the same sentence is in the introduction of his 2020 paper, p. 609). Our srg(280,63,14,14) of October 2026 settles this. Remark 4.1 of the third paper had already noted the design, without connecting it with the literature; the note makes the connection and studies the designs.</li>
+    <li><strong>A 2-(261,65,16) design exists.</strong> The note found no construction of a 2-(261,65,16) design predating our srg(261,64,14,16).</li>
+    <li><strong>At least 18 + 8 designs</strong>, pairwise non-isomorphic, with their automorphism groups, point orbits, 7-ranks and polarities (table below). The automorphism groups have orders from 588 to 21,168, and only the primes 2, 3 and 7 divide them. So none of these designs admits Gashi's Frobenius group of order 93, and they do not resolve the indexing question for the thirteen orbit structures of his 2019 paper. None of the 26 automorphism groups is transitive on points.</li>
+    <li><strong>Four further srg(280,63,14,14).</strong> The polarities without absolute points of these designs give four graphs that are not in the third paper, with automorphism groups of orders 108, 84, 84 and 84, found on 20 October 2026 and first published in the record of the note (lines 18, 20, 22 and 24 of <span class="mono">graphs_280.g6</span>). With them, the graphs we hold on this row fall into 24 isomorphism classes (version 1.1 of the third paper lists 20); on 261 vertices there are 9. The four give no further design. The number of conjugacy classes of polarities of the right kind equals the number of graph classes that give each design, so the graphs we hold are exactly the strongly regular graphs that the two constructions give from the designs we hold.</li>
+    <li><strong>No other graphs from these designs.</strong> No 2-(280,63,14) design in the table has a polarity with 280 absolute points, which would give an srg(280,62,12,14), a row still marked “?”. A 2-(261,65,16) design cannot have a polarity without absolute points, since srg(261,65,16,16) fails the integrality condition.</li>
+    <li><strong>No point-primitive design</strong> with either parameter set (Proposition 4.1; probably not new, see below).</li>
+    <li><strong>Order 49 in full</strong>: the fifteen parameter sets, with the eight for which the note knows of no design and the strongly regular graphs whose existence would settle seven of them (below).</li>
+  </ul>
+</section>
+
+<section aria-labelledby="des-h">
+  <div class="eyebrow">The designs</div>
+  <h2 id="des-h">Automorphism groups, orbits, 7-ranks and polarities</h2>
+  <p>The designs 𝒟<sub>1</sub>, …, 𝒟<sub>18</sub> are the 2-(280,63,14) designs and ℰ<sub>1</sub>, …, ℰ<sub>8</sub> the 2-(261,65,16) designs. Group orders from three canonical-labelling programs, structure and orbits from GAP. In the last column a polarity class is written (number of absolute points) × (class size); the classes with 0 absolute points are the srg(280,63,14,14), those with 261 absolute points the srg(261,64,14,16).</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>designs</th><th>|Aut|</th><th>Aut (GAP)</th><th>point orbits</th><th>rank of N over 𝔽₇</th><th>polarity classes</th></tr></thead>
+    <tbody>
+      <tr><td>𝒟<sub>1</sub></td><td class="num">21,168</td><td class="mono">C₇:(C₂ × (PSL(2,8):C₃))</td><td class="num">28, 252</td><td class="num">88</td><td class="num">0 × 1, 0 × 7, 56 × 63, 56 × 441</td></tr>
+      <tr><td>𝒟<sub>2</sub></td><td class="num">2,352</td><td class="mono">((C₂³:C₇) × D₁₄):C₃</td><td class="num">28, 56, 196</td><td class="num">102</td><td class="num">0 × 1, 0 × 7, 56 × 7, 56 × 49</td></tr>
+      <tr><td>𝒟<sub>3</sub>–𝒟<sub>8</sub></td><td class="num">1,176</td><td class="mono">C₂³:((C₇ × C₇):C₃)</td><td class="num">28, 56, 196</td><td class="num">102</td><td class="num">0 × 1, 56 × 7</td></tr>
+      <tr><td>𝒟<sub>9</sub>–𝒟<sub>14</sub></td><td class="num">1,176</td><td class="mono">C₂³:((C₇ × C₇):C₃)</td><td class="num">28, 56, 196</td><td class="num">116</td><td class="num">0 × 1, 56 × 7</td></tr>
+      <tr><td>𝒟<sub>15</sub></td><td class="num">756</td><td class="mono">C₇:(C₂ × (C₉:C₆))</td><td class="num">1, 27, 63, 189</td><td class="num">106</td><td class="num">0 × 1, 0 × 7, 56 × 9, 56 × 63</td></tr>
+      <tr><td>𝒟<sub>16</sub>–𝒟<sub>18</sub></td><td class="num">588</td><td class="mono">(C₇ × C₇):(C₆ × C₂)</td><td class="num">7, 7, 21, 98, 147</td><td class="num">98</td><td class="num">0 × 1, 0 × 7, 56 × 7, 56 × 49</td></tr>
+      <tr><td>ℰ<sub>1</sub></td><td class="num">21,168</td><td class="mono">C₇:(C₂ × (PSL(2,8):C₃))</td><td class="num">9, 252</td><td class="num">87</td><td class="num">93 × 63, 93 × 441, 261 × 1, 261 × 7</td></tr>
+      <tr><td>ℰ<sub>2</sub>–ℰ<sub>7</sub></td><td class="num">1,176</td><td class="mono">C₂³:((C₇ × C₇):C₃)</td><td class="num">1, 8, 56, 196</td><td class="num">101</td><td class="num">93 × 7, 261 × 1</td></tr>
+      <tr><td>ℰ<sub>8</sub></td><td class="num">588</td><td class="mono">(C₇ × C₇):(C₆ × C₂)</td><td class="num">2, 7, 7, 98, 147</td><td class="num">99</td><td class="num">93 × 49, 177 × 7, 177 × 7, 261 × 1</td></tr>
+    </tbody>
+  </table></div>
+  <p>𝒟<sub>1</sub> comes from both graphs <a href="data/G280a.g6">G280a</a> and <a href="data/G280b.g6">G280b</a> of the third paper, and ℰ<sub>1</sub> from both <a href="data/G261a.g6">G261a</a> and <a href="data/G261b.g6">G261b</a> (explicit isomorphisms checked). The two graphs of a row are not isomorphic, so they come from two non-conjugate polarities of one design; |Aut 𝒟<sub>1</sub>| = 21,168 = |Aut G280b|, so Aut 𝒟<sub>1</sub> is the group of G280b described in the third paper, and likewise Aut ℰ<sub>1</sub> = Aut G261b. The rank over 𝔽₇ alone does not separate the designs; the certificate of Remark 3.2 of the note does. For a point x let z(x) be the number of unordered pairs of other points that lie in no common block with x; the two smallest distinct values z<sub>1</sub> &lt; z<sub>2</sub> of z are an isomorphism invariant, and they differ for any two of the 18, and for any two of the 8 designs:</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>i</th><th>z<sub>1</sub>, z<sub>2</sub> of 𝒟<sub>i</sub></th><th>i</th><th>z<sub>1</sub>, z<sub>2</sub> of 𝒟<sub>i</sub></th><th>j</th><th>z<sub>1</sub>, z<sub>2</sub> of ℰ<sub>j</sub></th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td class="num">1161, 1260</td><td class="num">10</td><td class="num">567, 579</td><td class="num">1</td><td class="num">588, 882</td></tr>
+      <tr><td class="num">2</td><td class="num">573, 903</td><td class="num">11</td><td class="num">462, 486</td><td class="num">2</td><td class="num">129, 147</td></tr>
+      <tr><td class="num">3</td><td class="num">546, 603</td><td class="num">12</td><td class="num">525, 624</td><td class="num">3</td><td class="num">0, 120</td></tr>
+      <tr><td class="num">4</td><td class="num">483, 504</td><td class="num">13</td><td class="num">441, 450</td><td class="num">4</td><td class="num">0, 102</td></tr>
+      <tr><td class="num">5</td><td class="num">609, 618</td><td class="num">14</td><td class="num">357, 390</td><td class="num">5</td><td class="num">84, 99</td></tr>
+      <tr><td class="num">6</td><td class="num">315, 405</td><td class="num">15</td><td class="num">727, 1059</td><td class="num">6</td><td class="num">0, 84</td></tr>
+      <tr><td class="num">7</td><td class="num">411, 462</td><td class="num">16</td><td class="num">720, 1062</td><td class="num">7</td><td class="num">126, 165</td></tr>
+      <tr><td class="num">8</td><td class="num">483, 555</td><td class="num">17</td><td class="num">573, 762</td><td class="num">8</td><td class="num">126, 164</td></tr>
+      <tr><td class="num">9</td><td class="num">378, 417</td><td class="num">18</td><td class="num">573, 769</td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="prim-h">
+  <div class="eyebrow">Proposition 4.1</div>
+  <h2 id="prim-h">No point-primitive design</h2>
+  <p>By the classification of the primitive groups of degree less than 2500 (C. M. Roney-Dougal, 2005; the GAP library of primitive groups), the only primitive groups of degree 261 are A<sub>261</sub> and S<sub>261</sub>, and the 24 primitive groups of degree 280 have socle A<sub>9</sub>, PSL(3,4), PSU(4,3), J<sub>2</sub> or A<sub>280</sub>. An alternating group of degree v is excluded at once. For each of the other four socles T the note takes every transitive action of degree 280 (from the tables of marks in TomLib; each of the four groups has exactly one class of subgroups of index 280) and every union of orbits of a block stabiliser of size 63, and tests whether its T-orbit is a design. Only two unions have size 63, and neither gives a design. The same program, run as a control, finds the biplane 2-(11,5,2) under PSL(2,11), the projective plane 2-(21,5,1) under PSL(3,4) and a 2-(36,15,6) design under PSU(3,3).</p>
+  <p class="muted">All 26 designs above are point-intransitive, so they could not have appeared in the determination of the primitive symmetric designs with fewer than 2500 points by S. Braić, A. Golemac, J. Mandić and T. Vučičić (2011), which according to its abstract is complete up to a few unsolved cases. Unless (280,63,14) or (261,65,16) is among those cases, Proposition 4.1 is probably already covered there. The note could read only the abstract of that paper, and it includes the computation so that the statement can be checked from the note.</p>
+</section>
+
+<section aria-labelledby="ord-h">
+  <div class="eyebrow">Order 49</div>
+  <h2 id="ord-h">The fifteen parameter sets of order 49</h2>
+  <p>The conditions k(k − 1) = λ(v − 1) and 2k ≤ v leave exactly fifteen parameter sets with k − λ = 49; the Bruck–Ryser–Chowla condition holds for all of them, since 49 is a square. The last column gives the strongly regular graphs that a polarity without absolute points, srg(v,k,λ,λ), or with every point absolute, srg(v,k−1,λ−2,λ), would give, when they pass the integrality, Krein and absolute-bound conditions, with their status in Brouwer's table on 23 December 2026.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>(v, k, λ)</th><th>design</th><th>feasible srg from a polarity (Brouwer's table)</th></tr></thead>
+    <tbody>
+      <tr><td class="num">(2451,50,1)</td><td>exists: PG(2,49)</td><td>none</td></tr>
+      <tr><td class="num">(1276,51,2)</td><td>none known to us</td><td class="num">(1276,50,0,2) “?”</td></tr>
+      <tr><td class="num">(885,52,3)</td><td>none known to us</td><td>none</td></tr>
+      <tr><td class="num">(690,53,4)</td><td>none known to us</td><td class="num">(690,52,2,4) “?”</td></tr>
+      <tr><td class="num">(496,55,6)</td><td>none known to us</td><td class="num">(496,54,4,6) “?”</td></tr>
+      <tr><td class="num">(441,56,7)</td><td>exists: McFarland, q = 7</td><td class="num">(441,56,7,7) “+”</td></tr>
+      <tr><td class="num">(400,57,8)</td><td>exists: points and planes of PG(3,7)</td><td class="num">(400,56,6,8) “+”</td></tr>
+      <tr><td class="num">(306,61,12)</td><td>none known to us; Gashi 2018</td><td class="num">(306,60,10,12) “?”</td></tr>
+      <tr><td class="num">(280,63,14)</td><td>exists: from our graphs; see Gashi 2019</td><td class="num">(280,63,14,14) “+”, (280,62,12,14) “?”</td></tr>
+      <tr><td class="num">(261,65,16)</td><td>exists: from our graphs</td><td class="num">(261,64,14,16) “+”</td></tr>
+      <tr><td class="num">(231,70,21)</td><td>none known to us</td><td class="num">(231,70,21,21) “?”</td></tr>
+      <tr><td class="num">(220,73,24)</td><td>none known to us; Gashi 2024</td><td class="num">(220,72,22,24) “?”</td></tr>
+      <tr><td class="num">(210,77,28)</td><td>none known to us; Gashi 2020</td><td class="num">(210,77,28,28) “?”, (210,76,26,28) “?”</td></tr>
+      <tr><td class="num">(196,91,42)</td><td>exists: Menon designs, see e.g. D. Crnković (2005)</td><td class="num">(196,91,42,42) “+”, (196,90,40,42) “+”</td></tr>
+      <tr><td class="num">(195,97,48)</td><td>exists: Hadamard design (Paley, 1933)</td><td class="num">(195,96,46,48) “+”</td></tr>
+    </tbody>
+  </table></div>
+  <p>For seven of the eight parameter sets with no known design, a strongly regular graph on one of the eight “?” rows listed for them would settle the existence of the design; the set (885,52,3) has no feasible row, and the ninth “?” row, (280,62,12,14), belongs to a set for which designs now exist. Conversely, a design settles nothing about these rows unless it has a polarity of the right kind. The row (196,90,40,42) was realised in December 2026 by D. Plummer (<a href="https://doi.org/10.5281/zenodo.25167340">doi:10.5281/zenodo.25167340</a>); the 2-(196,91,42) design was known before. The La Jolla Difference Sets Repository of D. M. Gordon, which aims to list all known abelian difference sets with v &lt; 100,000, has abelian examples of order 49 only for (2451,50,1) and (400,57,8) (Singer) and (441,56,7) (McFarland); for (280,63,14) it records nonexistence in all three abelian groups of order 280, and for (261,65,16) in both abelian groups of order 261, in agreement with the designs above being point-intransitive.</p>
+</section>
+
+<section aria-labelledby="cr-h">
+  <div class="eyebrow">Credit</div>
+  <h2 id="cr-h">What is ours and what is not new</h2>
+  <ul>
+    <li><strong>Not new: the correspondence.</strong> Lemma 2.1, the correspondence between strongly regular graphs with λ = μ or μ = λ + 2 and symmetric designs with a polarity, is well known (see Brouwer and Van Maldeghem); the note includes the computation.</li>
+    <li><strong>Not new: the observation for 280.</strong> Remark 4.1 of version 1.0 of our <a href="graphs.html#three-h">third paper</a> (12 October 2026) already states that srg(280,63,14,14) gives a 2-(280,63,14) design, and adds that the designs were not studied.</li>
+    <li><strong>Not new: the rows.</strong> (280,63,14,14) and (261,64,14,16) were realised by our graphs in October 2026 and are marked “+” in Brouwer's table since 12 October 2026. No row of the table changes.</li>
+    <li><strong>Probably not new: Proposition 4.1</strong>, probably covered by Braić, Golemac, Mandić and Vučičić (2011), as said above.</li>
+    <li><strong>Earlier work on order 49.</strong> M. Gashi studied putative designs of order 49 with a prescribed automorphism group by tactical decompositions: (306,61,12) under a group of order 61 (2018), (280,63,14) under a Frobenius group of order 93 (2019), (210,77,28) under a Frobenius group of order 57 (2020) and (220,73,24) under a group of order 73 (2024). In the last three the indexing of the orbit structures, and hence the existence of a design with the prescribed group, is left open.</li>
+    <li><strong>The same observation elsewhere.</strong> D. Plummer makes the observation of Lemma 2.1(2) for his graphs srg(153,56,19,21), srg(736,195,50,52) and srg(2425,504,103,105) and obtains symmetric 2-(153,57,21), 2-(736,196,52) and 2-(2425,505,105) designs (Remark 8.5 of <a href="https://doi.org/10.5281/zenodo.25362297">doi:10.5281/zenodo.25362297</a>); a putative 2-(153,57,21) design had been studied by R. Gjergji (2009).</li>
+    <li><strong>Ours.</strong> The graphs, and connecting them with Gashi's question; the observation that our srg(261,64,14,16) gives 2-(261,65,16) designs, for which the note found no earlier construction; the 18 + 8 designs with their automorphism groups, orbits, 7-ranks, polarities and certificate; the four further srg(280,63,14,14); the computation behind Proposition 4.1; the table of order 49 with the rows that would settle it.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Literature</div>
+  <h2 id="rel-h">Related papers</h2>
+  <ul>
+    <li>M. Gashi, On the symmetric block design with parameters (306,61,12) admitting a group of order 61, <em>Eur. J. Pure Appl. Math.</em> 11 (2018), 645–651, <a href="https://doi.org/10.29020/nybg.ejpam.v11i3.3259">doi:10.29020/nybg.ejpam.v11i3.3259</a>.</li>
+    <li>M. Gashi, On the symmetric block design with parameters (280,63,14) admitting a Frobenius group of order 93, <em>AIMS Mathematics</em> 4 (2019), 1258–1273, <a href="https://doi.org/10.3934/math.2019.4.1258">doi:10.3934/math.2019.4.1258</a>.</li>
+    <li>M. Gashi, On the symmetric block design with parameters (210,77,28) admitting a Frobenius group of order 57, <em>Eur. J. Pure Appl. Math.</em> 13 (2020), 608–619, <a href="https://doi.org/10.29020/nybg.ejpam.v13i3.3769">doi:10.29020/nybg.ejpam.v13i3.3769</a>.</li>
+    <li>M. Gashi, On the symmetric block design with parameters (220,73,24) admitting a group of order 73, <em>Eur. J. Pure Appl. Math.</em> 17 (2024), 2720–2725, <a href="https://doi.org/10.29020/nybg.ejpam.v17i4.5377">doi:10.29020/nybg.ejpam.v17i4.5377</a>.</li>
+    <li>S. Braić, A. Golemac, J. Mandić and T. Vučičić, Primitive symmetric designs with up to 2500 points, <em>J. Combin. Des.</em> 19 (2011), 463–474, <a href="https://doi.org/10.1002/jcd.20291">doi:10.1002/jcd.20291</a>.</li>
+    <li>C. M. Roney-Dougal, The primitive permutation groups of degree less than 2500, <em>J. Algebra</em> 292 (2005), 154–183, <a href="https://doi.org/10.1016/j.jalgebra.2005.04.017">doi:10.1016/j.jalgebra.2005.04.017</a>.</li>
+    <li>D. M. Gordon, La Jolla Difference Sets Repository, version 2.0, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.25249579">doi:10.5281/zenodo.25249579</a>.</li>
+    <li>A. E. Brouwer and H. Van Maldeghem, <em>Strongly Regular Graphs</em>, Cambridge University Press, 2022, <a href="https://doi.org/10.1017/9781009057226">doi:10.1017/9781009057226</a>.</li>
+    <li>The source of the graphs: A. Kovaľ, Strongly regular graphs on 160, 232, 261 and 280 vertices from fusions of orbitals of PΓL(2,8) and 2⁴:(S₃×S₃), version 1.0 <a href="https://doi.org/10.5281/zenodo.23313400">doi:10.5281/zenodo.23313400</a>, version 1.1 <a href="https://doi.org/10.5281/zenodo.24653649">doi:10.5281/zenodo.24653649</a> (<a href="graphs.html#three-h">on this site</a>).</li>
+  </ul>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>The designs.</strong> All 89 + 47 input graphs (with repetitions) were checked to be strongly regular by exact integer arithmetic; for each graph class the design of Lemma 2.1 was formed and N N<sup>⊤</sup> = nI + λJ checked exactly.</li>
+    <li><strong>The counts.</strong> Canonical forms of the 24 + 9 incidence graphs, with points and blocks as two colour classes, from Traces and sparse nauty (nauty and Traces 2.8.8) and from bliss through the GAP package Digraphs 1.15.0 in GAP 4.16.1 give the same partition: 18 and 8 classes. The counts do not depend on these programs: every pair of graphs put in one class (six pairs for 280, one for 261) comes with an explicit point and block permutation, checked entry by entry on the incidence matrices, and an invariant computed by our own code separates all classes; the certificate above was computed by a separate standard-library program that reads only the deposited block lists.</li>
+    <li><strong>Proposition 4.1.</strong> GAP with the primitive groups library and TomLib, with the three positive controls named above.</li>
+    <li><strong>Blind audit.</strong> The statements and the data were checked by a blind computational audit by a second model family (GPT-6.3 Astra in JetBrains Junie), which was given only the note and the data files and used its own code; it obtained the same certificate values independently.</li>
+    <li><strong>The deposited files.</strong> On 23 December 2026 the program below printed 18/18 OK and 8/8 OK on the two block lists of the record, and <a href="data/verify_srg.py">verify_srg.py</a> printed 24/24 OK and 9/9 OK on its two graph files. The programs (Python, GAP) used for the computations of the note, and their logs, are available from the author on request.</li>
+  </ul>
+  <p class="muted">Use of AI: the note was prepared with substantial assistance from AI systems; they are not authors, and the author is responsible for the content. The lifted graphs of version 1.1 of the third paper were computed by a Claude (Anthropic) session and re-checked by a Claude Fable session with its own code on 17 and 18 October 2026. The four further graphs on 280 vertices, the design count for 280 and the polarities of these designs were first obtained by a Claude session on 20 October 2026 (the four graphs were re-checked the same day by a Claude Fable session with its own code), and the count for 261 in November 2026. The counts, automorphism groups, polarities and Proposition 4.1 were computed again on 23 December 2026 by a Claude session (Claude Opus) with programs written for the note, and the certificate by a separate standard-library program; the blind audit is described above. The note is a preprint and has not been peer-reviewed.</p>
+</section>
+
+<section aria-labelledby="chk-h">
+  <div class="eyebrow">Check it yourself</div>
+  <h2 id="chk-h">N N<sup>⊤</sup> = 49I + λJ from the block lists</h2>
+  <p>Download <span class="mono">designs_280_63_14.txt</span>, <span class="mono">designs_261_65_16.txt</span>, <span class="mono">graphs_280.g6</span>, <span class="mono">graphs_261.g6</span> and <span class="mono">SHA256SUMS</span> from the record <a href="https://zenodo.org/records/25565799">zenodo.org/records/25565799</a>, and save this program as <span class="mono">check_designs.py</span> (Python 3, standard library only). It splits a block-list file at the header lines <span class="mono"># D_i</span> or <span class="mono"># E_j</span> and checks, for every design, that there are v blocks of k distinct points among 0, …, v − 1 and that N N<sup>⊤</sup> = (k − λ)I + λJ, that is, every point lies in k blocks and every pair of points in λ blocks:</p>
+  <div class="formula"># check_designs.py FILE v k lam: every design in FILE is a symmetric 2-(v,k,lam) design,
+# i.e. v blocks of size k on the points 0..v-1 with N N^T = (k - lam) I + lam J
+import sys
+from itertools import combinations
+path, v, k, lam = sys.argv[1], *map(int, sys.argv[2:5])
+designs = []
+for line in open(path):
+    if line.startswith(('# D_', '# E_')):
+        designs.append((line.split()[1], []))
+    elif line.strip() and not line.startswith('#'):
+        designs[-1][1].append(sorted(map(int, line.split())))
+ok = 0
+for name, blocks in designs:
+    M = [[0] * v for _ in range(v)]          # M = N N^T: M[x][y] = number of blocks through x and y
+    for b in blocks:
+        for x in b:
+            M[x][x] += 1
+        for x, y in combinations(b, 2):
+            M[x][y] += 1
+            M[y][x] += 1
+    good = (len(blocks) == v and all(len(set(b)) == k and 0 &lt;= b[0] and b[-1] &lt; v for b in blocks)
+            and all(M[x][y] == (k if x == y else lam) for x in range(v) for y in range(v)))
+    ok += good
+    print(name, 'OK' if good else 'FAIL')
+print(f'{ok}/{len(designs)} OK')</div>
+  <p>Then, in the same folder, with a copy of this site's <a href="data/verify_srg.py">verify_srg.py</a>:</p>
+  <div class="formula">sha256sum -c SHA256SUMS
+python3 check_designs.py designs_280_63_14.txt 280 63 14
+python3 check_designs.py designs_261_65_16.txt 261 65 16
+python3 verify_srg.py graphs_280.g6 280 63 14 14
+python3 verify_srg.py graphs_261.g6 261 64 14 16</div>
+  <p class="muted">Expected: six OK lines from <span class="mono">sha256sum</span>; one OK line per design and <span class="mono">18/18 OK</span> and <span class="mono">8/8 OK</span> (here k − λ = 49 in both files); <span class="mono">graphs_280.g6: 24/24 OK</span> and <span class="mono">graphs_261.g6: 9/9 OK</span>. A few seconds in all on one core. Changing one point of one block makes that design FAIL. Not checked by these commands: that the designs are pairwise non-isomorphic (see the certificate above), and that each block list is the list of open (280) or closed (261) neighbourhoods of the graph named in its <span class="mono">source=</span> field. Quicker still, from a copy of this site: by Lemma 2.1, <span class="mono">python3 data/verify_srg.py data/G280a.g6 280 63 14 14</span> printing OK shows that the adjacency matrix of G280a is the incidence matrix of a 2-(280,63,14) design (𝒟<sub>1</sub>), and <span class="mono">data/G261a.g6 261 64 14 16</span> that A + I of G261a is one of a 2-(261,65,16) design (ℰ<sub>1</sub>). See also <a href="verify.html#vdesigns49">Verify it yourself</a>.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files of the record</h2>
+  <p>All in the Zenodo record <a href="https://doi.org/10.5281/zenodo.25565799">doi:10.5281/zenodo.25565799</a> (<a href="https://zenodo.org/records/25565799">zenodo.org/records/25565799</a>), as single files; the data are not copied to this site. The SHA-256 prefixes are those of <span class="mono">SHA256SUMS</span>.</p>
+  <div class="tbl-wrap"><table class="files">
+    <thead><tr><th>file</th><th>content</th><th>SHA-256 (prefix)</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">designs49.pdf</td><td>the note, 7 pages</td><td>–</td></tr>
+      <tr><td class="mono">designs49.tex</td><td>its LaTeX source</td><td>–</td></tr>
+      <tr><td class="mono">designs_280_63_14.txt</td><td>the 18 designs 𝒟<sub>1</sub>, …, 𝒟<sub>18</sub> on the points 0, …, 279, one block per line; a header line per design gives |Aut|, the 7-rank and the source graph; the blocks are the open neighbourhoods of the source graph</td><td class="num">fe2ab52a04f55563</td></tr>
+      <tr><td class="mono">designs_261_65_16.txt</td><td>the 8 designs ℰ<sub>1</sub>, …, ℰ<sub>8</sub> on the points 0, …, 260, in the same format; the blocks are the closed neighbourhoods of the source graph</td><td class="num">84b140704a40ea59</td></tr>
+      <tr><td class="mono">graphs_280.g6</td><td>the 24 source graphs srg(280,63,14,14), graph6, one per line; lines 18, 20, 22 and 24 are the four graphs first published in this record</td><td class="num">4625f5e89186a12d</td></tr>
+      <tr><td class="mono">graphs_261.g6</td><td>the 9 source graphs srg(261,64,14,16), graph6, one per line</td><td class="num">0f672c9749a88991</td></tr>
+      <tr><td class="mono">graphs_280_index.tsv</td><td>for each line of <span class="mono">graphs_280.g6</span>: the design it gives and its file in the data archive of version 1.1 of the third paper, or “first published in this record”</td><td class="num">752ca8cbf3e12950</td></tr>
+      <tr><td class="mono">graphs_261_index.tsv</td><td>the same for <span class="mono">graphs_261.g6</span></td><td class="num">4e8a82da2d8539d5</td></tr>
+      <tr><td class="mono">SHA256SUMS</td><td>SHA-256 of the six data files</td><td>–</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">The design labels in the index files denote isomorphism types: the block list of a design is literally the neighbourhood list of the graph named in its <span class="mono">source=</span> field, and every other graph with the same label gives an isomorphic, in general not identical, incidence matrix. The graphs G280a, G280b, G261a and G261b are in the data archives of both versions of the third paper and in this site's <a href="graphs.html#files-h">data folder</a>; the lifted graphs are only in the archive of version 1.1.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ, <em>Two symmetric designs of order 49</em>, preprint, version 1.0, Zenodo, 23 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25565799">doi:10.5281/zenodo.25565799</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25565798">doi:10.5281/zenodo.25565798</a>).</p>
+  <div class="formula">@misc{koval2026designs49,
+  author    = {Kova{\v{l}}, Anton},
+  title     = {Two symmetric designs of order 49},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25565799},
+  url       = {https://doi.org/10.5281/zenodo.25565799}
+}</div>
+  <p>Table of parameter sets: A. E. Brouwer, <a href="https://aeb.win.tue.nl/graphs/srg/">Parameters of strongly regular graphs</a>.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Record: <a href="https://doi.org/10.5281/zenodo.25565799">doi:10.5281/zenodo.25565799</a> · Our graphs: <a href="graphs.html#three-h">third paper</a> · M. Gashi 2019: <a href="https://doi.org/10.3934/math.2019.4.1258">doi:10.3934/math.2019.4.1258</a> · Table: <a href="https://aeb.win.tue.nl/graphs/srg/">A. E. Brouwer</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 23 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>
