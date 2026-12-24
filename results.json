@@ -45,6 +45,45 @@
  },
  "results": [
   {
+   "id": "srg460",
+   "title": "Strongly regular graphs with parameters (460,99,18,22) from spreads and biplanes",
+   "type": "joint",
+   "kind": "construction",
+   "authors": [
+    "D. Plummer",
+    "A. Kovaľ"
+   ],
+   "rows": [
+    [460,99,18,22]
+   ],
+   "parameters": "(460,99,18,22) and (460,360,282,280)",
+   "date": "2026-12-24",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25583249",
+   "concept_doi": "10.5281/zenodo.25583248",
+   "method_tag": "spread-extension-biplane",
+   "badges": [
+    "hand-proof",
+    "computer-assisted",
+    "second-build",
+    "two-sides-independent-programs",
+    "two-canonicalisers",
+    "blind-rederivation"
+   ],
+   "status_current": "joint",
+   "map_status": "joint",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-24",
+    "note": "“?” with the comment “pg(9,10,2)?” when checked on 24 Dec 2026"
+   },
+   "page": "srg460.html",
+   "flagship": true,
+   "code_url": "https://github.com/dylan-plummer/srg460",
+   "credit": "As the note states, the construction of Sections 3–5, the spread extension (Theorem 1.2), Theorem 1.3, Corollary 6.3 and Section 7 are due to D. Plummer; the graphs on 460 vertices with the general links, the clique analysis and the count were found by GPT-6.3 Astra. A. Kovaľ proposed the quotient of Theorem 1.1 in his earlier records, identified the case m = 3 (Remark 6.1), carried out the independent verification of Section 8 and contributed corrections to the text. The case m = 7 of the theorem is A. Kovaľ’s srg(232,63,14,18).",
+   "summary": "More than 2³⁵³ pairwise non-isomorphic srg(460,99,18,22), and hence as many with (460,360,282,280), on a row marked “pg(9,10,2)?”; none is the point graph of a pg(9,10,2). A spread extension: an srg(m²(m+1)/2, (m+3)(m−1), 2m, 2m+6) with a spread of m-cliques and a biplane with block size m+2 give an srg((m+1)(m²+m+2)/2, m(m+2), 2m, 2m+4). For m = 9 the input is an srg(405,96,18,24) on five copies of 𝔽₃⁴ joined along four pencils of PG(3,3), whose general links also give more than 2¹⁸⁴ srg(405,96,18,24); for m = 7 the theorem explains A. Kovaľ’s srg(232,63,14,18) and gives at least 106 further graphs with its parameters; an srg(726,140,22,28) with a spread would give the open (804,143,22,26)."
+  },
+  {
    "id": "cayley_open_rows",
    "title": "No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices",
    "type": "restriction",

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SRGs with Parameters (460, 99, 18, 22)</title>
+<meta name="description" content="Joint note of D. Plummer and A. Kovaľ: more than 2^353 pairwise non-isomorphic strongly regular graphs with parameters (460,99,18,22), and as many with (460,360,282,280), a pair that was open in Brouwer's table (pg(9,10,2)?). A spread extension: an srg(405,96,18,24) with a spread of 9-cliques and the biplane 2-(56,11,2) give the graphs; the same theorem explains our srg(232,63,14,18) as the case m = 7.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="cayley_open_rows.html">No Cayley graph on six open rows<small>343, 375, 495 and 875 vertices; the rows stay open</small></a><a href="gq.html">Generalized quadrangles</a><div class="gh">Corollaries</div><a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a><a href="designs49.html">Symmetric designs of order 49<small>2-(280,63,14) and 2-(261,65,16); no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg460.html" aria-current="page"><span class="pm">(460, 99, 18, 22)</span><small>more than 2³⁵³ graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-four Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Strongly regular graphs · new graphs · joint work with D. Plummer</div>
+<h1>Strongly regular graphs with parameters (460, 99, 18, 22) from spreads and biplanes</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">The parameter set (460,99,18,22) and its complement (460,360,282,280) were marked “?” in Brouwer's table, with the comment “pg(9,10,2)?”. The joint note of Dylan Plummer and Anton Kovaľ constructs more than 2<sup>353</sup> pairwise non-isomorphic strongly regular graphs with these parameters, and so as many on the complementary row; none of them is the point graph of a partial geometry pg(9,10,2). The graphs come from a general spread extension: delete a spread of m-cliques from a strongly regular graph of a certain kind and attach the triangular graph T(m + 2) through the residual of a biplane. For m = 9 the input is an srg(405,96,18,24) on five copies of 𝔽<sub>3</sub><sup>4</sup>; for m = 7 the same theorem explains our srg(232,63,14,18).</p>
+  <div class="chips">
+    <span class="chip ok">more than 2<sup>353</sup> pairwise non-isomorphic srg(460,99,18,22)</span>
+    <span class="chip hand">existence and count proved by hand in the note</span>
+    <span class="chip comp">graphs, groups and the case m = 7 checked by computer on both sides</span>
+    <span class="chip">also more than 2<sup>184</sup> srg(405,96,18,24)</span>
+    <span class="chip">construction and count found by GPT-6.3 Astra (note, Use of AI)</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25583249">doi:10.5281/zenodo.25583249</a>
+    <span class="chip">note, graphs and programs v1.0 · 23 Dec 2026 · CC BY 4.0</span>
+    <span class="chip">Brouwer's table: “?” when checked on 24 Dec 2026</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">(460,99,18,22) and (460,360,282,280)</dd></div>
+<div><dt>Result</dt><dd>Joint work · construction</dd></div>
+<div><dt>Authors</dt><dd>D. Plummer, A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>24 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25583249">10.5281/zenodo.25583249</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>“?” with the comment “pg(9,10,2)?” when checked on 24 Dec 2026</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">proof by hand</span><span class="chip">computer-assisted</span><span class="chip">rebuilt from the definition</span><span class="chip">independent programs on two sides</span><span class="chip">two canonical-labelling programs</span><span class="chip">blind re-derivation</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25583249">Paper and data</a><a href="papers.html#joint-h">Cite</a><a href="verify.html#v460">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">A spread, a biplane and five copies of 𝔽<sub>3</sub><sup>4</sup></h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Result</dt><dd>More than 2<sup>353</sup> pairwise non-isomorphic strongly regular graphs with parameters (460,99,18,22), and as many with (460,360,282,280). In each of them the cliques of size 10 are exactly 11 cliques on 55 vertices, so none is the point graph of a pg(9,10,2). Joint note of D. Plummer and A. Kovaľ; the construction and the general theorem are D. Plummer's.</dd></div><div><dt>Idea</dt><dd>Take an srg(405,96,18,24) whose vertices split into 45 cliques of size 9 (a spread). Delete the edges inside these cliques; add as new vertices the 55 blocks other than a fixed block B<sub>0</sub> of the biplane 2-(56,11,2), which form the triangular graph T(11); and join each block to the cliques assigned to its 9 points outside B<sub>0</sub>. Any bijection between the 45 cliques and the 45 points outside B<sub>0</sub> works.</dd></div><div><dt>Check</dt><dd>Strong regularity is a short matrix computation, by hand. The count rests on a clique analysis, also by hand, which recognises the added vertices in every graph in which no block contains more than seven sites of one group. The graph files and the verification scripts are public: <a href="verify.html#v460">verify it yourself</a>.</dd></div></dl></div>
+    <figure><div class="fig"><svg viewBox="0 0 960 96" role="img" aria-label="Flow of the construction: five groups F3 to the fourth, each a rook graph whose nine level sets of p + q are sites; links from four pencils of PG(3,3), 18 neighbours in every other group; an srg(405,96,18,24) in which the 45 sites form a spread; the spread extension deletes the spread and attaches T(11) through the biplane 2-(56,11,2); the cliques recognise the core, which gives more than 2 to the 353 graphs srg(460,99,18,22)."><rect class="bx" x="8.0" y="12" width="174.4" height="72" rx="8"/><text x="95.2" y="36" text-anchor="middle">Five groups 𝔽₃⁴</text><text class="s" x="95.2" y="54" text-anchor="middle">rook graphs; the level</text><text class="s" x="95.2" y="70" text-anchor="middle">sets of p + q are sites</text><path class="ln" d="M184.4 48h9"/><path class="ah" d="M199.4 48l-7 -4v8z"/><rect class="bh" x="200.4" y="12" width="174.4" height="72" rx="8"/><text x="287.6" y="36" text-anchor="middle">Links</text><text class="s" x="287.6" y="54" text-anchor="middle">four pencils of PG(3,3),</text><text class="s" x="287.6" y="70" text-anchor="middle">18 neighbours per group</text><path class="ln" d="M376.8 48h9"/><path class="ah" d="M391.8 48l-7 -4v8z"/><rect class="bh" x="392.8" y="12" width="174.4" height="72" rx="8"/><text x="480.0" y="36" text-anchor="middle">srg(405, 96, 18, 24)</text><text class="s" x="480.0" y="54" text-anchor="middle">T² = 81 on W: the 45</text><text class="s" x="480.0" y="70" text-anchor="middle">sites form a spread</text><path class="ln" d="M569.2 48h9"/><path class="ah" d="M584.2 48l-7 -4v8z"/><rect class="bh" x="585.2" y="12" width="174.4" height="72" rx="8"/><text x="672.4" y="36" text-anchor="middle">Spread extension</text><text class="s" x="672.4" y="54" text-anchor="middle">delete it, attach T(11)</text><text class="s" x="672.4" y="70" text-anchor="middle">by a biplane (56,11,2)</text><path class="ln" d="M761.6 48h9"/><path class="ah" d="M776.6 48l-7 -4v8z"/><rect class="bh" x="777.6" y="12" width="174.4" height="72" rx="8"/><text x="864.8" y="36" text-anchor="middle">Cliques and count</text><text class="s" x="864.8" y="54" text-anchor="middle">the core is recognised:</text><text class="s" x="864.8" y="70" text-anchor="middle">more than 2³⁵³ graphs</text></svg></div><figcaption>Every step is proved by hand in the note: Lemma 3.2 and Proposition 3.3 for the links and the srg(405,96,18,24), Lemma 2.1 and Theorem 1.2 for the extension, Lemmas 5.1 and 5.2 for the count. The computations of Section 8 check them on explicit and random members of the family.</figcaption></figure>
+  </div>
+</section>
+
+<section aria-labelledby="row-h">
+  <div class="eyebrow">The row</div>
+  <h2 id="row-h">Brouwer's entry</h2>
+  <div class="formula">?   460    99   18   22    7^275   -11^184    pg(9,10,2)?
+         (complement)   360  282  280   10^184    -8^275</div>
+  <p>These are the parameters of the point graph of a partial geometry pg(9,10,2), hence Brouwer's comment. The note compared its statuses with the live table on 23 December 2026, and the row, with its comment, was unchanged when we checked it on 24 December 2026 (<a href="https://aeb.win.tue.nl/graphs/srg/srgtab451-500.html">table for v = 451–500</a>). The new graphs are not geometric, so whether a pg(9,10,2) exists stays open. In the same way the case m = 7 of the theorem has the parameters (232,63,14,18) of a pg(7,8,2); our graph Γ<sub>232</sub> on that row, of October 2026, is not geometric either(<a href="graphs.html#three-h">page</a>).</p>
+</section>
+
+<section aria-labelledby="c-h">
+  <div class="eyebrow">Construction</div>
+  <h2 id="c-h">The spread extension, and the case m = 9</h2>
+  <p><strong>Theorem 1.2 (spread extension).</strong> Let m ≥ 3 and let G be a strongly regular graph whose vertices are partitioned into cliques of size m (a spread), with parameters as in the first line below. Let 𝒟 be a biplane, a symmetric 2-(1 + (m+2)(m+1)/2, m + 2, 2) design, B<sub>0</sub> one of its blocks, and φ any bijection from the spread to the m(m+1)/2 points outside B<sub>0</sub>. Delete the edges inside the spread cliques; add the (m+2)(m+1)/2 blocks B ≠ B<sub>0</sub> as new vertices; join two blocks when they meet inside B<sub>0</sub>; and join a block B to every vertex of every spread clique S with φ(S) ∈ B. The result is strongly regular, with the parameters of the second line:</p>
+  <div class="formula">G      = srg( m²(m+1)/2,       (m+3)(m−1),  2m,  2m+6 )   with a spread of m-cliques
+result = srg( (m+1)(m²+m+2)/2, m(m+2),      2m,  2m+4 )
+
+m = 9:   srg(405,96,18,24) with 45 cliques of size 9  +  biplane 2-(56,11,2)   →   srg(460,99,18,22)</div>
+  <p>Every block B ≠ B<sub>0</sub> meets B<sub>0</sub> in two points, and no two blocks meet B<sub>0</sub> in the same pair, so the added vertices form the triangular graph T(m + 2), the <em>core</em>; the old vertices are the <em>exterior</em>. The first parameter set is that of the point graph of a pg(m − 1, m + 2, 2), the second that of a pg(m, m + 1, 2).</p>
+  <h3>The graphs for m = 9 (Sections 3 and 4)</h3>
+  <p>From the README of the repository, in short:</p>
+  <ul>
+    <li><strong>Groups.</strong> Five groups V<sub>0</sub>, …, V<sub>4</sub>, each a copy of 𝔽<sub>3</sub><sup>2</sup> × 𝔽<sub>3</sub><sup>2</sup> with points x = (p, q). Inside a group the graph is a 9 × 9 rook graph, and the nine level sets of p + q are the <em>sites</em>, independent sets of size 9.</li>
+    <li><strong>Links.</strong> Every two groups are joined by a <em>link</em>: each vertex has 18 neighbours in the other group, 2 in each of its rows, columns and sites. The links come from four pencils of PG(3,3), each made of two lines through a common point (Table 2 of the note, below), cut into slices by the form c and combined with arbitrary permutations of 𝔽<sub>3</sub> (Construction 3.1).</li>
+    <li><strong>Core.</strong> The 55 blocks B ≠ B<sub>0</sub> of a biplane 2-(56,11,2) form T(11); the note fixes the biplane of closed neighbourhoods of the Gewirtz graph. A block is joined to the 9 sites of its points outside B<sub>0</sub>.</li>
+  </ul>
+  <p>With the sites turned into cliques, the 405 exterior vertices form an srg(405,96,18,24) whose sites are a spread (Proposition 3.3); so do the rook rows, and the rook columns. A vertex of the exterior has 16 neighbours in its group, 4 · 18 = 72 in the other groups and 11 in the core; a core vertex has 18 neighbours in T(11) and 9 · 9 = 81 in its sites: 99 in both cases.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>d</th><th>c</th><th>u</th><th>v</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td class="mono">0102</td><td class="mono">1022</td><td class="mono">1021</td></tr>
+      <tr><td class="num">2</td><td class="mono">1122</td><td class="mono">0121</td><td class="mono">0110</td></tr>
+      <tr><td class="num">3</td><td class="mono">1221</td><td class="mono">0120</td><td class="mono">0111</td></tr>
+      <tr><td class="num">4</td><td class="mono">1020</td><td class="mono">0112</td><td class="mono">0122</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Table 2 of the note: a four-digit word is the coefficient vector of a linear form in the coordinates (p<sub>1</sub>, p<sub>2</sub>, q<sub>1</sub>, q<sub>2</sub>). The forms in p, in q and in p + q give three disjoint lines of PG(3,3); the other 28 directions fall into the four pencils ⟨c, u⟩ ∪ ⟨c, v⟩. Up to PGL(4,3) this line–pencil partition is unique (D. Plummer's srg(405,96,18,24) paper).</p>
+  <p><strong>A link (Construction 3.1).</strong> At each group the four triples (c, u, v) are assigned bijectively to the four other groups. For a pair of groups, with triple (c, u, v) on one side and (c′, u′, v′) on the other, delete a perfect matching between the values of c and of c′; the six remaining <em>slice pairs</em> form a six-cycle. At each value the forms u, v (and u′, v′) are assigned to its two slice pairs, and each slice pair gets a permutation π of 𝔽<sub>3</sub>; then x and y are joined when (c(x), c′(y)) is a slice pair with forms f, g and f(x) = π(g(y)). There are H = 3! · 2<sup>6</sup> · (3!)<sup>6</sup> = 17,915,904 links per pair of pencils, against 4320 (or 7776 with offsets) in D. Plummer's earlier srg(405,96,18,24) paper. The <em>explicit rule</em> assigns triple d at V<sub>i</sub> to V<sub>i+d</sub>, uses the slice pairs with c = c′ (forms u, u′) and c = c′ + 1 (forms v, v′), and identity permutations; with the identity bijection between the sites and the points it gives the graph <span class="mono">srg460_99.g6</span> of the original construction package.</p>
+  <h3 id="t1-h">Table 1. The cases of the theorem</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>m</th><th>spread graph G</th><th>biplane</th><th>result</th><th>status</th></tr></thead>
+    <tbody>
+      <tr><td class="num">3</td><td>K<sub>3×6</sub>, (18,12,6,12)</td><td>(11,5,2)</td><td class="num">(28,15,6,10)</td><td>known; the complement of a Chang graph (Remark 6.1)</td></tr>
+      <tr><td class="num">5</td><td>(75,32,10,16): none (Azarija–Marc)</td><td>(22,7,2): none</td><td class="num">(96,35,10,14)</td><td>none (<a href="bmv.html">our lattice condition</a>)</td></tr>
+      <tr><td class="num">6</td><td>(126,45,12,18): NO<sup>−</sup>(6,3)</td><td>(29,8,2): none</td><td class="num">(154,48,12,16)</td><td>open</td></tr>
+      <tr><td class="num">7</td><td>(196,60,14,20): exists</td><td>(37,9,2): four</td><td class="num">(232,63,14,18)</td><td>our graphs (<a href="graphs.html#three-h">page</a>); Corollary 6.3</td></tr>
+      <tr><td class="num">9</td><td>(405,96,18,24): D. Plummer</td><td>(56,11,2): five</td><td class="num">(460,99,18,22)</td><td><strong>new</strong>, Theorem 1.1</td></tr>
+      <tr><td class="num">10</td><td>(550,117,20,26): open</td><td>(67,12,2): none</td><td class="num">(616,120,20,24)</td><td>open</td></tr>
+      <tr><td class="num">11</td><td>(726,140,22,28): open</td><td>(79,13,2): exists</td><td class="num">(804,143,22,26)</td><td>open</td></tr>
+      <tr><td class="num">13</td><td>(1183,192,26,32): none (<a href="bmv.html">our lattice condition</a>)</td><td>(106,15,2): none</td><td class="num">(1288,195,26,30)</td><td>none (<a href="bmv.html">our lattice condition</a>)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">The cases with integral multiplicities and v ≤ 1300 (m = 4, 8, 12 give non-integral multiplicities). “None” for a biplane means excluded by the Bruck–Ryser–Chowla theorem; biplanes are known for block sizes 2, 3, 4, 5, 6, 9, 11 and 13. The statuses of the graphs are those of Brouwer's table, as given in the note.</p>
+</section>
+
+<section aria-labelledby="p-h">
+  <div class="eyebrow">Proof</div>
+  <h2 id="p-h">Why the graphs are strongly regular</h2>
+  <p><strong>A criterion for the spread graph (Lemma 2.1).</strong> Let Q be the graph with no edges inside sites in which every vertex has exactly two neighbours in every other site, put T = Q + 2I, let K be the matrix of “same site”, and W the functions with zero sum on every site. Then G = Q + K − I is an srg(m²(m+1)/2, (m+3)(m−1), 2m, 2m+6) if and only if T<sup>2</sup> = m<sup>2</sup> on W, that is, T<sup>2</sup> = m<sup>2</sup>I − mK + 2(m+1)J. Conversely, in a strongly regular graph with these parameters every vertex outside a spread clique has exactly two neighbours in it (a short count; regularity of Delsarte cliques).</p>
+  <p><strong>The extension (proof of Theorem 1.2).</strong> Let C be the core T(m + 2), N the incidence matrix of the blocks B ≠ B<sub>0</sub> with the points outside B<sub>0</sub>, and L = NS the core–exterior adjacency. From the biplane, NN<sup>T</sup> = (m−2)I + 2J − C, N<sup>T</sup>N = mI + 2J, CN = 4J − 2N and C<sup>2</sup> = (2m−4)I + (m−4)C + 4J; with LQ = 2mJ − 2L the three blocks of A<sup>2</sup> + 4A − (m<sup>2</sup>−4)I equal (2m+4)J, which with the degree m(m+2) is strong regularity. The proof uses only the two-neighbour property and T<sup>2</sup> = m<sup>2</sup> on W: the spread graph and the biplane enter independently, and φ is arbitrary.</p>
+  <p><strong>The input for m = 9 (Lemma 3.2, Proposition 3.3).</strong> Each link B<sub>ij</sub> acts as 9 times an isometry from the 14-dimensional space of functions of the triple at V<sub>j</sub> onto that of the triple at V<sub>i</sub>, and vanishes on the rest of the non-constant functions. Inside a group T acts by 9 on the functions of p and of q. So T<sup>2</sup> = 81 on W, and Lemma 2.1 gives an srg(405,96,18,24) with the 45 sites as a spread.</p>
+  <p><strong>Biplanes are forced (Remark 2.2).</strong> Conversely, if a graph Q of this kind is completed to an srg((m+1)(m<sup>2</sup>+m+2)/2, m(m+2), 2m, 2m+4) by core vertices joined to whole sites, then the core neighbourhoods form a 2-(m(m+1)/2, m, 2) design, which by Hall and Connor is the residual of a biplane, and the core has the spectrum of T(m + 2) (and is T(m + 2) unless m = 6).</p>
+</section>
+
+<section aria-labelledby="r-h">
+  <div class="eyebrow">Results</div>
+  <h2 id="r-h">What the note proves</h2>
+  <p><strong>Theorem 1.1.</strong> There are more than 2<sup>353</sup> pairwise non-isomorphic strongly regular graphs with parameters (460,99,18,22). In each of them the cliques of size 10 are exactly 11 cliques covering 55 vertices, so none is the point graph of a partial geometry pg(9,10,2). The eigenvalues are 99, 7 and −11, with multiplicities 1, 275 and 184.</p>
+  <p><strong>The count (Section 5).</strong> If no block contains more than seven sites of one group (the seven-site condition, which holds for all but a fraction below 1.01 · 10<sup>−4</sup> of the 45! bijections), the cliques of size at least 9 lie in the core or in one group: the 10-cliques are the 11 stars of T(11), and the exterior 9-cliques are the 90 rook rows and columns (Lemma 5.1). So every isomorphism maps the core to the core, groups to groups and sites to sites, and the labelled graph determines every choice of the construction (Lemma 5.2). Dividing the lower bound D · (4!)<sup>5</sup> · H<sup>10</sup> for the number of labelled graphs by 11! · 5! · 7776<sup>5</sup> gives more than 2<sup>353.37</sup> isomorphism classes; 7776 = 2 · 81 · 48 is the number of permutations of a group that preserve its rook graph and its sites.</p>
+  <p><strong>Theorem 1.3.</strong> There are more than 2<sup>184</sup> pairwise non-isomorphic srg(405,96,18,24). The bound in D. Plummer's earlier paper (<a href="https://github.com/dylan-plummer/srg405">srg405</a>) was about 2<sup>72.7</sup>; the general links make the difference.</p>
+  <p><strong>The graph files.</strong> The six srg(460,99,18,22) files of the repository (three of them copies of the graphs of the original package) have trivial automorphism group, exactly 11 cliques of size 10 and 90 maximal cliques of size 9, and are pairwise non-isomorphic. The three srg(405,96,18,24) files have trivial automorphism group and exactly 135 maximal cliques of size at least 8, all of size 9.</p>
+  <h3>The family</h3>
+  <p><strong>m = 7: our srg(232,63,14,18) (Proposition 6.2, Corollary 6.3).</strong> The graph Γ<sub>232</sub> of our two-orbit paper of October 2026 (<a href="graphs.html#three-h">page</a>) is an instance of Theorem 1.2: the 36 pairs of points of PG(1,8) induce T(9), the 28 sets {Y} × 𝔽<sub>8</sub><sup>*</sup> are sites whose core neighbourhoods form the residual of a biplane (37,9,2), and restoring the site cliques gives an srg(196,60,14,20) with automorphism group of order 21,168. The biplane is not the cyclic one (residual designs with automorphism groups of orders 1512 and 9). Re-gluing the exterior of Γ<sub>232</sub> to the cyclic biplane and to its own core gives at least 106 further pairwise non-isomorphic srg(232,63,14,18), each with automorphism group of order 14, none isomorphic to Γ<sub>232</sub> or to the 14 classes of version 1.1 of our paper; so at least 120 classes are known.</p>
+  <p><strong>m = 3 (Remark 6.1).</strong> Every choice gives the complement of the Chang graph obtained from T(8) by switching with respect to C<sub>3</sub> ∪ C<sub>5</sub>, not the complement of T(8): the theorem can produce a non-classical member of a classical parameter set. Both authors identified it by computer independently.</p>
+  <p><strong>m = 11 (Corollary 6.4, Proposition 6.5).</strong> An srg(726,140,22,28) with a spread of 11-cliques would give an srg(804,143,22,26), since a biplane (79,13,2) exists; both rows are open. Links of the type used for m = 9, with a translation-invariant column space and all nonzero singular values of B − (2/m)J equal to m, exist only in characteristic 3, so not for m = 7 or 11. Other links are not excluded.</p>
+  <h3 id="t3-h">Other open rows (Section 7, Table 3)</h3>
+  <p>Theorem 1.2 is a case of a general statement (Proposition 7.1): an exterior on b sites of size h, with d neighbours of each vertex in every other site and two eigenvalues on W, plus a core joined to whole sites, is strongly regular exactly when three matrix equations and a degree condition hold, and then the core-site incidence is a 2-design. The note screens all open rows of Brouwer's table (snapshot of 9 December 2026) with the spectral conditions, integrality, the feasibility of the core and of its block intersections, the Bruck–Ryser–Chowla theorem and, for regular two-graphs, a parity condition. The survivors:</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>open row</th><th>exterior</th><th>core</th></tr></thead>
+    <tbody>
+      <tr><td class="num">(460,99,18,22)</td><td>srg(405,96,18,24) with spread, h = 9</td><td>T(11), biplane (56,11,2); <strong>done</strong></td></tr>
+      <tr><td class="num">(804,143,22,26)</td><td>srg(726,140,22,28) with spread (open)</td><td>T(13), biplane (79,13,2)</td></tr>
+      <tr><td class="num">(576,225,84,90)*</td><td>srg(540,224,88,96) with spread (open), h = 15</td><td>coclique, 2-(36,15,6)</td></tr>
+      <tr><td class="num">(405,196,91,98)</td><td>srg(378,195,96,105) with spread (open)</td><td>coclique, 2-(27,14,7)</td></tr>
+      <tr><td class="num">(672,121,20,22)</td><td>srg(616,120,20,24) with spread (open)</td><td>coclique, 2-(56,11,2)</td></tr>
+      <tr><td class="num">(682,441,280,294)</td><td>srg(651,440,292,308) with spread (open)</td><td>coclique, 2-(31,21,14)</td></tr>
+      <tr><td class="num">(792,441,240,252)</td><td>srg(756,440,250,264) with spread (open)</td><td>coclique, 2-(36,21,12)</td></tr>
+      <tr><td class="num">(989,484,231,242)</td><td>srg(946,483,240,253) with spread (open)</td><td>coclique, 2-(43,22,11)</td></tr>
+      <tr><td class="num">(451,294,189,196)</td><td>complement of a 3-cover of K<sub>99</sub>, c<sub>2</sub> = 30</td><td>QSD 2-(99,36,20), 12, 15 (open)</td></tr>
+      <tr><td class="num">(640,429,288,286)*</td><td>complement of a 3-cover of K<sub>144</sub>, c<sub>2</sub> = 48</td><td>QSD 2-(144,45,20), 12, 15</td></tr>
+      <tr><td class="num">(1029,260,67,65)</td><td>4-cover of K<sub>196</sub>, c<sub>2</sub> = 48</td><td>QSD 2-(196,52,17), 13, 16; core open</td></tr>
+      <tr><td class="num">(855,728,619,624)</td><td>complement of a 7-cover of K<sub>105</sub>, c<sub>2</sub> = 14</td><td>residual of a biplane (121,16,2)</td></tr>
+      <tr><td class="num">(1241,1080,939,945)</td><td>complement of an 8-cover of K<sub>136</sub>, c<sub>2</sub> = 16</td><td>residual of a biplane (154,18,2)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Table 3 of the note: rows open in the snapshot and reachable by Proposition 7.1 after all filters; *: realised after the snapshot by another method (D. Plummer, character triangles and squares, <a href="https://doi.org/10.5281/zenodo.25136847">doi:10.5281/zenodo.25136847</a>). Covers are antipodal distance-regular covers, whose existence is not known to the authors; quasi-symmetric (QSD) cores are named up to complementation, with their intersection numbers. Biplanes with block size 16 or 18 are not known. The srg(540,224,88,96) NU(4,3) has clique number 9, so it has no spread of 15-cliques.</p>
+</section>
+
+<section aria-labelledby="who-h">
+  <div class="eyebrow">Attribution</div>
+  <h2 id="who-h">Who did what</h2>
+  <p>The section “Contributions” of the note, in full: “The construction of Sections 3–5, the spread extension (Theorem 1.2), Theorem 1.3, Corollary 6.3 and Section 7 are due to the first author. The second author proposed the quotient of Theorem 1.1 in his earlier records (Section 1), identified the case m = 3 (Remark 6.1), carried out the independent verification described in the second paragraph of Section 8, and contributed corrections to the text, among them the scope of Proposition 6.5 and the last part of Remark 2.2.” The first author is D. Plummer, the second author A. Kovaľ.</p>
+  <p>The earlier records, as Section 1 of the note describes them: A. Kovaľ's unpublished records of 3–5 December 2026 start from the decomposition of Γ<sub>232</sub> into a core T(9) and 28 classes of twins over the residual of a biplane (37,9,2). For (460,99,18,22) they take the residual of the Gewirtz biplane (56,11,2) as fixed part, with 45 twin classes of size 9, and derive that the twin-class shape forces the core-class incidence to be the residual of a biplane and the classes to be cocliques with two neighbours in every other class. They then searched for exteriors that are covers with a label group of order 9, and that search came back empty; the exterior of the note is not of that form.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <p><strong>D. Plummer's checks (Section 8, first paragraph).</strong> The scripts in <span class="mono">verify/</span> were written from the text of the original package's construction note and do not import its code. They rebuild the biplane twice, check the identities of Section 2, reproduce <span class="mono">srg460_99.g6</span> byte for byte, check 60 random members of the general family (half without the seven-site condition) and 200 random links, decode all parameters of 40 random labelled members, compute automorphism groups and canonical forms with bliss, enumerate the maximal cliques of size at least 9 of all graph files, evaluate the bounds exactly, check Proposition 6.2 on the published graph file of Γ<sub>232</sub> with the 106 re-glued graphs of Corollary 6.3, identify the case m = 3, and run the screen of Section 7.</p>
+  <p><strong>A. Kovaľ's independent verification (Section 8, second paragraph).</strong> The constructions were rebuilt from the text of the note with separate code, without the first author's programs; the file <span class="mono">srg460_99.g6</span> was used only for the final comparison. All verdicts are exact integer or rational computations, and nauty and Traces, in place of bliss, gave a second implementation of the parameter checks, the canonical forms and the automorphism groups. Among the checks: the 40 directions and the uniqueness of the four pencils (an exact cover: the 28 remaining directions contain 27 lines and 156 pencils, and the partition of Table 2 is the only one); 208 links, each satisfying Lemma 3.2(a) and B<sup>T</sup>B = 81P<sub>S′</sub> + 4J, BB<sup>T</sup> = 81P<sub>S</sub> + 4J; the injectivity of the choices, so H = 17,915,904; the explicit rule and 40 random choices in Proposition 3.3 and in Theorem 1.2 at m = 9, all strongly regular; the Gewirtz biplane built three ways (from the Golay code, from the quadratic residue code of length 23 and from the hyperovals of PG(2,4)); the byte-for-byte rebuild of <span class="mono">srg460_99.g6</span>; Lemmas 5.1 and 5.2 on samples; trivial automorphism groups and distinct canonical forms for 13 graphs on 460 and 6 on 405 vertices; the bounds of Theorems 1.1 and 1.3 by exact integer comparison (log<sub>2</sub> 353.377 and 184.416); Proposition 6.2 item by item and Corollary 6.3 with separate random choices; the case m = 3 in two separately written programs; Tables 1 and 3 in exact arithmetic, with their statuses compared with the live table on 23 December 2026. Every proof was re-derived step by step, first in a blind audit that saw only the text of the first version of the note, and again for every passage revised since.</p>
+  <p><strong>Our check of the public deposit, 24 December 2026.</strong> The archive and the PDF of the record match the checksums that Zenodo publishes, and the PDF is the one in <span class="mono">note/</span> of the repository; both checksum lists of the deposit pass (35 of 35 and 12 of 12 files). Our own checker finds all twelve graph files strongly regular with the stated parameters (nine srg(460,99,18,22) files and three srg(405,96,18,24)); the package graph <span class="mono">srg460_99.g6</span> is byte for byte the graph of our rebuild from the text; nauty gives |Aut| = 1 for all twelve files; and the canonical forms show that the nine srg(460,99,18,22) files are six pairwise non-isomorphic graphs, since <span class="mono">standard</span>, <span class="mono">seed1</span> and <span class="mono">seed2</span> in <span class="mono">graphs/</span> are copies of the three graphs of the package, while the three srg(405,96,18,24) files are pairwise non-isomorphic. No code of the repository was run for this check.</p>
+  <p class="muted">As the note says, both authors used models of the same family (Claude Opus 5.5), so the two verifications are independent in code and in sessions, not in model family. The note is a preprint and has not been refereed by a journal.</p>
+</section>
+
+<section aria-labelledby="q-h">
+  <div class="eyebrow">Open</div>
+  <h2 id="q-h">What stays open</h2>
+  <ul>
+    <li><strong>The partial geometry.</strong> Whether a pg(9,10,2) exists is open; none of the new graphs is its point graph.</li>
+    <li><strong>m = 11.</strong> Is there an srg(726,140,22,28) with a spread of 11-cliques? It would give an srg(804,143,22,26). Both rows are open, links of the m = 9 type cannot exist there (Proposition 6.5), and the Krein conditions of the spread scheme do not exclude this case.</li>
+    <li><strong>The other leads of Table 3.</strong> Strongly regular graphs with a spread on 540, 378, 616, 651, 756 and 946 vertices (the last five rows are open; the known srg(540,224,88,96), NU(4,3), has no such spread), antipodal covers of complete graphs, and quasi-symmetric cores such as 2-(99,36,20) with intersection numbers 12 and 15; for (451,294,189,196) the core is forced to be the complement of an srg(154,48,12,16), the open case m = 6 of Table 1.</li>
+    <li><strong>A bound for m = 7.</strong> A lower bound like Theorem 1.1 for srg(232,63,14,18) would need a recognition of the core: there the Delsarte bound is 8 and Γ<sub>232</sub> has 513 Delsarte cliques, so the argument of Lemma 5.1 does not apply as it stands.</li>
+    <li><strong>Beyond the table.</strong> The next case in characteristic 3, m = 27, would need a biplane with block size 29, which is not known.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files and how to rerun</h2>
+  <p>The note, the graph files, the original construction package and the verification scripts are in the repository <a href="https://github.com/dylan-plummer/srg460">github.com/dylan-plummer/srg460</a>, archived on Zenodo as version 1.0, <a href="https://doi.org/10.5281/zenodo.25583249">doi:10.5281/zenodo.25583249</a>. The graph files are not copied to this site.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>path</th><th>contents</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">construct/srg460_99_20261222/</td><td>the original package, unchanged: construction note <span class="mono">proof.tex</span> / <span class="mono">proof.pdf</span>, generator <span class="mono">construct.py</span>, <span class="mono">certificate.py</span>, independent checker <span class="mono">audit.py</span>, the three graphs, <span class="mono">transfer.md</span>, <span class="mono">SHA256SUMS</span></td></tr>
+      <tr><td class="mono">graphs/</td><td>srg(460,99,18,22): <span class="mono">standard</span>, <span class="mono">seed1</span>, <span class="mono">seed2</span> (copies of the package graphs) and <span class="mono">general1..3</span> (general rule); srg(405,96,18,24): <span class="mono">from460_standard</span> (the exterior of the standard graph with site cliques) and <span class="mono">general1..2</span>; graph6, one graph per file, no header</td></tr>
+      <tr><td class="mono">verify/</td><td>independent scripts written from the text of the construction note, and their outputs (<span class="mono">*.out</span>)</td></tr>
+      <tr><td class="mono">note/</td><td><span class="mono">srg460.tex</span>, <span class="mono">srg460.pdf</span> and <span class="mono">figures/</span></td></tr>
+    </tbody>
+  </table></div>
+  <p>From the README:</p>
+  <div class="formula">PY=/path/to/python ./verify_all.sh
+# optionally: KOVAL_G232=/path/to/G232.g6 PY=... ./verify_all.sh</div>
+  <p>This needs Python 3.10 or later with numpy and python-igraph (bliss); a full run takes about five minutes, as the README says. With <span class="mono">KOVAL_G232</span> pointing to the graph file of Γ<sub>232</sub> (on this site: <a href="data/G232.g6">G232.g6</a>, the graph of version 1.0 of the two-orbit paper, listed with the <a href="graphs.html#files-h">files of that paper</a>), the scripts also check Proposition 6.2 and the 106 graphs of Corollary 6.3. A single graph file can be checked with the plain verifier of this site:</p>
+  <div class="formula">$ python3 data/verify_srg.py srg460_99_18_22_standard.g6 460 99 18 22
+srg460_99_18_22_standard.g6 line 1: n=460 OK
+srg460_99_18_22_standard.g6: 1/1 OK</div>
+  <p class="muted">Note, graphs and programs: CC BY 4.0.</p>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Paper</div>
+  <h2 id="cite-h">Citation and AI use</h2>
+  <p>D. Plummer and A. Kovaľ, <em>Strongly regular graphs with parameters (460,99,18,22) from spreads and biplanes</em>, preprint, version 1.0, 23 December 2026, Zenodo, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25583249">doi:10.5281/zenodo.25583249</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25583248">doi:10.5281/zenodo.25583248</a>). Repository: <a href="https://github.com/dylan-plummer/srg460">github.com/dylan-plummer/srg460</a>.</p>
+  <p class="muted">As stated in the note: the construction of the graphs on 460 vertices with the general links (Sections 3 and 4), the clique analysis and the count of Section 5, and the transfer remark behind Proposition 6.5 were found by GPT-6.3 Astra (OpenAI). The first author's own checks, the spread extension and its relation to his srg(405,96,18,24) paper and to the second author's graph on 232 vertices, Theorem 1.3, Corollary 6.3, Section 7, the figures and a first draft of the text were produced with Claude Opus 5.5 (Anthropic); the first author has verified every proof and every computational claim of his part. The second author's part (the independent rebuild and verification, the audit of the proofs, Remark 6.1 and the corrections to the text) was carried out with Claude Opus 5.5 (Anthropic), with code written for it and without the first author's programs; a separate Claude Opus 5.5 session re-derived the proofs blind, from the text alone. The second author directed this work. The second author's records of 3–5 December 2026 were made with Claude Fable (Anthropic). The AI systems are not authors; both authors are responsible for the whole text.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Joint note: <a href="https://doi.org/10.5281/zenodo.25583249">doi:10.5281/zenodo.25583249</a> · Parameter table: <a href="https://aeb.win.tue.nl/graphs/srg/srgtab451-500.html">A. E. Brouwer, v = 451–500</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 24 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

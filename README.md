@@ -136,6 +136,19 @@ automorphisms, joint work and the open questions our papers state:
   Astra; A. Kovaľ contributed the record of earlier attempts, the search that shows that the model has exactly these six
   graphs under two conditions (repeated independently by D. Plummer's programs) and an independent verification
   (page `srg196_75.html`, graphs `data/six_75.g6`).
+- **New graphs, joint work**: more than 2^353 pairwise non-isomorphic srg(460,99,18,22), hence as many with
+  (460,360,282,280), on a row marked "pg(9,10,2)?"; none is the point graph of a pg(9,10,2): D. Plummer and
+  A. Kovaľ, "Strongly regular graphs with parameters (460,99,18,22) from spreads and biplanes", version 1.0 of
+  23 December 2026, published 24 December 2026 (doi:10.5281/zenodo.25583249, all versions
+  doi:10.5281/zenodo.25583248, https://github.com/dylan-plummer/srg460, CC BY 4.0). A spread extension: an
+  srg(m^2(m+1)/2, (m+3)(m-1), 2m, 2m+6) with a spread of m-cliques and a biplane with block size m+2 give an
+  srg((m+1)(m^2+m+2)/2, m(m+2), 2m, 2m+4); for m = 9 the input is an srg(405,96,18,24) on five copies of F_3^4
+  joined along four pencils of PG(3,3) (more than 2^184 such graphs), for m = 7 it is our srg(232,63,14,18),
+  re-glued into at least 106 further graphs with its parameters. As the note states, the construction, the spread
+  extension and the count are D. Plummer's, the graphs on 460 vertices and the count found with GPT-6.3 Astra;
+  A. Kovaľ proposed the quotient in his earlier records, identified the case m = 3, carried out the
+  independent verification of Section 8 and contributed corrections to the text (page `srg460.html`; graph
+  files linked, not copied).
 - **No graph exists, by one uniform condition**: 70 further open complementary pairs with 96 ≤ v ≤ 1288 (the
   Bannai–Munemasa–Venkov lattice method extended to all strongly regular graphs with integral eigenvalues; 28 pairs
   by hand, 42 by enumerations repeated by at least two independent programs), and every parameter set of
@@ -187,6 +200,7 @@ beyond them.
 | `srg1296_nl13.html` | the joint note with D. Plummer: 38 graphs srg(1296,481,172,182) of negative Latin square type |
 | `srg868.html` | the joint note with D. Plummer: more than 2^206 graphs srg(868,300,110,100) over the complement of srg(217,66,15,22) |
 | `srg196_75.html` | the joint note with D. Plummer: six graphs srg(196,75,26,30) on four 7 x 7 rook graphs with reflected links |
+| `srg460.html` | the joint note with D. Plummer: more than 2^353 graphs srg(460,99,18,22) from spreads and biplanes; the spread extension, srg(405,96,18,24), the case m = 7 (our srg(232,63,14,18)), the screen of open rows, verification |
 | `srg232.html`, `srg225_261.html`, `srg640_736.html`, `srg189.html` | the four joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21); (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156); (189,60,27,15) |
 | `gq412.html` | the joint note with D. Plummer: no generalized quadrangle of order (4,12); the row (245,52,3,13) stays open |
 | `drg.html` | the joint note with D. Plummer on distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test |
