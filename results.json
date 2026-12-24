@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -111,15 +111,15 @@
    "id": "books_ramsey",
    "title": "Book and K₂,ₙ Ramsey numbers from conference graphs",
    "type": "corollary",
-   "kind": "exact Ramsey numbers from known conference graphs, no row of the table",
+   "kind": "exact Ramsey numbers from known strongly regular graphs, no row of the table",
    "authors": [
     "A. Kovaľ"
    ],
    "rows": [],
-   "parameters": "R(Bₙ,Bₙ) = R(K₂,ₙ₊₁,K₂,ₙ₊₁) = v+1 with n = (v−1)/4, for the conference graphs on v = 45, 65, 85, 225, 441, 833, 1225 vertices, e.g. R(B₂₀₈,B₂₀₈) = 834; R(K₂,ₙ₋₁,K₂,ₙ) = 4n−4 for 3 ≤ n ≤ 107",
+   "parameters": "R(Bₙ,Bₙ) = R(K₂,ₙ₊₁,K₂,ₙ₊₁) = v+1 with n = (v−1)/4, for the conference graphs on v = 45, 65, 85, 225, 441, 833, 1225 vertices, e.g. R(B₂₀₈,B₂₀₈) = 834; R(K₂,ₙ₋₁,K₂,ₙ) = 4n−4 for 3 ≤ n ≤ 107; v1.1: 17 values R(Bₘ,Bₙ) = v+1 from other srg with 280 < v ≤ 1300, e.g. R(B₁₉₁,B₂₁₈) = 820, and R(K₂,₁₀₁,K₂,₁₂₂) = 443, R(K₂,₁₁₁,K₂,₁₃₃) = 485, R(K₂,₂₇₃,K₂,₃₀₇) = 1157",
    "date": "2026-12-23",
-   "date_precision": "published",
-   "doi": "10.5281/zenodo.25546630",
+   "date_precision": "published (v1.0); v1.1 of 24 Dec 2026",
+   "doi": "10.5281/zenodo.25564757",
    "concept_doi": "10.5281/zenodo.25546629",
    "method_tag": "ramsey-from-conference-graphs",
    "badges": [
@@ -130,11 +130,14 @@
    "brouwer": {
     "mark": null,
     "date": null,
-    "note": "not a row of Brouwer’s table: Ramsey numbers that follow from conference graphs already known, so no row changes; for each conference order the table marks as undecided, the smallest being 145, the corresponding Ramsey numbers stay open"
+    "note": "not a row of Brouwer’s table: Ramsey numbers that follow from strongly regular graphs already known, so no row changes; for each conference order the table marks as undecided, the smallest being 145, the corresponding Ramsey numbers stay open, and so do those of the 16 undecided parameter sets of the book criterion with 280 < v ≤ 1300 and of srg(1090,528,255,256) (v1.1)"
    },
    "page": "books_ramsey.html",
-   "credit": "The theorems are those of the cited authors (Rousseau and Sheehan; Exoo, Harborth and Mengersen; Lortz and Mengersen; Dai and Lin), and the conference graphs are their constructors’ (Mathon; Gritsenko; Verma; the symmetric conference matrices listed by Balonin and Seberry; Kovaľ for 833); the values 66 and 86 were stated earlier by D’Ambrosio and Vergeres and by Mahmud and Saikot. Claude Opus 5.5 (Anthropic) coordinated the literature checks, ran the small arithmetic checks, drafted the note and checked the draft against the sources in a separate pass; the author checked the statements against the primary sources cited, except those the note quotes from Radziszowski’s survey, from Balonin and Seberry and from Dai and Lin, and is responsible for all content.",
-   "summary": "By classical criteria of Rousseau and Sheehan and of Exoo, Harborth and Mengersen, R(Bₙ,Bₙ) ≤ 4n+2 and R(K₂,ₙ₊₁,K₂,ₙ₊₁) ≤ 4n+2, with equality when a conference graph srg(4n+1,2n,n−1,n) exists; for books only then. The note collects the exact values given by the conference graphs of non-prime-power order v ≤ 1300 whose data or construction is public (v = 45, 65, 85, 225, 441, 833, 1225), credits their constructors, and records that 66 and 86 were stated earlier by D’Ambrosio and Vergeres and by Mahmud and Saikot; e.g. R(B₁₁₀,B₁₁₀) = 442 from Mathon’s graph and R(B₂₀₈,B₂₀₈) = 834 from srg(833,416,207,208). From the census of symmetric Hadamard matrices (arXiv:2612.12658) and the Lortz–Mengersen bound, R(K₂,ₙ₋₁,K₂,ₙ) = 4n−4 for 3 ≤ n ≤ 107, extending the range n ≤ 58 of D’Ambrosio and Vergeres. The theorem of Dai and Lin gives R(B₃₃,B₃₃) = 133 and R(B₈₃₃,B₈₃₃) = 3333. For each conference order the table marks as undecided, the smallest being 145, it is open whether the bound is attained."
+   "credit": "The theorems are those of the cited authors (Rousseau and Sheehan; Exoo, Harborth and Mengersen; Lortz and Mengersen; Dai and Lin), and the conference graphs are their constructors’ (Mathon; Gritsenko; Verma; the symmetric conference matrices listed by Balonin and Seberry; Kovaľ for 833); the values 66 and 86 were stated earlier by D’Ambrosio and Vergeres and by Mahmud and Saikot. Version 1.1: the graphs on 442, 483, 484, 875, 1007, 1029, 1155 and 1156 vertices are D. Plummer’s and srg(819,418,217,209) is Fickus, Jasper, Mixon and Peterson’s; the values 324, 496, 528 and 1024 were stated earlier by latenights054, whose gap-three criterion the note uses, and 576, 1024 and 1296 are cases of the family of Rousseau and Sheehan; credits to Kazuya H, C. Hamilton, A. Henriksson and L. Boza (R(C₄,B₃₆) = 51). Claude Opus 5.5 (Anthropic) coordinated the literature checks, ran the small arithmetic checks, drafted the note and the additions of version 1.1 and checked the draft against the sources in a separate pass; the author checked the statements against the primary sources cited, except those the note quotes from Radziszowski’s survey, from Balonin and Seberry and from Dai and Lin, and is responsible for all content.",
+   "summary": "By classical criteria of Rousseau and Sheehan and of Exoo, Harborth and Mengersen, R(Bₙ,Bₙ) ≤ 4n+2 and R(K₂,ₙ₊₁,K₂,ₙ₊₁) ≤ 4n+2, with equality when a conference graph srg(4n+1,2n,n−1,n) exists; for books only then. The note collects the exact values given by the conference graphs of non-prime-power order v ≤ 1300 whose data or construction is public (v = 45, 65, 85, 225, 441, 833, 1225), credits their constructors, and records that 66 and 86 were stated earlier by D’Ambrosio and Vergeres and by Mahmud and Saikot; e.g. R(B₁₁₀,B₁₁₀) = 442 from Mathon’s graph and R(B₂₀₈,B₂₀₈) = 834 from srg(833,416,207,208). From the census of symmetric Hadamard matrices (arXiv:2612.12658) and the Lortz–Mengersen bound, R(K₂,ₙ₋₁,K₂,ₙ) = 4n−4 for 3 ≤ n ≤ 107, extending the range n ≤ 58 of D’Ambrosio and Vergeres. The theorem of Dai and Lin gives R(B₃₃,B₃₃) = 133 and R(B₈₃₃,B₈₃₃) = 3333. For each conference order the table marks as undecided, the smallest being 145, it is open whether the bound is attained. Version 1.1 adds off-diagonal values from strongly regular graphs that are not conference graphs: with the bound of Lortz and Mengersen, R(K₂,₁₀₁,K₂,₁₂₂) = 443, R(K₂,₁₁₁,K₂,₁₃₃) = 485 and R(K₂,₂₇₃,K₂,₃₀₇) = 1157 from graphs of D. Plummer constructed in 2026; with the bound of Rousseau and Sheehan, 17 values R(Bₘ,Bₙ) = v+1 with 280 < v ≤ 1300, among them R(B₁₉₁,B₂₁₈) = 820, implied since 2016 by a graph of Fickus, Jasper, Mixon and Peterson, and five values from graphs of D. Plummer; and an explicit colouring for R(C₄,B₃₆) = 51 (L. Boza) from the Hoffman–Singleton graph.",
+   "other_dois": {
+    "v1.0": "10.5281/zenodo.25546630"
+   }
   },
   {
    "id": "cover_pijoin",
@@ -389,7 +392,7 @@
   },
   {
    "id": "steiner22_hetman",
-   "title": "Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs",
+   "title": "Twenty-four Steiner systems S(2,8,v) and S(2,9,v) from recent designs",
    "type": "joint",
    "kind": "construction (Steiner systems, no row of the table)",
    "authors": [
@@ -397,11 +400,11 @@
     "I. Hetman"
    ],
    "rows": [],
-   "parameters": "S(2,8,v) for v = 1793, 1961, 2577, 2913; S(2,9,v) for eighteen orders from 873 to 16497",
+   "parameters": "S(2,8,v) for v = 1793, 1961, 2577, 2913; S(2,9,v) for twenty orders from 873 to 16497",
    "date": "2026-12-13",
-   "date_precision": "published",
-   "doi": "10.5281/zenodo.25137352",
-   "concept_doi": null,
+   "date_precision": "published (v1.0); v1.1 of 24 Dec 2026",
+   "doi": "10.5281/zenodo.25601105",
+   "concept_doi": "10.5281/zenodo.25137351",
    "method_tag": "recursive-steiner-constructions",
    "badges": [
     "computer-assisted",
@@ -416,8 +419,11 @@
     "note": "no row decided: the block graphs have at least 10,573 vertices, beyond the table (v ≤ 1300)"
    },
    "page": "steiner22.html",
-   "credit": "The main ingredients are I. Hetman’s designs S(2,8,225), S(2,9,289) and S(2,9,369).",
-   "summary": "Explicit block lists of Steiner systems at 22 orders listed as undecided in the sources that reflect the Handbook of Combinatorial Designs (2007): S(2,8,v) for v = 1793, 1961, 2577, 2913 and S(2,9,v) for eighteen orders from 873 to 16497. The order 873 comes from twelve relative difference starters; the other twenty-one from standard recursive constructions whose main ingredients are I. Hetman’s S(2,8,225), S(2,9,289) and S(2,9,369) and MOLS published since 2019. Every block list checked by two independent programs."
+   "credit": "The main ingredients are I. Hetman’s designs S(2,8,225), S(2,9,289) and S(2,9,369). Version 1.1: V. S. T. Veeraganti pointed out the answers to both questions of version 1.0 (GitHub issue Ihromant/math-utils#1 and his note of 24 December 2026), printed the six base blocks of the cyclic S(2,9,433) first and corrected the statement on 15057; the S(2,9,433) comes from an evenly distributed set of the SageMath database (433 is listed by Greig 2000, from constructions of Abel and Buratti); the S(2,9,1449) is the corrected construction of Buratti and Zuanni (1998, 2000 addendum), and the recursions for 13753, 13833, 13969 and 15057 are Du’s (1994).",
+   "summary": "Explicit block lists of Steiner systems at 24 orders listed as undecided in the sources that reflect the Handbook of Combinatorial Designs (2007): S(2,8,v) for v = 1793, 1961, 2577, 2913 and S(2,9,v) for twenty orders from 873 to 16497. The order 873 comes from twelve relative difference starters; the other twenty-three from standard recursive constructions whose main ingredients are I. Hetman’s S(2,8,225), S(2,9,289) and S(2,9,369) and MOLS published since 2019. Every block list checked by at least two independent programs. Version 1.1 adds S(2,9,4321) and S(2,9,6913), built with a cyclic S(2,9,433) from the SageMath database, and answers both questions of version 1.0: the corrected S(2,9,1449) of Buratti and Zuanni with recursions of Du settles 13753, 13833, 13969 and 15057 (not built); the statement of version 1.0 on 15057 is corrected.",
+   "other_dois": {
+    "v1.0": "10.5281/zenodo.25137352"
+   }
   },
   {
    "id": "yip_conference_units",

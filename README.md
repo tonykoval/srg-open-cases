@@ -46,10 +46,15 @@ automorphisms, joint work and the open questions our papers state:
   `conference_units.html`). It continues srg(833,416,207,208); the template is due to J. Yip. No row of Brouwer's
   table changes (all new orders are above 1300).
 - **Joint dataset, Steiner systems**: explicit block lists of Steiner systems S(2,8,v) for v = 1793, 1961, 2577, 2913
-  and S(2,9,v) for eighteen orders from 873 to 16497, each listed as undecided in the sources that reflect the
-  Handbook of Combinatorial Designs (2007): A. Kovaľ and I. Hetman, 13 December 2026 (doi:10.5281/zenodo.25137352;
-  page `steiner22.html`). The main ingredients are I. Hetman's S(2,8,225), S(2,9,289) and S(2,9,369). No row of
-  Brouwer's table changes (the block graphs have at least 10,573 vertices).
+  and S(2,9,v) for twenty orders from 873 to 16497, each listed as undecided in the sources that reflect the
+  Handbook of Combinatorial Designs (2007): A. Kovaľ and I. Hetman, 13 December 2026 (twenty-two designs,
+  doi:10.5281/zenodo.25137352); version 1.1 of 24 December 2026, "Twenty-four Steiner systems S(2,8,v) and S(2,9,v)
+  from recent designs" (doi:10.5281/zenodo.25601105; page `steiner22.html`). The main ingredients are I. Hetman's
+  S(2,8,225), S(2,9,289) and S(2,9,369). Version 1.1 adds S(2,9,4321) and S(2,9,6913), built with a cyclic
+  S(2,9,433) from the SageMath database, and answers the two questions of version 1.0, as V. S. T. Veeraganti pointed
+  out: the corrected S(2,9,1449) of Buratti and Zuanni (1998, 2000) with recursions of Du (1994) settles 13753,
+  13833, 13969 and 15057 (not built); the statement of version 1.0 on 15057 is corrected. No row of Brouwer's table
+  changes (the block graphs have at least 10,573 vertices).
 - **Directed strongly regular graph, no row of the table**: a directed strongly regular graph (Duval) with parameters
   (85,18,6,3,4), and hence one with (85,66,54,51,52), both marked "?" in the DSRG table of A. E. Brouwer and
   S. A. Hobart on 21 December 2026: A. Kovaľ, published 21 December 2026 (doi:10.5281/zenodo.25489524; page
@@ -65,7 +70,8 @@ automorphisms, joint work and the open questions our papers state:
   row met. Construction and first proof by JetBrains Junie with GPT-6.3 Astra; checks, literature comparison and note
   with Claude; blind audit confirmed theorem and instance.
 - **Ramsey numbers, a corollary note, no row of the table**: book and K_{2,n} Ramsey numbers from conference graphs:
-  A. Kovaľ, published 23 December 2026 (doi:10.5281/zenodo.25546630; page `books_ramsey.html`). By the classical
+  A. Kovaľ, published 23 December 2026 (doi:10.5281/zenodo.25546630), version 1.1 of 24 December 2026
+  (doi:10.5281/zenodo.25564757; page `books_ramsey.html`). By the classical
   criteria of Rousseau and Sheehan and of Exoo, Harborth and Mengersen, a conference graph srg(4n+1,2n,n-1,n) gives
   R(B_n,B_n) = R(K_{2,n+1},K_{2,n+1}) = 4n+2. The note collects the values from the conference graphs of
   non-prime-power order whose data or construction is public and credits their constructors (Mathon 45 and 441,
@@ -74,7 +80,13 @@ automorphisms, joint work and the open questions our papers state:
   From the census of symmetric Hadamard matrices (arXiv:2612.12658), R(K_{2,n-1},K_{2,n}) = 4n-4 for 3 <= n <= 107,
   extending the range n <= 58 of D'Ambrosio and Vergeres; through the theorem of Dai and Lin, R(B_33,B_33) = 133 and
   R(B_833,B_833) = 3333; for each open conference order, the smallest 145, it is open whether the bound 4n+2 is
-  attained. The theorems are those of the cited authors; not a new graph.
+  attained. Version 1.1 adds values from strongly regular graphs that are not conference graphs: with the bound of
+  Lortz and Mengersen, R(K_{2,101},K_{2,122}) = 443, R(K_{2,111},K_{2,133}) = 485 and R(K_{2,273},K_{2,307}) = 1157
+  from graphs of D. Plummer of 2026; with the bound of Rousseau and Sheehan, 17 values R(B_m,B_n) = v+1 with
+  280 < v <= 1300 (e.g. R(B_191,B_218) = 820, implied since 2016 by a graph of Fickus, Jasper, Mixon and Peterson;
+  five values from graphs of D. Plummer; 324, 496, 528 and 1024 stated earlier by latenights054); the undecided
+  parameter sets of the same kind; and the Hoffman–Singleton graph as an explicit colouring for R(C_4,B_36) = 51
+  (L. Boza). The theorems are those of the cited authors; not a new graph.
 - **Symmetric designs, a corollary note, no row of the table**: two symmetric designs of order 49: A. Kovaľ,
   published 23 December 2026 (doi:10.5281/zenodo.25565799; page `designs49.html`). An srg(v,k,lambda,lambda) is a
   symmetric 2-(v,k,lambda) design with a polarity without absolute points, and for an srg(v,k-1,lambda-2,lambda) the
@@ -178,10 +190,10 @@ beyond them.
 | `srg232.html`, `srg225_261.html`, `srg640_736.html`, `srg189.html` | the four joint nonexistence papers with D. Plummer: (232,77,36,20); (225,96,51,33) and (261,84,39,21); (640,243,66,108), (690,273,80,126), (726,300,95,144) and (736,315,106,156); (189,60,27,15) |
 | `gq412.html` | the joint note with D. Plummer: no generalized quadrangle of order (4,12); the row (245,52,3,13) stays open |
 | `drg.html` | the joint note with D. Plummer on distance-regular graphs and Q-polynomial schemes excluded by the 2-adic frame test |
-| `steiner22.html` | the joint dataset with I. Hetman: twenty-two Steiner systems S(2,8,v) and S(2,9,v), constructions, credit, status sources, verification, open questions, files |
+| `steiner22.html` | the joint dataset with I. Hetman: twenty-four Steiner systems S(2,8,v) and S(2,9,v) (version 1.1; the file name is kept from version 1.0), constructions, what version 1.1 adds, credit, status sources, verification, the questions of version 1.0 and their answers, files |
 | `dsrg85.html` | the directed strongly regular graph (85,18,6,3,4): construction table, properties, how it was found and verified, status in the Brouwer–Hobart DSRG table, files, citation |
 | `cover_pijoin.html` | the covering version of the π-join: theorem, the infinite family from DSRG(85,18,6,3,4), census of other seeds, literature compared, verification, citation |
-| `books_ramsey.html` | the note on book and K_{2,n} Ramsey numbers from conference graphs: the criteria, the table of values with the constructors of the graphs, K_{2,n-1} versus K_{2,n}, the two values through Dai and Lin, the open conference orders, credit, verification, citation |
+| `books_ramsey.html` | the note on book and K_{2,n} Ramsey numbers from conference graphs: the criteria, the table of values with the constructors of the graphs, K_{2,n-1} versus K_{2,n}, the two values through Dai and Lin, the open conference orders, the values of version 1.1 from other strongly regular graphs (K_{2,n-s} versus K_{2,n}, off-diagonal books, quadrilateral versus books), credit, verification, citation |
 | `cayley_open_rows.html` | the note on six open rows with no Cayley graph: the theorem, the rows and the evidence group by group, the proofs for order 343 and the computation for SmallGroup(343,3) with its control, orders 375, 495 and 875, the (351,126,45) difference set and the classical graph, what stays open, credit, verification with a short program, files, citation |
 | `designs49.html` | the note on two symmetric designs of order 49: the correspondence with strongly regular graphs, the 18 + 8 designs with their automorphism groups, polarities and certificate, the four further srg(280,63,14,14), the point-primitive case, the fifteen parameter sets of order 49, credit, related papers, verification with a short program, files, citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
@@ -294,7 +306,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, New strongly regular graphs of negative Latin square type NL_13(36) | [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712) |
 | A. Kovaľ and D. Plummer, Line-matching strongly regular graphs over GF(Q)^2: uniformity, obstructions, and Cayley graphs on the Frobenius group 2^8:3 | [10.5281/zenodo.24841496](https://doi.org/10.5281/zenodo.24841496) |
 | A. Kovaľ and J. Yip, Conference graphs from signed weighing-matrix units | [10.5281/zenodo.25087381](https://doi.org/10.5281/zenodo.25087381) |
-| A. Kovaľ and I. Hetman, Twenty-two Steiner systems S(2,8,v) and S(2,9,v) from recent designs | [10.5281/zenodo.25137352](https://doi.org/10.5281/zenodo.25137352) |
+| A. Kovaľ and I. Hetman, Twenty-four Steiner systems S(2,8,v) and S(2,9,v) from recent designs (v1.1; v1.0 "Twenty-two ...": 10.5281/zenodo.25137352) | [10.5281/zenodo.25601105](https://doi.org/10.5281/zenodo.25601105) |
 | D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (868,300,110,100) | [10.5281/zenodo.25233831](https://doi.org/10.5281/zenodo.25233831) |
 | D. Plummer and A. Kovaľ, Four strongly regular graphs excluded by theta series of even unimodular lattices | [10.5281/zenodo.25258056](https://doi.org/10.5281/zenodo.25258056) |
 | D. Plummer and A. Kovaľ, Strongly regular graphs with parameters (196,75,26,30) | [10.5281/zenodo.25301633](https://doi.org/10.5281/zenodo.25301633) |
@@ -302,7 +314,7 @@ sets of the full archive that are not copied here.
 | D. Plummer and A. Kovaľ, There is no generalized quadrangle of order (4,12) | [10.5281/zenodo.25393020](https://doi.org/10.5281/zenodo.25393020) |
 | A directed strongly regular graph with parameters (85,18,6,3,4) | [10.5281/zenodo.25489524](https://doi.org/10.5281/zenodo.25489524) |
 | A covering version of the π-join and infinite families of directed strongly regular graphs | [10.5281/zenodo.25501897](https://doi.org/10.5281/zenodo.25501897) |
-| Book and K_{2,n} Ramsey numbers from conference graphs | [10.5281/zenodo.25546630](https://doi.org/10.5281/zenodo.25546630) |
+| Book and K_{2,n} Ramsey numbers from conference graphs (v1.1; v1.0: 10.5281/zenodo.25546630) | [10.5281/zenodo.25564757](https://doi.org/10.5281/zenodo.25564757) |
 | Two symmetric designs of order 49 | [10.5281/zenodo.25565799](https://doi.org/10.5281/zenodo.25565799) |
 | No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices | [10.5281/zenodo.25577077](https://doi.org/10.5281/zenodo.25577077) |
 
