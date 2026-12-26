@@ -111,6 +111,18 @@ automorphisms, joint work and the open questions our papers state:
   on that group were known from Drisko and from Davis, Polhill, Smith, Swartz and Webster) and a proof that the
   classical srg(351,126,45,45) is not a Cayley graph. The partial difference sets on the cells 273, 505 and 755 of
   Nelson and Swartz are K. Kumar's (GSI-R-0021). All six rows stay "?": non-Cayley graphs are not touched.
+- **Restriction on resolvable designs, no row of the table**: resolution-preserving automorphisms of a resolvable
+  2-(45,5,1) design: A. Kovaľ, published 26 December 2026 (doi:10.5281/zenodo.25642750; page `rbibd45.html`). No
+  RBIBD(45,5,1) (a resolvable Steiner system S(2,5,45)) has an automorphism of order 5 that maps one of its
+  resolutions to itself; with Gibbons and Mathon (1987), who exclude order 11 for every S(2,5,45), the
+  resolution-preserving group has order 2^a 3^b. Whether an RBIBD(45,5,1) exists is open; after the designs of
+  A. Karabatakis and C. Nelson on 345, 465 and 645 points (20 December 2026) it is the last open case of R. J. R.
+  Abel's list for block size 5. A hand reduction to four cases (re-derived, audited blind by JetBrains Junie with
+  GPT-6.3 Astra) and an exact two-stage computation (orbit matrices, then completion), done in every case by two
+  independent implementations that agree (case A: 15,504 classes, all INFEASIBLE for CP-SAT and for an exact search
+  in C); no DRAT/LRAT certificate, and no positive control of the target's own shape can exist (q = 5 with two class
+  cycles forces v = 45). Conditional: if V. Krčadinac's classification (2004) of the S(2,5,45) with an automorphism
+  of order 5 is complete, no RBIBD(45,5,1) has one at all. Orders 2 and 3 stay open.
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -210,6 +222,7 @@ beyond them.
 | `books_ramsey.html` | the note on book and K_{2,n} Ramsey numbers from conference graphs: the criteria, the table of values with the constructors of the graphs, K_{2,n-1} versus K_{2,n}, the two values through Dai and Lin, the open conference orders, the values of version 1.1 from other strongly regular graphs (K_{2,n-s} versus K_{2,n}, off-diagonal books, quadrilateral versus books), credit, verification, citation |
 | `cayley_open_rows.html` | the note on six open rows with no Cayley graph: the theorem, the rows and the evidence group by group, the proofs for order 343 and the computation for SmallGroup(343,3) with its control, orders 375, 495 and 875, the (351,126,45) difference set and the classical graph, what stays open, credit, verification with a short program, files, citation |
 | `designs49.html` | the note on two symmetric designs of order 49: the correspondence with strongly regular graphs, the 18 + 8 designs with their automorphism groups, polarities and certificate, the four further srg(280,63,14,14), the point-primitive case, the fifteen parameter sets of order 49, credit, related papers, verification with a short program, files, citation |
+| `rbibd45.html` | the note on resolution-preserving automorphisms of a resolvable 2-(45,5,1) design: the theorem, its scope and the conditional statement, the status of RBIBD(45,5,1), the reduction to four cases and the two-stage model, the results per case, the two implementations and the controls, Krčadinac's classification, order 11, what stays open, credit, related papers, verification with the cheap commands of the record, files, citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
@@ -331,6 +344,7 @@ sets of the full archive that are not copied here.
 | Book and K_{2,n} Ramsey numbers from conference graphs (v1.1; v1.0: 10.5281/zenodo.25546630) | [10.5281/zenodo.25564757](https://doi.org/10.5281/zenodo.25564757) |
 | Two symmetric designs of order 49 | [10.5281/zenodo.25565799](https://doi.org/10.5281/zenodo.25565799) |
 | No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices | [10.5281/zenodo.25577077](https://doi.org/10.5281/zenodo.25577077) |
+| Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design | [10.5281/zenodo.25642750](https://doi.org/10.5281/zenodo.25642750) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

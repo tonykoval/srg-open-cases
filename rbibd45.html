@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design</title>
+<meta name="description" content="A. Kovaľ (Zenodo, 26 December 2026, CC BY 4.0): no resolvable 2-(45,5,1) design, RBIBD(45,5,1), has an automorphism of order 5 that maps one of its resolutions to itself; with Gibbons and Mathon (1987) the resolution-preserving group has order 2^a 3^b. A hand reduction to four cases and an exact two-stage computation, done in every case by two independent implementations that agree; the hand reduction audited blind. The existence of an RBIBD(45,5,1), the last open case for block size 5, stays open.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="cayley_open_rows.html">No Cayley graph on six open rows<small>343, 375, 495 and 875 vertices; the rows stay open</small></a><a href="gq.html">Generalized quadrangles</a><a href="rbibd45.html" aria-current="page">Resolvable 2-(45,5,1) designs<small>no automorphism of order 5 preserving a resolution; no row of the table</small></a><div class="gh">Corollaries</div><a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a><a href="designs49.html">Symmetric designs of order 49<small>2-(280,63,14) and 2-(261,65,16); no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg460.html"><span class="pm">(460, 99, 18, 22)</span><small>more than 2³⁵³ graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-four Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Resolvable designs · automorphisms · a restriction; not a row of Brouwer's table</div>
+<h1>Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A note of Anton Kovaľ, version 1.0, Zenodo, 26 December 2026, shows that no resolvable 2-(45,5,1) design has an automorphism of order 5 that maps one of its resolutions to itself. Whether a resolvable 2-(45,5,1) design exists at all, an RBIBD(45,5,1), that is, a resolvable Steiner system S(2,5,45), is open: after the constructions of December 2026 for 345, 465 and 645 points it is the only open case of the existence problem for resolvable designs with block size 5 and index 1, and the smallest open parameter set for resolvable designs in the tables. The note does not decide existence. Together with the theorem of P. B. Gibbons and R. Mathon (1987), who exclude automorphisms of order 11 of every S(2,5,45), it shows that the group of automorphisms of a resolved RBIBD(45,5,1) that map the resolution to itself has order 2<sup>a</sup>3<sup>b</sup>. A design is not a row of Brouwer's table of strongly regular graphs, so no row changes and this site's <a href="map.html">map</a> is unchanged.</p>
+  <div class="chips">
+    <span class="chip">no resolution-preserving automorphism of order 5</span>
+    <span class="chip">with Gibbons and Mathon: the group has order 2<sup>a</sup>3<sup>b</sup></span>
+    <span class="chip">existence of an RBIBD(45,5,1) stays open</span>
+    <span class="chip">two independent implementations in every case</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25642750">doi:10.5281/zenodo.25642750</a>
+    <span class="chip">preprint, version 1.0 · 10 pages · CC BY 4.0</span>
+    <span class="chip">AI-assisted; blind audit of the reduction; not peer-reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-res" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">resolvable 2-(45,5,1) designs, RBIBD(45,5,1), i.e. resolvable Steiner systems S(2,5,45): 45 points, 99 blocks, 11 parallel classes of 9 blocks</dd></div>
+<div><dt>Result</dt><dd>Restriction · no automorphism of order 5 that preserves a resolution; existence open, no row of the table</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>26 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25642750">10.5281/zenodo.25642750</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>not a row of Brouwer’s table: resolvable designs, so no row changes; the existence of an RBIBD(45,5,1) stays open</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">parts by hand</span><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">blind audit</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25642750">Paper and data</a><a href="papers.html#rbibd-h">Cite</a><a href="verify.html#vrbibd45">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">The result</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Resolvable designs</dt><dd>A 2-(v,k,1) design is a set of v points with a family of k-subsets, the blocks, such that every pair of points lies in exactly one block. A parallel class is a set of blocks that partitions the points; a resolution is a partition of all blocks into parallel classes; the design is resolvable, an RBIBD(v,k,1), if it has one. For v = 45 and k = 5 there are 99 blocks, 11 through each point, and a resolution has 11 classes of 9 blocks. An automorphism σ of a design D maps every resolution of D to a resolution, not necessarily to the same one; it is an automorphism of the resolved design (D,R) when σ(R) = R, that is, when it permutes the parallel classes of R (it need not fix any of them). These form the group Aut(D,R) ≤ Aut(D).</dd></div><div><dt>Theorem 1.1</dt><dd>Let D be a resolvable 2-(45,5,1) design and R any resolution of D. No automorphism of D of order 5 maps R to itself, that is, 5 does not divide |Aut(D,R)|. Hence every prime divisor of |Aut(D,R)| is 2 or 3, and Aut(D,R) is solvable.</dd></div><div><dt>Scope</dt><dd>The theorem concerns automorphisms that map a resolution to itself. It does not exclude an automorphism of order 5 of the design that maps none of its resolutions to itself (Remark 1.3); such an automorphism would permute the resolutions in cycles of five. This does happen in small cases: the Steiner triple system of the points and lines of PG(3,2) has 240 resolutions, each with a stabiliser of order 168 in its automorphism group PGL(4,2) of order 20,160, so none of its 1,344 elements of order 5 maps a resolution to itself.</dd></div><div><dt>Corollary 1.4</dt><dd>If 5<sup>a</sup> is the largest power of 5 dividing |Aut(D)|, then 5<sup>a</sup> divides the number of resolutions of D. In particular, a resolvable 2-(45,5,1) design with an automorphism of order 5 has at least five resolutions, which that automorphism permutes in cycles of length 5.</dd></div><div><dt>Proposition 1.2</dt><dd>A stronger statement by a different route, conditional: if V. Krčadinac's classification (PhD thesis, 2004, Theorem 2.28) of the S(2,5,45) with an automorphism of order 5 is complete as stated, then no resolvable 2-(45,5,1) design has an automorphism of order 5 at all, whether or not it maps a resolution to itself, and every prime divisor of |Aut(D)| is 2 or 3. The classification is quoted, not recomputed; the note checks that none of its three designs is resolvable.</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="st-h">
+  <div class="eyebrow">Status</div>
+  <h2 id="st-h">Why 45 points</h2>
+  <p>The necessary condition for an RBIBD(v,5,1) is v ≡ 5 (mod 20). As the note reads the sources (on 22–25 December 2026):</p>
+  <ul>
+    <li><strong>R. J. R. Abel</strong> (2007, Theorem 3.3): an RBIBD(v,5,1) exists for every v ≡ 5 (mod 20) except possibly v ∈ {45, 345, 465, 645}; the same list stands in A. Miller, I. Valkov and R. J. R. Abel (2025/2026).</li>
+    <li><strong>A. Karabatakis</strong> (Zenodo, 20 December 2026) and <strong>C. Nelson</strong> (GitHub, 20 December 2026) give RBIBD(v,5,1) for v = 345, 465 and 645; the note's own checker passes the three designs of Karabatakis and Nelson's design on 345 points. So v = 45 is the only open case for k = 5, λ = 1.</li>
+    <li><strong>D. Dumičić Danilović</strong> (2018), citing the table of R. Mathon and A. Rosa: “The smallest parameter set for which the existence question of a resolvable BIBD is still open is (45, 5, 1).”</li>
+    <li><strong>M. Kiermaier, V. Krčadinac and A. Wassermann</strong> (2025): there exist at least 1072 non-isomorphic S(2,5,45); the list is on Krčadinac's web page. The note's check of 22 December 2026, an exact enumeration of all parallel classes: none of the 1,072 is resolvable, 870 have no parallel class at all, and none has more than two pairwise disjoint ones.</li>
+    <li><strong>P. B. Gibbons and R. Mathon</strong> (1987), and again Krčadinac's thesis (2004, Proposition 2.27): no S(2,5,45) has an automorphism of order 11. This concerns automorphisms of the design, so it excludes order 11 from Aut(D) and hence from every Aut(D,R).</li>
+    <li><strong>I. Hetman, T. Banakh and A. Ravsky</strong> (2025): there are no 1-rotational designs for (v,k) = (45,5), among others; <strong>R. J. R. Abel and M. Greig</strong> (1997) note that one of their constructions of RBIBD(4p+1,5,1) fails for p = 11. Neither is an exclusion of RBIBD(45,5,1); both cases also follow from Gibbons and Mathon.</li>
+  </ul>
+  <p>A search of arXiv, Zenodo, GitHub and the web on 22, 24 and 25 December 2026 found no construction or exclusion of an RBIBD(45,5,1), and no study of automorphisms of an RBIBD(45,5,1) or of an S(2,5,45) beyond those listed.</p>
+</section>
+
+<section aria-labelledby="pr-h">
+  <div class="eyebrow">The proof</div>
+  <h2 id="pr-h">A hand reduction to four cases, then two exact stages</h2>
+  <ul>
+    <li><strong>Prime orders (Lemma 2.1).</strong> An automorphism of prime order q of an S(2,5,45) has q ∈ {2, 3, 5, 11}; for q = 11 it fixes exactly one point, and for q = 5 it fixes 0 or 5 points, and the 5 fixed points then form a block.</li>
+    <li><strong>The fixed class (Lemma 3.1).</strong> Let σ of order 5 map the resolution R to itself. Then σ maps exactly one parallel class C<sub>0</sub> to itself, and the other ten classes form two 5-cycles; all blocks fixed by σ lie in C<sub>0</sub>, which contains 4 or 9 of them.</li>
+    <li><strong>Cases A–D (Lemma 3.2).</strong> A: no fixed point, C<sub>0</sub> consists of 4 point orbits and 5 blocks that meet each of the other 5 orbits in one point. B: no fixed point, C<sub>0</sub> consists of the 9 point orbits. C: 5 fixed points, C<sub>0</sub> consists of the fixed block, 3 point orbits and 5 such transversal blocks. D: 5 fixed points, C<sub>0</sub> consists of the fixed block and the 8 point orbits. One class from each 5-cycle gives 18 base blocks, whose orbits with C<sub>0</sub> are all 99 blocks (Lemma 3.3).</li>
+    <li><strong>Stage 1, orbit matrices (Proposition 4.1).</strong> The orbit matrix records how many points of each orbit lie in each of the 18 base blocks. Counting the pairs in each orbit of pairs gives conditions (N1)–(N4) on its rows and columns, including exact inner products of any two rows.</li>
+    <li><strong>Stage 2, completion (Proposition 4.2).</strong> An orbit matrix is completed by choosing, for each nonzero entry, which points of the orbit the block contains. Conditions (F1)–(F3) say exactly when the developed blocks with C<sub>0</sub> form a 2-(45,5,1) design with a resolution preserved by σ; every (D,R,σ) arises in this way, in one of the cases A–D. Symmetries that do not change whether a matrix can be completed (Lemma 4.3) are divided out: matrices are listed up to permutations of rows of one kind, of columns inside a base class and of the two base classes, and the completion fixes the translations that the lemma allows, one point in a few chosen blocks.</li>
+  </ul>
+  <p>The results per case (Table 1 of the note). All searches are complete; no matrix gave FEASIBLE or UNKNOWN.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>case</th><th>fixed points, fixed blocks</th><th>orbit matrices</th><th>search nodes</th><th>classes</th><th>INFEASIBLE</th><th>second implementation</th></tr></thead>
+    <tbody>
+      <tr><td>A</td><td class="num">0, 4</td><td class="num">618,083</td><td class="num">4.1 · 10<sup>10</sup></td><td class="num">15,504</td><td class="num">15,504</td><td>the same 15,504 classes; 15,504 INFEASIBLE, class by class in agreement</td></tr>
+      <tr><td>B</td><td class="num">0, 9</td><td class="num">19,994</td><td class="num">7.8 · 10<sup>7</sup></td><td class="num">58</td><td class="num">58</td><td>the same 58 classes; 58 INFEASIBLE</td></tr>
+      <tr><td>C</td><td class="num">5, 4</td><td class="num">0</td><td class="num">7.3 · 10<sup>6</sup></td><td>–</td><td>–</td><td>0 matrices</td></tr>
+      <tr><td>D</td><td class="num">5, 9</td><td class="num">0</td><td class="num">4.8 · 10<sup>5</sup></td><td>–</td><td>–</td><td>0 matrices</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="ctl-h">
+  <div class="eyebrow">Implementations and controls</div>
+  <h2 id="ctl-h">Two independent implementations in every case</h2>
+  <ul>
+    <li><strong>First implementation.</strong> Stage 1: <span class="mono">om2.c</span>, which builds the orbit matrices row by row with exact inner products and a double-lex order, and classes by canonical labelling with nauty <span class="mono">labelg</span> of a coloured gadget graph. Stage 2: <span class="mono">fill.py</span>, a CP-SAT model with Boolean variables only, one worker, fixed seed, a limit of 60 s per matrix (600 s in case B); a FEASIBLE answer would be developed and checked from the definition before being reported. In case A the 15,504 classes were filled on 24 December 2026 at home (classes 0–3090) and on 25 December 2026 on a server (classes 3091–15503, 20 workers, after a gate that re-ran the controls); the longest class took 26.3 s, below the limit, and the merged verdict file was recounted: 15,504 distinct classes, each INFEASIBLE once.</li>
+    <li><strong>Second implementations</strong>, written by separate agents from the statements of the model, not from the first programs. Case A, stage 1: <span class="mono">recount_A.py</span>, orderly generation with its own canonical form (no nauty), computed in three ways that agree; it gives the same 15,504 classes, with the same partition of the 618,083 matrices as the nauty class map, and a rerun is byte-identical. Case A, stage 2: <span class="mono">rcfill.c</span>, an exact depth-first search in C with no solver library and no node limit: 15,504 INFEASIBLE, 0 FEASIBLE, 0 incomplete, in 2,244 CPU-seconds, in agreement with CP-SAT on every class; the two find different classes hard, and on a pilot of 224 classes a third engine (exact cover by dancing links) agreed on two samples of 30. Case B: <span class="mono">s1b.c</span> and the exact search <span class="mono">fillB.c</span> (no CP-SAT). Cases C and D: <span class="mono">cd_reduced.py</span>, a reformulation stated and audited for q = 5, whose first row ranges over all four of its symmetry orbits (19,264 nodes in case D and 96,016 in case C, 0 solutions).</li>
+    <li><strong>Positive controls.</strong> The programs take the prime q = k, the number t of class cycles and the number of orbits, and were run unseeded on resolved designs with a resolution-preserving automorphism of order q of the same kind: AG(2,5) with q = 5, t = 1, in the shapes of cases A and D (one matrix each, completed, equal to the matrix computed directly from the plane); the Kirkman triple system KTS(15) of the lines of PG(3,2) with q = 3, t = 2 (case C: 18 matrices in 2 classes, all completable, among them the expected one); and KTS(21) with q = 3, t = 3 (case B: 48,187 matrices in 182 classes, of which exactly 3 complete, the same 3 for <span class="mono">fillB.c</span>; case D: 4,378 matrices in 100 classes, 25 complete).</li>
+  </ul>
+  <p><strong>Limits, as the note states them.</strong> No certificate such as a DRAT or LRAT proof of the INFEASIBLE verdicts was produced or checked: they rest on two complete searches by different methods that agree class by class. No positive control has the target's own shape, and none can: in this model v = 1 + 4(1 + 5t) for q = 5, so q = 5 with two class cycles forces v = 45. By the standard with which we grade our own computations, which asks for a control in the target's regime, the computational part of the proof is complete and doubly implemented, but not controlled in its own regime. The hand part was re-derived by a second reader and audited blind; the audit did not check the computation.</p>
+</section>
+
+<section aria-labelledby="krc-h">
+  <div class="eyebrow">Section 6 of the note</div>
+  <h2 id="krc-h">Krčadinac's classification, and the conditional statement</h2>
+  <p>Exactly three of the 1,072 designs of Krčadinac's list have an automorphism group of order divisible by 5. The note recomputed the group orders of all 1,072 from the block lists alone with nauty (<span class="mono">dreadnaut</span>); each equals the order of the group generated by the listed generators, and none is divisible by 11. For the three:</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>list no.</th><th>|Aut|</th><th>elements of order 5: (fixed points, fixed blocks)</th><th>parallel classes</th><th>most pairwise disjoint</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td class="num">360</td><td class="num">4 × (0, 9)</td><td class="num">19</td><td class="num">2</td></tr>
+      <tr><td class="num">2</td><td class="num">160</td><td class="num">64 × (0, 4)</td><td class="num">0</td><td class="num">0</td></tr>
+      <tr><td class="num">9</td><td class="num">40</td><td class="num">4 × (0, 9)</td><td class="num">19</td><td class="num">2</td></tr>
+    </tbody>
+  </table></div>
+  <p>This matches Theorem 2.28 of the thesis (one design with an automorphism of order 5 fixing 4 blocks, |Aut| = 160, and two fixing 9, |Aut| = 40 and 360), and none of the three is resolvable, which would need 11 disjoint parallel classes. So, if that classification is complete, no RBIBD(45,5,1) has an automorphism of order 5 at all (Proposition 1.2). This route is independent of the note's computation (other authors, another model, other programs); only the resolvability check is the note's. Krčadinac's statement that an automorphism of order 5 of an S(2,5,45) has no fixed points also implies that cases C and D are empty, which is what the computation finds.</p>
+  <p><strong>Order 11, a consistency check (Section 7).</strong> A resolution-preserving automorphism of order 11 would fix one point and no class, so the design would be the development of one base class. An exact-cover program for this model returned 0 solutions with the search complete (3,870 first-level representatives, 9.0 · 10<sup>7</sup> nodes); the same program re-finds AG(2,4) and AG(3,3) unseeded, while its gate AG(3,5) was not decided (out of memory). The published result of Gibbons and Mathon, for automorphisms of the design with no resolution assumed, is stronger.</p>
+</section>
+
+<section aria-labelledby="not-h">
+  <div class="eyebrow">Limits</div>
+  <h2 id="not-h">What stays open</h2>
+  <ul>
+    <li><strong>Existence.</strong> Whether an RBIBD(45,5,1) exists is open; the note neither constructs one nor proves that none exists.</li>
+    <li><strong>Orders 2 and 3.</strong> Resolution-preserving automorphisms of orders 2 and 3, and the case Aut(D,R) = 1, are open. For q = 3 a block with two fixed points may contain a whole orbit, so the fixed points need not form a subdesign, and the programs would need an extension to k ≠ q. Partial information: the S(2,5,45) admitting ℤ<sub>6</sub> or ℤ<sub>3</sub> × ℤ<sub>3</sub> were classified by D. Crnković, D. Dumičić Danilović, S. Rukavina and M. Šimac (2019; according to its abstract, the paper was not read for the note), and none of the 1,072 listed designs, whose sources include that paper, is resolvable; C. J. Colbourn (1999) constructed an S(2,5,45) with an involution fixing 13 points.</li>
+    <li><strong>Order 5 without a preserved resolution.</strong> Unless Krčadinac's classification is assumed complete, automorphisms of order 5 of the design that map no resolution to itself are not excluded. The note suggests closing this by a design-level computation, an independent recount of Theorem 2.28 of the thesis (his counts: 574,985, 1, 11 and 1 orbit matrices for (fixed points, fixed blocks) = (0,4), (5,4), (0,9), (5,9)), not by a further run of the resolution-level programs.</li>
+  </ul>
+  <p>These points are also listed on <a href="open.html#rbibd45q">Open leads</a>.</p>
+</section>
+
+<section aria-labelledby="cr-h">
+  <div class="eyebrow">Credit</div>
+  <h2 id="cr-h">What is ours and what is not</h2>
+  <ul>
+    <li><strong>P. B. Gibbons and R. Mathon</strong> (1987) and <strong>V. Krčadinac</strong> (thesis, 2004, Proposition 2.27): the exclusion of automorphisms of order 11 of every S(2,5,45), on which the statement about the primes 2 and 3 rests.</li>
+    <li><strong>V. Krčadinac</strong>: the classification of the S(2,5,45) with an automorphism of order 5 (thesis, 2004, Theorem 2.28), on which Proposition 1.2 rests, and the list of S(2,5,45) on his web page, with <strong>M. Kiermaier</strong> and <strong>A. Wassermann</strong> (at least 1072 designs, 2025).</li>
+    <li><strong>R. J. R. Abel</strong> (2007): the list of open cases for block size 5; <strong>A. Karabatakis</strong> and <strong>C. Nelson</strong> (20 December 2026): the designs on 345, 465 and 645 points that leave 45 as the last of them; <strong>D. Dumičić Danilović</strong> (2018): the question in this form.</li>
+    <li><strong>Ours</strong>, found and checked with the AI agents named below: the reduction of Sections 2–4, the two implementations of every case with their controls, Corollary 1.4, the resolvability checks of the 1,072 listed designs and of Krčadinac's three, the recount of the group orders, and the order-11 consistency check. The note claims nothing new for order 11 or for the conditional Proposition 1.2 beyond the resolvability check.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Literature</div>
+  <h2 id="rel-h">Related papers</h2>
+  <ul>
+    <li>R. J. R. Abel, Some new near resolvable BIBDs with k = 7 and resolvable BIBDs with k = 5, <em>Australas. J. Combin.</em> 37 (2007), 141–146.</li>
+    <li>R. J. R. Abel and M. Greig, Some new RBIBDs with block size 5 and PBDs with block sizes ≡ 1 mod 5, <em>Australas. J. Combin.</em> 15 (1997), 177–202.</li>
+    <li>C. J. Colbourn, A Steiner 2-design with an automorphism fixing exactly r + 2 points, <em>J. Combin. Des.</em> 7 (1999), 375–380.</li>
+    <li>D. Crnković, D. Dumičić Danilović, S. Rukavina and M. Šimac, On some new Steiner 2-designs S(2,5,45), <em>Util. Math.</em> 111 (2019), 281–308.</li>
+    <li>D. Dumičić Danilović, On some new resolvable 1-rotational (45,5,2)-BIBDs, <em>Bull. Inst. Combin. Appl.</em> 84 (2018), 53–64.</li>
+    <li>P. B. Gibbons and R. Mathon, Construction methods for Bhaskar Rao and related designs, <em>J. Austral. Math. Soc. Ser. A</em> 42 (1987), 5–30.</li>
+    <li>I. Hetman, T. Banakh and A. Ravsky, Enumerations of 1-rotational Steiner systems, <a href="https://arxiv.org/abs/2505.00469">arXiv:2505.00469</a> (2025).</li>
+    <li>A. Karabatakis, Social Golfer schedules including RBIBD(v,5,1) for v = 345, 465, 645, Zenodo, <a href="https://doi.org/10.5281/zenodo.25470922">doi:10.5281/zenodo.25470922</a> (20 December 2026).</li>
+    <li>M. Kiermaier, V. Krčadinac and A. Wassermann, Steiner 3-designs as extensions, <a href="https://arxiv.org/abs/2509.23483">arXiv:2509.23483</a> (2025).</li>
+    <li>V. Krčadinac, <em>Konstrukcija i klasifikacija konačnih struktura pomoću računala</em> (Construction and classification of finite structures by computer), PhD thesis, University of Zagreb, 2004, <a href="https://web.math.pmf.unizg.hr/~krcko/radovi/dis.pdf">PDF</a>; Steiner 2-designs, <a href="https://web.math.pmf.unizg.hr/~krcko/results/steiner.html">design lists</a>.</li>
+    <li>R. Mathon and A. Rosa, 2-(v,k,λ) designs of small order, in: C. J. Colbourn and J. H. Dinitz (eds.), <em>Handbook of Combinatorial Designs</em>, 2nd ed., Chapman &amp; Hall/CRC, 2007, 25–58.</li>
+    <li>A. Miller, I. Valkov and R. J. R. Abel, Combinatorial solutions to the Social Golfer Problem and the Social Golfer Problem with adjacent group sizes, <em>Symmetry</em> 18 (2026), 269; <a href="https://arxiv.org/abs/2507.23376">arXiv:2507.23376</a>.</li>
+    <li>C. Nelson, GitHub repositories rbibd-345, rbibd-465 and rbibd-645, <a href="https://github.com/cbnnexus">github.com/cbnnexus</a> (20 December 2026).</li>
+  </ul>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Hand part.</strong> Sections 3–4 were re-derived once by a second reader. They, Lemma 2.1, the stage-1 targets given to the programs, the reformulation used in cases C and D and the inference from the computation to the theorem were audited blind, from the statements only and without code, by a model of another family on 25 December 2026: of ten items, nine were confirmed as stated and one, the reformulation for cases C and D, was confirmed with two wording patches (restrict it to q = 5; let the first row range over all its orbits), which the note applies. The audit task, its inputs and the report are in the record as <span class="mono">blind_audit_reduction.zip</span>.</li>
+    <li><strong>Computation.</strong> Complete in all four cases and done by two independent implementations that agree, in case A for both stages; positive controls on 15, 21 and 25 points as above. No solver certificate; no control of the target's own shape (see the limits above).</li>
+    <li><strong>The deposited files.</strong> On 26 December 2026, from the six files of the public record (their MD5 sums equal to those Zenodo lists) and a fresh unpacking of <span class="mono">rbibd45_code_data.zip</span>, the commands below reproduced the stored outputs: the 63 files of the note's manifest and every file of the archive's manifest check OK, the recount of the case-A verdicts gives 15,504 distinct classes, all INFEASIBLE, and the second implementations of cases B, C and D and two of the controls print the results of the note.</li>
+  </ul>
+  <p class="muted">Use of AI, as stated in the note: the work was done with substantial help from AI agents (Anthropic; for the blind audit, OpenAI through JetBrains Junie), which are not authors. A Claude agent (model Claude Fable) worked out the reduction of Sections 3–4, wrote the programs of Section 5 and the order-11 program, and ran the controls and searches; a separate Claude Fable agent, acting as a reviewer, re-derived the reduction and wrote the second implementations of cases B, C and D. Claude agents prepared and checked the server package. Claude Opus 5.5 checked the literature, found Theorem 2.28 of Krčadinac's thesis, wrote the checks of Section 6, recounted the case-A verdicts and drafted the note; a separate Claude Opus 5.5 session checked the note against the run logs and re-read two of the sources. The blind audit was run by JetBrains Junie with the model GPT-6.3 Astra (OpenAI; GPT-6 Luna for auxiliary steps). Separate Claude Opus 5.5 agents wrote and ran the second implementation of case A from the statements of Section 4; another added the result to the note, and a critic agent re-ran checks and revised the evidence paragraph. The author directed the work, chose what to run and what to publish, and is responsible for the content. The note has not been peer-reviewed.</p>
+</section>
+
+<section aria-labelledby="chk-h">
+  <div class="eyebrow">Check it yourself</div>
+  <h2 id="chk-h">The cheap parts in a few minutes</h2>
+  <p>Download the six files of the record <a href="https://zenodo.org/records/25642750">zenodo.org/records/25642750</a> into one folder. The commands need GNU coreutils, unzip, awk, gcc and Python 3 (standard library only for the programs used here). Run them from that folder:</p>
+  <div class="formula">sha256sum -c SHA256SUMS
+unzip -q rbibd45_code_data.zip &amp;&amp; cd rbibd45_code_data &amp;&amp; mkdir -p out
+sha256sum -c deposit_candidates.sha256 | grep -c ': OK$'
+# case A: recount of the deposited verdicts (classes 0-3090 at home, 3091-15503 on the server)
+{ awk '!/^#/ &amp;&amp; NF&gt;=2 {print $1, $2}' runs/fillreps_r5A.log;
+  awk -F'\t' '!/^#/ &amp;&amp; NF&gt;=2 {print $1, $2}' server_caseA/collect_s3/x/rbibd45a/results_caseA.tsv; } |
+awk '{n++; if(!($1 in s)) d++; s[$1]=1; v[$2]++; if(min==""||$1&lt;min)min=$1; if($1&gt;max)max=$1}
+     END{printf "lines %d distinct %d min %d max %d", n, d, min, max; for(k in v) printf " %s %d", k, v[k]; print ""}'
+# cases D and C, second implementation, and its control KTS(15)
+python3 -I critic/cd_reduced.py 5 D out/r5D.sol
+python3 -I critic/cd_reduced.py 3 C out/kts15C.sol
+python3 -I critic/cd_reduced.py 5 C out/r5C.sol
+# case B, second implementation (exact search in C), and its control KTS(21)
+gcc -O2 -o out/fillB critic/fillB.c
+out/fillB 5 2 9 &lt; runs/reps_r5B.txt | tail -1
+out/fillB 3 3 7 &lt; runs/reps_kts21B.txt | grep 'FEASIBLE(checked)'</div>
+  <p class="muted">Expected: five OK lines; <span class="mono">63</span>; <span class="mono">lines 15504 distinct 15504 min 0 max 15503 INFEASIBLE 15504</span>; for case D <span class="mono">COMPLETE, solutions (first O row = orbit representative) 0, nodes 19264</span>; for KTS(15) <span class="mono">… 12, nodes 72</span> (12 solutions, the two classes of the control); for case C <span class="mono">… 0, nodes 96016</span>; for case B <span class="mono">SUMMARY matrices 58 FEASIBLE 0 INFEASIBLE 58 (search complete for every matrix)</span>; for KTS(21) three lines <span class="mono">157 FEASIBLE(checked)</span>, <span class="mono">162 …</span>, <span class="mono">172 …</span>, the three classes that complete. Times on one core on 26 December 2026: case D about 12 s, case B about two and a half minutes, case C about four minutes, the rest a second or less. Not covered by these commands: the hand reduction (Sections 2–4 of the note) and the two full case-A computations, which take about 40 CPU-minutes for stage 1 (22 with <span class="mono">recount_A.py</span>), about 4 CPU-hours for the completion with <span class="mono">fill.py</span> (CP-SAT, OR-Tools 9.15) and about 40 CPU-minutes with <span class="mono">rcfill.c</span>; the <span class="mono">README.md</span> of the record gives every command with its expected output. See also <a href="verify.html#vrbibd45">Verify it yourself</a>.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files of the record</h2>
+  <p>All in the Zenodo record <a href="https://doi.org/10.5281/zenodo.25642750">doi:10.5281/zenodo.25642750</a> (<a href="https://zenodo.org/records/25642750">zenodo.org/records/25642750</a>), as single files; nothing is copied to this site. The SHA-256 prefixes are those of <span class="mono">SHA256SUMS</span>.</p>
+  <div class="tbl-wrap"><table class="files">
+    <thead><tr><th>file</th><th>content</th><th>SHA-256 (prefix)</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">rbibd45_note.pdf</td><td>the note, 10 pages</td><td class="num">14ecbca8f22f4ca6</td></tr>
+      <tr><td class="mono">rbibd45_note.tex</td><td>its LaTeX source</td><td class="num">091939493d1ad177</td></tr>
+      <tr><td class="mono">rbibd45_code_data.zip</td><td>all programs (C and Python; OR-Tools CP-SAT and nauty are needed for the first implementation and not included), about 19 MB: the orbit matrices and class representatives of the four cases, the per-class verdicts of the completion stage (home and server runs and their merged recount), the second implementation of case A (code, controls, pilot, gate, per-class verdicts and the class-by-class comparison), the second implementations of cases B, C and D, the controls, the logs of every run quoted in the note, the source of the container image used for the server run, and SHA-256 manifests</td><td class="num">b8fe580793b190c6</td></tr>
+      <tr><td class="mono">blind_audit_reduction.zip</td><td>the blind audit of the hand reduction: the task, its three input files, the report, the auditor's check script and SHA-256 sums</td><td class="num">7f61caf4f9e4fd5b</td></tr>
+      <tr><td class="mono">README.md</td><td>what is decided at which level, the layout of the archive, the file formats and the commands to reproduce each step with their expected outputs</td><td class="num">7d004668b5973bb9</td></tr>
+      <tr><td class="mono">SHA256SUMS</td><td>SHA-256 of the five files above</td><td>–</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ, <em>Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design</em>, preprint, version 1.0, Zenodo, 26 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25642750">doi:10.5281/zenodo.25642750</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25642749">doi:10.5281/zenodo.25642749</a>).</p>
+  <div class="formula">@misc{koval2026rbibd45,
+  author    = {Kova{\v{l}}, Anton},
+  title     = {Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25642750},
+  url       = {https://doi.org/10.5281/zenodo.25642750}
+}</div>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Record: <a href="https://doi.org/10.5281/zenodo.25642750">doi:10.5281/zenodo.25642750</a> · Design lists: <a href="https://web.math.pmf.unizg.hr/~krcko/results/steiner.html">V. Krčadinac</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 26 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

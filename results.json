@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -44,6 +44,37 @@
   "sources-checked": "checked against the cited sources"
  },
  "results": [
+  {
+   "id": "rbibd45",
+   "title": "Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design",
+   "type": "restriction",
+   "kind": "no automorphism of order 5 that preserves a resolution; existence open, no row of the table",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "resolvable 2-(45,5,1) designs, RBIBD(45,5,1), i.e. resolvable Steiner systems S(2,5,45): 45 points, 99 blocks, 11 parallel classes of 9 blocks",
+   "date": "2026-12-26",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25642750",
+   "concept_doi": "10.5281/zenodo.25642749",
+   "method_tag": "rbibd-prescribed-aut",
+   "badges": [
+    "hand-proof-part",
+    "computer-assisted",
+    "two-programs",
+    "blind-audit"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a row of Brouwer’s table: resolvable designs, so no row changes; the existence of an RBIBD(45,5,1) stays open"
+   },
+   "page": "rbibd45.html",
+   "credit": "R. J. R. Abel (2007) listed v = 45, 345, 465 and 645 as the possible exceptions for resolvable designs with block size 5; A. Karabatakis (Zenodo) and C. Nelson (GitHub), both on 20 December 2026, settled 345, 465 and 645; D. Dumičić Danilović (2018), citing Mathon and Rosa, put the question in this form. Order 11 is excluded for every S(2,5,45) by P. B. Gibbons and R. Mathon (1987) and in V. Krčadinac’s thesis (2004); the conditional Proposition 1.2 rests on Krčadinac’s classification of the S(2,5,45) with an automorphism of order 5 (thesis, Theorem 2.28), and the list of at least 1072 S(2,5,45) is Krčadinac’s (with M. Kiermaier and A. Wassermann, 2025). The note was prepared with substantial assistance from AI agents: Claude Fable and Claude Opus 5.5 (Anthropic) for the reduction, the programs, the second implementations and the text, and GPT-6.3 Astra (OpenAI) in JetBrains Junie for the blind audit of the hand reduction. The author is responsible for all content.",
+   "summary": "No resolvable 2-(45,5,1) design D has an automorphism of order 5 that maps a resolution R of D to itself; with Gibbons and Mathon (1987), who exclude order 11 for every S(2,5,45), Aut(D,R) has order 2^a 3^b and is solvable. A hand reduction to four cases (0 or 5 fixed points; 4 or 9 fixed blocks in the one parallel class that is fixed) and an exact two-stage computation, orbit matrices and then their completion, done in every case by two independent implementations that agree: case A 15,504 classes of orbit matrices, all INFEASIBLE on both sides; case B 58; cases C and D no orbit matrix. The hand reduction was audited blind (nine items confirmed, one confirmed with a patch); no DRAT/LRAT certificate; no positive control of the target’s own shape can exist (q = 5 with two class cycles forces v = 45), and the controls re-find resolved designs on 15, 21 and 25 points. If Krčadinac’s classification (2004) of the S(2,5,45) with an automorphism of order 5 is complete, no RBIBD(45,5,1) has an automorphism of order 5 at all, since none of its three designs is resolvable. The existence of an RBIBD(45,5,1), the last open case for block size 5 and index 1, stays open, and so do orders 2 and 3."
+  },
   {
    "id": "srg460",
    "title": "Strongly regular graphs with parameters (460,99,18,22) from spreads and biplanes",
