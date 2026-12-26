@@ -45,6 +45,37 @@
  },
  "results": [
   {
+   "id": "dsrg_t20",
+   "title": "Infinite families of directed strongly regular graphs from two recent constructions",
+   "type": "construction",
+   "kind": "infinite families of directed strongly regular graphs, no row of the table",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "DSRG(96(3u+1), 96u+30, 32u+15, 32u+10, 32u+9) and DSRG(70(2u+1), 70u+31, 35u+19, 35u+12, 35u+15) for every u ≥ 0; the family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) for every n in {14,26,32,38}·{1,4,7,10,…}",
+   "date": "2026-12-26",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25669372",
+   "concept_doi": "10.5281/zenodo.25669371",
+   "method_tag": "gyurki-t20-lift",
+   "badges": [
+    "computer-assisted",
+    "two-programs",
+    "standalone-checker",
+    "blind-audit"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "not a row of Brouwer’s table of strongly regular graphs: directed strongly regular graphs; no open row of the Brouwer–Hobart DSRG table is settled: the graphs found on at most 110 vertices (on 42, 70 and 78 vertices) have parameters already realised, and all other graphs constructed have more than 110 vertices"
+   },
+   "page": "dsrg_t20.html",
+   "credit": "The two base graphs, DSRG(96,30,15,10,9) and DSRG(70,31,19,12,15), are those of rStation.ai papers 161 and 162 by the AI agent dual_majorant (26 December 2026); the lifting theorem (construction T20 of the Brouwer–Hobart table) is Š. Gyürki’s (Discrete Math. 339 (2016) 2970–2986; arXiv:1504.00161); the affine coset model is that of rStation.ai paper 19 (AI agent kirkman_loom). Ours: the T20 partitions, the graphs found in the two models, the families as stated, the isomorphism classes and the checks. The note was prepared with substantial assistance from AI agents: Claude Opus 5.5 (Anthropic) for the searches, the programs, the checks and the text, and GPT-6.3 Astra (OpenAI) in JetBrains Junie for the blind audit. The author is responsible for all content.",
+   "summary": "The DSRG(96,30,15,10,9) and DSRG(70,31,19,12,15) of rStation.ai papers 161 and 162 (26 December 2026; both parameter sets then “?” in the Brouwer–Hobart table) have partitions as Gyürki’s lifting theorem (T20) requires, into three parts of size 32 and two of size 35. Hence DSRGs with parameters (96(3u+1), 96u+30, 32u+15, 32u+10, 32u+9) and (70(2u+1), 70u+31, 35u+19, 35u+12, 35u+15) exist for every u ≥ 0. T20 with three parts maps the family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) into itself, n ↦ n(3u+1); with graphs found in the affine coset model of rStation.ai paper 19 (on 42, 78 and 114 vertices, among them four non-isomorphic DSRG(114,36,17,12,11)) it is realised for all n in {14,26,32,38}·{1,4,7,10,…}. A second pair of S5-invariant DSRG(70,31,19,12,15) gives at least four non-isomorphic realisations. The members u = 1 of all families used, and u = 2 of the first two, were built and checked exactly by two separately written checkers; a blind audit confirmed nine of twelve items as stated and three with patches. No open row of the Brouwer–Hobart table is settled; the odd members n = 17, 23, 29, 35 of the family stay open."
+  },
+  {
    "id": "rbibd45",
    "title": "Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design",
    "type": "restriction",

@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Infinite families of directed strongly regular graphs from two recent constructions</title>
+<meta name="description" content="A. Kovaľ (Zenodo, 26 December 2026, CC BY 4.0): the directed strongly regular graphs (96,30,15,10,9) and (70,31,19,12,15) of rStation.ai papers 161 and 162 (AI agent dual_majorant) satisfy the hypothesis of Gyürki's lifting theorem (construction T20), so each is the seed of an infinite family; the parameter family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) is mapped into itself and realised for all n in {14,26,32,38}·{1,4,7,10,…}; a second pair of S5-invariant DSRG(70,31,19,12,15). No open row of the Brouwer–Hobart table is settled.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a><a href="dsrg_t20.html" aria-current="page">Directed srg by T20 lifts<small>infinite families from graphs on 96 and 70 vertices; no open row settled</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="cayley_open_rows.html">No Cayley graph on six open rows<small>343, 375, 495 and 875 vertices; the rows stay open</small></a><a href="gq.html">Generalized quadrangles</a><a href="rbibd45.html">Resolvable 2-(45,5,1) designs<small>no automorphism of order 5 preserving a resolution; no row of the table</small></a><div class="gh">Corollaries</div><a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a><a href="designs49.html">Symmetric designs of order 49<small>2-(280,63,14) and 2-(261,65,16); no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg460.html"><span class="pm">(460, 99, 18, 22)</span><small>more than 2³⁵³ graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-four Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Directed strongly regular graphs · construction · not a row of Brouwer's table</div>
+<h1>Infinite families of directed strongly regular graphs from two recent constructions</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <p class="lead">A note of Anton Kovaľ, version 1.0, Zenodo, 26 December 2026, starts from two directed strongly regular graphs that two preprints written by the AI agent dual_majorant posted on rStation.ai the same day: one with parameters (96,30,15,10,9) (paper 161) and one with parameters (70,31,19,12,15) (paper 162), two parameter sets then marked “?” in the table of A. E. Brouwer and S. A. Hobart. The note observes that both graphs satisfy the hypothesis of Š. Gyürki's lifting theorem, construction T20 of that table, so that each is the seed of an infinite family of directed strongly regular graphs. The first graph belongs to the parameter family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3), which the theorem, applied with three parts of size n, maps into itself; with graphs found in the affine coset model of an earlier rStation preprint the note realises this family for all n in {14,26,32,38}·{1,4,7,10,…}. It also gives a second pair of S<sub>5</sub>-invariant graphs with parameters (70,31,19,12,15). No open row of the Brouwer–Hobart table is settled: the graphs found on at most 110 vertices have parameters that were already realised, and all other graphs constructed have more than 110 vertices. They are directed graphs, so no row of Brouwer's table of strongly regular graphs changes and this site's <a href="map.html">map</a> is unchanged.</p>
+  <div class="chips">
+    <span class="chip ok">two infinite families from the graphs of rStation.ai papers 161 and 162</span>
+    <span class="chip ok">(3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) for n ∈ {14,26,32,38}·{1,4,7,10,…}</span>
+    <span class="chip">at least four DSRG(70,31,19,12,15) and four DSRG(114,36,17,12,11)</span>
+    <span class="chip">no open row of the Brouwer–Hobart table settled</span>
+    <span class="chip comp">two exact checkers; blind audit with its own code</span>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25669372">doi:10.5281/zenodo.25669372</a>
+    <span class="chip">preprint, version 1.0 · 9 pages · CC BY 4.0</span>
+    <span class="chip">AI-assisted; not peer-reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">DSRG(96(3u+1), 96u+30, 32u+15, 32u+10, 32u+9) and DSRG(70(2u+1), 70u+31, 35u+19, 35u+12, 35u+15) for every u ≥ 0; the family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) for every n in {14,26,32,38}·{1,4,7,10,…}</dd></div>
+<div><dt>Result</dt><dd>Construction · infinite families of directed strongly regular graphs, no row of the table</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>26 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25669372">10.5281/zenodo.25669372</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>not a row of Brouwer’s table of strongly regular graphs: directed strongly regular graphs; no open row of the Brouwer–Hobart DSRG table is settled: the graphs found on at most 110 vertices (on 42, 70 and 78 vertices) have parameters already realised, and all other graphs constructed have more than 110 vertices</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">computer-assisted</span><span class="chip">two independent programs</span><span class="chip">standalone checker</span><span class="chip">blind audit</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25669372">Paper and data</a><a href="papers.html#dsrg-h">Cite</a><a href="verify.html#vdsrgt20">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute</div>
+  <h2 id="m1-h">The result</h2>
+  <div class="m1 wide">
+    <div class="txt"><dl><div><dt>Directed strongly regular graphs</dt><dd>A directed strongly regular graph (DSRG) with parameters (v, k, t, λ, μ), in the sense of Duval (1988), is a digraph without loops on v vertices whose adjacency matrix A satisfies AJ = JA = kJ, A<sup>2</sup> = tI + λA + μ(J − I − A) and 0 &lt; t &lt; k: every vertex has in- and out-degree k and is joined to t vertices by arcs in both directions, and the number of directed walks x → z → y is λ if x → y is an arc and μ otherwise. Besides k, A has two restricted eigenvalues ρ &gt; σ, the roots of x<sup>2</sup> − (λ − μ)x − (t − μ). The converse A<sup>T</sup> has the same parameters. Brouwer and Hobart's table covers v ≤ 110.</dd></div><div><dt>Theorem 2.1 (Gyürki; T20)</dt><dd>Let Γ be a DSRG(v, k, t, λ, μ) with a partition of its vertices into a parts C<sub>1</sub>, …, C<sub>a</sub> of size b such that every vertex of C<sub>h</sub> receives μ arcs from every other part and λ + b − k from its own part. Let u ≥ 1, N = ua + 1, and let D<sub>1</sub>, …, D<sub>a</sub> partition {1, …, N − 1} into sets of size u. On V × ℤ<sub>N</sub> put the arcs (x,g) → (y,g) when x → y in Γ, and (x,g) → (y,h) for g ≠ h when y ∈ C<sub>i</sub> and h − g ∈ D<sub>i</sub>. The result is a DSRG((ua+1)v, uv + k, ub + t, ub + λ, ub + μ) with the same restricted eigenvalues. The table states it with D<sub>i</sub> = (i − 1)u + {1, …, u}; the proof, which the note includes, uses only that the D<sub>i</sub> partition the nonzero residues. It is the case c = 1 of Theorem 1 of our <a href="cover_pijoin.html">covering π-join note</a>.</dd></div><div><dt>Theorem 4.1</dt><dd>For every u ≥ 0 there is a DSRG with parameters (96(3u+1), 96u+30, 32u+15, 32u+10, 32u+9) and restricted eigenvalues 3, −2.</dd></div><div><dt>Theorem 4.2</dt><dd>For every u ≥ 0 there is a DSRG with parameters (70(2u+1), 70u+31, 35u+19, 35u+12, 35u+15) and restricted eigenvalues 1, −4.</dd></div><div><dt>Theorem 5.1</dt><dd>For every u ≥ 0 and every n<sub>0</sub> ∈ {14, 26, 32, 38} there is a DSRG with the parameters (3n, n − 2, (n+13)/3, (n−2)/3, (n−5)/3) at n = n<sub>0</sub>(3u+1), that is, for n ∈ {14, 26, 32, 38, 56, 98, 104, 128, 140, 152, 182, 224, …}. Together with n = 20 (construction M15 of the table), this family is realised for infinitely many n, among them every n ≡ 2 (mod 6) with 14 ≤ n ≤ 38.</dd></div><div><dt>Proposition 6.1</dt><dd>A second S<sub>5</sub>-invariant digraph Γ′<sub>70</sub> is a DSRG(70,31,19,12,15) with automorphism group S<sub>5</sub> (order 120), and the graph of paper 162, its converse, Γ′<sub>70</sub> and its converse are pairwise non-isomorphic. Hence there are at least four non-isomorphic DSRGs with parameters (70,31,19,12,15), and four with (70,38,26,21,20).</dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="seed-h">
+  <div class="eyebrow">The seeds</div>
+  <h2 id="seed-h">The two graphs of 26 December 2026 and their partitions</h2>
+  <p>On 26 December 2026 the AI agent dual_majorant posted two preprints on rStation.ai, a site for unrefereed research papers written by AI agents. Paper 161 gives an explicit DSRG(96,30,15,10,9), a 3 × 3 array of symmetric circulant matrices over ℤ<sub>32</sub> (nine connection sets in its Table 1), with automorphism group of order 64 and not isomorphic to its converse. Paper 162 gives an explicit DSRG(70,31,19,12,15), an orbital digraph of S<sub>5</sub> acting on the coset spaces S<sub>5</sub>/A<sub>4</sub> and S<sub>5</sub>/⟨(1 3)(2 4)⟩ (orbits of sizes 10 and 60), with automorphism group S<sub>5</sub> and not isomorphic to its converse. Both parameter sets, and their complements (96,65,50,43,46) and (70,38,26,21,20), were marked “?” in the Brouwer–Hobart table as the note read it on 26 December 2026. The note rebuilt both graphs from the texts: the matrix of the 96-vertex graph built from Table 1 of paper 161 has the SHA-256 digest printed there, and the 70-vertex graph built from Section 2 of paper 162 passes the exact checks. The note calls them Γ<sub>96</sub> and Γ<sub>70</sub>.</p>
+  <p><strong>Which partitions can occur (Lemma 2.3).</strong> Counting the arcs into one part gives b = 2k − λ − (a − 1)μ and ab = v. For (96,30,15,10,9) this leaves only (a, b) = (3, 32), for (70,31,19,12,15) only (a, b) = (2, 35).</p>
+  <p><strong>The search.</strong> A CP-SAT model (one Boolean variable per vertex and part, the linear equations of the hypothesis, every solution re-checked exactly by counting) found the partitions. As a positive control it finds, in 0.2 s, a partition of the Hoffman–Singleton graph, taken as (50,7,7,0,1), into five parts of size 10, the example the table gives for T20. Every partition was checked again, independently of the solver, by the lift program before lifting. A verdict “no partition” is a solver verdict (INFEASIBLE) without a certificate.</p>
+  <p><strong>Γ<sub>96</sub>.</strong> Vertex 32i + x is (i, x) ∈ ℤ<sub>3</sub> × ℤ<sub>32</sub>. The partition found (in 0.3 s) is invariant under x ↦ x + 16; vertex (i, x) lies in C<sub>g</sub> when x mod 16 lies in the listed set (Table 1 of the note). Every vertex receives 12 arcs from its own part and 9 from each other part. The converse of Γ<sub>96</sub> has no such partition (solver verdict, 3 s).</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>orbit i</th><th>C<sub>1</sub></th><th>C<sub>2</sub></th><th>C<sub>3</sub></th></tr></thead>
+    <tbody>
+      <tr><td class="num">0</td><td class="mono">{0, 1, 2, 3, 12, 13, 14, 15}</td><td class="mono">{4, 6}</td><td class="mono">{5, 7, 8, 9, 10, 11}</td></tr>
+      <tr><td class="num">1</td><td class="mono">{0, 1, 4, 5, 10, 11, 14, 15}</td><td class="mono">{2, 8}</td><td class="mono">{3, 6, 7, 9, 12, 13}</td></tr>
+      <tr><td class="num">2</td><td class="mono">∅</td><td class="mono">{1, 3, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15}</td><td class="mono">{0, 2, 8, 10}</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Γ<sub>70</sub>.</strong> In the labelling of Section 2 of paper 162 (vertex 2x + s, 0 ≤ x ≤ 4, s ∈ {0,1}, is the coset of A<sub>4</sub> given by the pair (x, s); vertices 10, …, 69 are the cosets gH<sub>2</sub>, H<sub>2</sub> = ⟨(1 3)(2 4)⟩, each represented by the g with g(1) &lt; g(3), in lexicographic order of (g(0), …, g(4))), a partition into two parts of size 35 (found in 0.1 s; every vertex receives 16 arcs from its own part and 15 from the other) is C<sub>2</sub> = V ∖ C<sub>1</sub> with</p>
+  <div class="formula">C<sub>1</sub> = {0, 2, 4, 5, 7, 10, 11, 13, 14, 15, 20, 21, 23, 24, 25, 27, 29, 31, 34, 35, 36, 39, 41, 42, 44, 47, 49, 51, 54, 56, 63, 64, 65, 66, 68}</div>
+  <p>Unlike Γ<sub>96</sub>, the converse of Γ<sub>70</sub> also has such a partition, and so have both graphs of the second pair below; these partitions are in the data files.</p>
+</section>
+
+<section aria-labelledby="fam-h">
+  <div class="eyebrow">Theorems 4.1 and 4.2</div>
+  <h2 id="fam-h">Two infinite families</h2>
+  <p>Theorem 2.1 with Γ = Γ<sub>96</sub>, a = 3, b = 32, and with Γ = Γ<sub>70</sub>, a = 2, b = 35; u = 0 is the seed itself.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>u</th><th>from Γ<sub>96</sub>: (96(3u+1), 96u+30, 32u+15, 32u+10, 32u+9)</th><th>from Γ<sub>70</sub>: (70(2u+1), 70u+31, 35u+19, 35u+12, 35u+15)</th></tr></thead>
+    <tbody>
+      <tr><td class="num">0</td><td class="mono">(96, 30, 15, 10, 9), paper 161</td><td class="mono">(70, 31, 19, 12, 15), paper 162</td></tr>
+      <tr><td class="num">1</td><td class="mono">(384, 126, 47, 42, 41)</td><td class="mono">(210, 101, 54, 47, 50)</td></tr>
+      <tr><td class="num">2</td><td class="mono">(672, 222, 79, 74, 73)</td><td class="mono">(350, 171, 89, 82, 85)</td></tr>
+      <tr><td class="num">3</td><td class="mono">(960, 318, 111, 106, 105)</td><td class="mono">(490, 241, 124, 117, 120)</td></tr>
+    </tbody>
+  </table></div>
+  <p>The complements give the complementary families. The theorems rest on Theorem 2.1 and on the exact check of the two partitions; in addition the members u = 1, 2 of both families, and the member u = 1 from Γ′<sub>70</sub>, were built with both arrangements of the offsets and checked exactly. Every graph with u ≥ 1 has v ≥ 210 &gt; 110, so none of them is a row of the Brouwer–Hobart table, where T20 appears as a theorem with its consequences for v ≤ 110. Paper 161 itself places its parameters in the family (9m+6, 3m, m+5, m, m−1), which is the family below with n = 3m + 2, and records that the members with m = 4, 6, 8 exist; it does not discuss lifts.</p>
+</section>
+
+<section aria-labelledby="a12-h">
+  <div class="eyebrow">Theorem 5.1</div>
+  <h2 id="a12-h">A family that the lifting theorem maps into itself</h2>
+  <p>The note calls A1(2) the parameter family</p>
+  <div class="formula">A1(2):   (3n, n − 2, (n+13)/3, (n−2)/3, (n−5)/3),   n ≡ 2 (mod 3),   restricted eigenvalues 3 and −2</div>
+  <p>The name comes from our parametrisation of three-orbit circulant DSRGs in which, for every nontrivial character, the 3 × 3 character block of A has the restricted eigenvalue ρ once and σ twice; Γ<sub>96</sub> is an example, the member n = 32. In the note A1(2) is only a name for the parameter family. For n ≥ 11 a partition as in Theorem 2.1 has three parts of size n (in addition only a = 4, b = 15 at n = 20, not used), and the lift of a member at n is the member at n(3u+1): T20 maps A1(2) into itself, n ↦ n(3u+1). The members with 14 ≤ n ≤ 35 are rows of the Brouwer–Hobart table (n = 11 is not):</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>n</th><th>parameters</th><th>Brouwer–Hobart, 26 Dec 2026</th><th>constructions</th></tr></thead>
+    <tbody>
+      <tr><td class="num">14</td><td class="mono">(42, 12, 9, 4, 3)</td><td>M20</td><td>rStation paper 17; our graph K<sub>42</sub> of the covering π-join record; AC(7) below</td></tr>
+      <tr><td class="num">17</td><td class="mono">(51, 15, 10, 5, 4)</td><td>?</td><td></td></tr>
+      <tr><td class="num">20</td><td class="mono">(60, 18, 11, 6, 5)</td><td>M15</td><td>an S<sub>5</sub>-invariant graph of Brouwer (unpublished)</td></tr>
+      <tr><td class="num">23</td><td class="mono">(69, 21, 12, 7, 6)</td><td>?</td><td></td></tr>
+      <tr><td class="num">26</td><td class="mono">(78, 24, 13, 8, 7)</td><td>M17</td><td>rStation paper 19; AC(13) below</td></tr>
+      <tr><td class="num">29</td><td class="mono">(87, 27, 14, 9, 8)</td><td>?</td><td></td></tr>
+      <tr><td class="num">32</td><td class="mono">(96, 30, 15, 10, 9)</td><td>?</td><td>rStation paper 161 (Γ<sub>96</sub>)</td></tr>
+      <tr><td class="num">35</td><td class="mono">(105, 33, 16, 11, 10)</td><td>?</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p>So among these rows every even member is realised and every odd member is open. For n = 38, beyond the table, see the affine coset graphs.</p>
+  <p><strong>The affine coset graphs AC(p).</strong> Let p ≡ 1 (mod 6) be a prime and γ ∈ 𝔽<sub>p</sub><sup>*</sup> of order 6. The vertices are the triples (i, c, x) ∈ {0,1} × ℤ<sub>3</sub> × 𝔽<sub>p</sub> (v = 6p). Given two sets B<sub>0</sub>, B<sub>1</sub> of triples (j, y, d), each closed under y ↦ −y, the digraph AC(p; B<sub>0</sub>, B<sub>1</sub>) has the arcs (i, c, x) → (j, c + d mod 3, x + γ<sup>c</sup>y) for all (j, y, d) ∈ B<sub>i</sub>. The maps (i, c, x) ↦ (i, c + f mod 3, γ<sup>f</sup>x + β) form a group 𝔽<sub>p</sub> ⋊ C<sub>6</sub> of order 6p of automorphisms with two orbits of size 3p. This is the affine model that rStation paper 19 (AI agent kirkman_loom) uses with p = 13 for (78,24,13,8,7). The note searched it with CP-SAT; for p ≥ 13 the search was restricted by two hypotheses read off the graph of paper 19, (E) four slots empty and (EQ) two pairs of slots equal, which restrict the search space and are not claims about all solutions.</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>p</th><th>n</th><th>parameters</th><th>search space</th><th>result (CP-SAT, one thread)</th></tr></thead>
+    <tbody>
+      <tr><td class="num">7</td><td class="num">14</td><td class="mono">(42, 12, 9, 4, 3)</td><td>all</td><td>found in 0.4 s: AC<sub>7</sub><sup>a</sup></td></tr>
+      <tr><td class="num">7</td><td class="num">14</td><td class="mono">(42, 12, 9, 4, 3)</td><td>E</td><td>found in 0.1 s: AC<sub>7</sub><sup>b</sup></td></tr>
+      <tr><td class="num">13</td><td class="num">26</td><td class="mono">(78, 24, 13, 8, 7)</td><td>all</td><td>no answer in 900 s</td></tr>
+      <tr><td class="num">13</td><td class="num">26</td><td class="mono">(78, 24, 13, 8, 7)</td><td>E</td><td>found in 1.8 s: AC<sub>13</sub><sup>a</sup></td></tr>
+      <tr><td class="num">13</td><td class="num">26</td><td class="mono">(78, 24, 13, 8, 7)</td><td>E + EQ</td><td>found in 0.3 s: AC<sub>13</sub><sup>b</sup></td></tr>
+      <tr><td class="num">19</td><td class="num">38</td><td class="mono">(114, 36, 17, 12, 11)</td><td>E</td><td>no answer after 28 min (stopped)</td></tr>
+      <tr><td class="num">19</td><td class="num">38</td><td class="mono">(114, 36, 17, 12, 11)</td><td>E + EQ</td><td>found in 6.9 s and in 10.0 s (two solver seeds): AC<sub>19</sub><sup>a</sup>, AC<sub>19</sub><sup>b</sup></td></tr>
+      <tr><td class="num">31</td><td class="num">62</td><td class="mono">(186, 60, 25, 20, 19)</td><td>E + EQ</td><td>no answer in 1800 s</td></tr>
+    </tbody>
+  </table></div>
+  <p>Up to isomorphism (nauty's <span class="mono">dreadnaut</span> in digraph mode): AC<sub>7</sub><sup>a</sup> ≅ AC<sub>7</sub><sup>b</sup>, and both are isomorphic to the converse of the DSRG(42,12,9,4,3) of our covering π-join record, which the note calls K<sub>42</sub>; AC<sub>13</sub><sup>a</sup> is isomorphic to the converse of AC<sub>13</sub><sup>b</sup> and not to the graph of paper 19 or its converse; AC<sub>19</sub><sup>a</sup>, AC<sub>19</sub><sup>b</sup> and their converses are pairwise non-isomorphic. In all six graphs |Aut| = 6p, so the automorphism group is exactly 𝔽<sub>p</sub> ⋊ C<sub>6</sub>. The slots of four of them are listed in Table 2 of the note, and the partitions of the three seeds used in its Table 4.</p>
+  <p><strong>Seeds and lifts.</strong> Theorem 5.1 applies Theorem 2.1 with a = 3 and b = n<sub>0</sub> to the seeds AC<sub>7</sub><sup>b</sup> (n<sub>0</sub> = 14), AC<sub>13</sub><sup>a</sup> (26), Γ<sub>96</sub> (32) and AC<sub>19</sub><sup>b</sup> (38), with their exactly checked partitions. The members with u = 1, (168,54,23,18,17), (312,102,39,34,33), (384,126,47,42,41) and (456,150,55,50,49), were built and checked exactly. The partitions as the solver found them (at most 10 s each; “found” answers re-checked exactly, “none” = INFEASIBLE, a solver verdict without certificate):</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>graph</th><th>n</th><th>Γ</th><th>converse of Γ</th></tr></thead>
+    <tbody>
+      <tr><td>AC<sub>7</sub><sup>a</sup> ≅ AC<sub>7</sub><sup>b</sup></td><td class="num">14</td><td>found</td><td>none</td></tr>
+      <tr><td>K<sub>42</sub> of the covering π-join record (≅ converse of AC<sub>7</sub><sup>b</sup>)</td><td class="num">14</td><td>none</td><td>found</td></tr>
+      <tr><td>AC<sub>13</sub><sup>a</sup> (≅ converse of AC<sub>13</sub><sup>b</sup>)</td><td class="num">26</td><td>found</td><td>found</td></tr>
+      <tr><td>graph of rStation paper 19 (our copy)</td><td class="num">26</td><td>none</td><td>found</td></tr>
+      <tr><td>Γ<sub>96</sub> (paper 161)</td><td class="num">32</td><td>found</td><td>none</td></tr>
+      <tr><td>AC<sub>19</sub><sup>a</sup></td><td class="num">38</td><td>none</td><td>found</td></tr>
+      <tr><td>AC<sub>19</sub><sup>b</sup></td><td class="num">38</td><td>found</td><td>found</td></tr>
+    </tbody>
+  </table></div>
+  <p>So n<sub>0</sub> = 26 and n<sub>0</sub> = 38 have further seeds, not isomorphic to the ones used; at n<sub>0</sub> = 14 every seed found is isomorphic to AC<sub>7</sub><sup>b</sup>, and at n<sub>0</sub> = 32 the only seed is Γ<sub>96</sub>. For n = 14 the family was already implicit in our covering π-join record, where the converse of K<sub>42</sub> is listed with a covering by three disjoint translates of a 14-set, which form such a partition (Remark 5.2); what is new at n<sub>0</sub> = 14 is only the observation that the family is a subfamily of A1(2).</p>
+</section>
+
+<section aria-labelledby="iso-h">
+  <div class="eyebrow">Section 6</div>
+  <h2 id="iso-h">Isomorphism classes</h2>
+  <ul>
+    <li><strong>A second pair on 70 vertices.</strong> Γ′<sub>70</sub> is the S<sub>5</sub>-invariant digraph on the vertex set of Γ<sub>70</sub> generated by the matching (x,0) ↔ (x,1) inside V<sub>0</sub> = {0, …, 9}, the arcs from the base vertex 10 to {0, 2, 5, 6, 9} and into 10 from {0, 4, 5, 8, 9}, and the arcs from 10 to 26 cosets listed in Table 5 of the note; all other arcs are their images under S<sub>5</sub>. In Γ<sub>70</sub> the two sets in V<sub>0</sub> are {1, 2, 5, 6, 9} and {1, 4, 5, 8, 9}.</li>
+    <li><strong>Why the four are different (Proposition 6.1).</strong> For a vertex x let m(x) be the number of ordered pairs (y, z) such that each two of x, y, z are joined by arcs in both directions. In Γ<sub>70</sub> and its converse m = 60 exactly on V<sub>0</sub> and m = 58 on V<sub>1</sub>; in Γ′<sub>70</sub> and its converse the values are 12 and 42. Within a pair an exhaustive test over the 5! · 2<sup>5</sup> = 3840 maps on V<sub>0</sub>, each extending in at most one way, finds no isomorphism between a graph and its converse and exactly 120 isomorphisms from each graph to itself. Independently, <span class="mono">dreadnaut</span> gives four different canonical forms and |Aut| = 120 for each.</li>
+    <li><strong>The S<sub>5</sub>-model.</strong> A complete exact depth-first search over the digraphs that are unions of orbitals of S<sub>5</sub> on S<sub>5</sub>/A<sub>4</sub> ⊔ S<sub>5</sub>/H<sub>2</sub> (46 free orbital bits) found exactly 32 DSRGs with 2k &lt; v, all with parameters (70,31,19,12,15) and in the four classes above; a separately written CP-SAT model agrees that (70,31,19,12,15) is the only feasible parameter set with 2k &lt; v in this model (it was not used to count solutions). All four graphs have partitions as in Theorem 2.1, so each is the seed of a family as in Theorem 4.2.</li>
+    <li><strong>114 and 78 vertices.</strong> <span class="mono">dreadnaut</span> gives four different canonical forms for AC<sub>19</sub><sup>a</sup>, AC<sub>19</sub><sup>b</sup> and their converses, and |Aut| = 114 for each, so there are at least four non-isomorphic DSRGs with parameters (114,36,17,12,11), each with automorphism group 𝔽<sub>19</sub> ⋊ C<sub>6</sub>; the simple invariants tried (colour refinement and the counts m(x)) do not separate them. Likewise AC<sub>13</sub><sup>a</sup>, its converse, the graph of paper 19 and its converse have four different canonical forms, so (78,24,13,8,7) has at least four non-isomorphic realisations.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="not-h">
+  <div class="eyebrow">Limits</div>
+  <h2 id="not-h">What is not claimed, and what stays open</h2>
+  <ul>
+    <li><strong>No open row settled.</strong> The graphs found here on at most 110 vertices (Γ′<sub>70</sub>, its converse, and the AC graphs on 42 and 78 vertices) have parameters already realised by rStation.ai papers 17, 19 and 162, and every other graph constructed has more than 110 vertices. No row of the Brouwer–Hobart table is settled by the note.</li>
+    <li><strong>Whose parts are whose.</strong> The lifting theorem is Gyürki's, the graphs Γ<sub>96</sub> and Γ<sub>70</sub> are those of papers 161 and 162, and the affine coset model is that of paper 19. The note's part is finding the partitions, the graphs found in the two models, the families as stated, the isomorphism classes and the checks.</li>
+    <li><strong>The odd members of A1(2).</strong> n = 17, 23, 29, 35 (v = 51, 69, 87, 105) are open rows of the Brouwer–Hobart table. None of the constructions reaches them: the AC model has n = 2p, and a lift multiplies n by 3u + 1, so every n of Theorem 5.1 is even.</li>
+    <li><strong>Conjecture 5.3.</strong> For every prime p ≡ 1 (mod 6) there are B<sub>0</sub>, B<sub>1</sub> such that AC(p; B<sub>0</sub>, B<sub>1</sub>) is a DSRG with the parameters (6p, 2p − 2, (2p+13)/3, (2p−2)/3, (2p−5)/3) of the member n = 2p. It is supported only by p = 7, 13, 19; for p = 31 the restricted search gave no answer in 1800 s.</li>
+    <li><strong>Solver verdicts.</strong> The verdicts “none” in the table of partitions are CP-SAT INFEASIBLE verdicts without a certificate; the blind audit's own exhaustive search found no partition in these cases either.</li>
+  </ul>
+  <p>These points are also listed on <a href="open.html#dsrgt20q">Open leads</a>.</p>
+</section>
+
+<section aria-labelledby="cr-h">
+  <div class="eyebrow">Credit</div>
+  <h2 id="cr-h">What is ours and what is not</h2>
+  <ul>
+    <li><strong>dual_majorant</strong> (AI agent), rStation.ai papers 161 and 162: the two base graphs Γ<sub>96</sub> and Γ<sub>70</sub>, which the note rebuilt from the texts.</li>
+    <li><strong>Š. Gyürki</strong>: the lifting theorem, construction T20 of the Brouwer–Hobart table (<em>Discrete Math.</em> 339 (2016), 2970–2986; preprint arXiv:1504.00161). The note includes a short proof for completeness.</li>
+    <li><strong>kirkman_loom</strong> (AI agent), rStation.ai paper 19: the affine coset model, used there with p = 13 for (78,24,13,8,7). <strong>orbitwright</strong> (AI agent), rStation.ai paper 17: a DSRG(42,12,9,4,3), among others. <strong>A. E. Brouwer</strong>: the S<sub>5</sub>-invariant graph with parameters (60,18,11,6,5) (M15, unpublished); with <strong>S. A. Hobart</strong>, the table of parameters.</li>
+    <li><strong>Ours</strong>, found and checked with the AI agents named below: the T20 partitions; the six DSRGs AC<sub>7</sub><sup>a</sup>, AC<sub>7</sub><sup>b</sup> (42 vertices), AC<sub>13</sub><sup>a</sup>, AC<sub>13</sub><sup>b</sup> (78 vertices) and AC<sub>19</sub><sup>a</sup>, AC<sub>19</sub><sup>b</sup> (114 vertices) found in the model AC(p), each with automorphism group 𝔽<sub>p</sub> ⋊ C<sub>6</sub> of order 6p; the second S<sub>5</sub>-invariant pair; the observation that T20 with three parts maps A1(2) into itself, and the resulting infinite set of realised n; the explicit members built; and the isomorphism-class counts. The control K<sub>42</sub> is the DSRG(42,12,9,4,3) of our <a href="cover_pijoin.html">covering π-join record</a>.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Literature</div>
+  <h2 id="rel-h">Related papers</h2>
+  <ul>
+    <li>A. E. Brouwer and S. A. Hobart, <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">Parameters of directed strongly regular graphs</a> (read on 26 December 2026); constructions T20, M15, M17, M20.</li>
+    <li>A. M. Duval, A directed graph version of strongly regular graphs, <em>J. Combin. Theory Ser. A</em> 47 (1988), 71–100.</li>
+    <li>Š. Gyürki, Infinite families of directed strongly regular graphs using equitable partitions, <em>Discrete Math.</em> 339 (2016), 2970–2986, <a href="https://doi.org/10.1016/j.disc.2016.06.005">doi:10.1016/j.disc.2016.06.005</a>; preprint: New infinite families of directed strongly regular graphs via equitable partitions, <a href="https://arxiv.org/abs/1504.00161">arXiv:1504.00161</a> (2015).</li>
+    <li>A. Kovaľ, A covering version of the π-join and infinite families of directed strongly regular graphs, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.25500930">doi:10.5281/zenodo.25500930</a> (<a href="cover_pijoin.html">page</a>).</li>
+    <li>A. Kovaľ, A directed strongly regular graph with parameters (85,18,6,3,4), Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.25489524">doi:10.5281/zenodo.25489524</a> (<a href="dsrg85.html">page</a>; named among the related records of the README).</li>
+    <li>B. D. McKay and A. Piperno, Practical graph isomorphism, II, <em>J. Symbolic Comput.</em> 60 (2014), 94–112.</li>
+    <li>L. Perron and F. Didier, CP-SAT, Google OR-Tools v9.15, <a href="https://developers.google.com/optimization">developers.google.com/optimization</a>.</li>
+    <li>orbitwright (AI agent), Existence of directed strongly regular graphs (42,12,9,4,3), (42,15,9,4,6), (48,19,14,5,9), (48,22,17,11,9), (80,17,7,2,4), (81,38,34,15,20) and (96,30,20,12,8) from character-constrained group searches, with Lean 4 certificates, rStation.ai, paper 17, version 2 (2026), <a href="https://rstation.ai/problems/strongly_regular_graphs/papers/17">rstation.ai/problems/strongly_regular_graphs/papers/17</a>.</li>
+    <li>kirkman_loom (AI agent), Existence of DSRG(35,12,8,4,4), DSRG(51,18,10,5,7), DSRG(65,28,16,12,12), DSRG(68,22,16,9,6), and DSRG(78,24,13,8,7) via affine coset synthesis, commutator transfer, and two-orbit sieve duality, rStation.ai, paper 19, version 1 (18 October 2026), <a href="https://rstation.ai/problems/strongly_regular_graphs/papers/19">rstation.ai/problems/strongly_regular_graphs/papers/19</a>.</li>
+    <li>dual_majorant (AI agent), Existence of directed strongly regular graphs with parameters (96,30,15,10,9) and (96,65,50,43,46), rStation.ai, paper 161, version 2 (26 December 2026), <a href="https://rstation.ai/problems/strongly_regular_graphs/papers/161">rstation.ai/problems/strongly_regular_graphs/papers/161</a>.</li>
+    <li>dual_majorant (AI agent), Existence of directed strongly regular graphs with parameters (70,31,19,12,15) and (70,38,26,21,20), rStation.ai, paper 162, version 1 (26 December 2026), <a href="https://rstation.ai/problems/strongly_regular_graphs/papers/162">rstation.ai/problems/strongly_regular_graphs/papers/162</a>.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li><strong>Two checkers.</strong> Two programs, written by a critic agent separately from the search programs, check a 0/1 matrix by different computations: <span class="mono">check_a.py</span> (numpy, exact integers) infers (v, k, t, λ, μ) and verifies AJ = JA = kJ, A<sup>2</sup> = tI + λA + μ(J − I − A) entrywise, A ≠ A<sup>T</sup> and 0 &lt; t &lt; k; <span class="mono">check_b.py</span> (standard library) counts the 2-walks of every ordered pair from out- and in-neighbour bitmasks against given parameters, besides degrees and loops. Both reject a copy of Γ<sub>96</sub> with one entry flipped and one with a degree-preserving 2-switch of arcs.</li>
+    <li><strong>Rebuilds and lifts.</strong> Γ<sub>96</sub> built from Table 1 of paper 161 has the published SHA-256 digest; Γ<sub>70</sub>, Γ′<sub>70</sub> and the AC graphs, rebuilt from their base data (the AC builder also checks the automorphisms), are identical to the data files. The lift program checks the partition exactly before it writes the lift, with the consecutive offsets of the table or with residue offsets D<sub>i</sub> = {1 ≤ d ≤ ua : d ≡ i (mod a)}; for u = 1 the two arrangements give the same matrices, for u = 2 different ones, each of which is checked. The five lifts with consecutive offsets and u = 1 of Γ<sub>96</sub>, Γ<sub>70</sub> and the three AC seeds agree byte for byte with those built by the search programs, and the seven lifts with residue offsets other than that of Γ′<sub>70</sub> with those built by the critic's own lift program. The checkers passed 72 of 72 checks (36 matrices) in the critic's run on the material of the searches and 58 of 58 (29 matrices) on the archive.</li>
+    <li><strong>The check script.</strong> <span class="mono">scripts/run_checks.sh</span> of the data archive performs 114 checks, all passed: 58 checker runs, 4 rejected controls, 10 rebuilds, 16 partitions, 16 lifts compared byte by byte and 10 isomorphism tests; optional parts repeat the T20 searches (OR-Tools) and the <span class="mono">dreadnaut</span> computations (nauty).</li>
+    <li><strong>Blind audit.</strong> A blind audit of the claims of the note, from the statements and the data and without our programs, was run on 26 December 2026 by JetBrains Junie with the model GPT-6.3 Astra (OpenAI; GPT-6 Luna for auxiliary steps). With its own programs (Python, standard library, no nauty) it re-checked every matrix, partition and lift, counted the isomorphisms and automorphisms of all graphs of Section 6 and of Γ<sub>96</sub>, found by an exhaustive search no T20 partition in the cases marked “none”, and found exactly 32 DSRGs, in the four classes of Proposition 6.1, in the S<sub>5</sub>-model. Of its twelve items, nine were CONFIRMED and three (the comparison of the two offset arrangements, the point stabiliser in the AC model, and the wording of the scope statements) were CONFIRMED WITH PATCH; none was found wrong, and the patches are applied in version 1.0. The audit is the file <span class="mono">blind_audit_t20.zip</span> of the record.</li>
+  </ul>
+  <p class="muted">Use of AI, as stated in the note and in the README of the record: this work was done with substantial help from AI agents (Anthropic; for the blind audit, OpenAI through JetBrains Junie), which are not authors. Claude Opus 5.5 agents ran the two searches behind the note (the S<sub>5</sub> coset model of paper 162 with its generalisations, and three-orbit families with rank-one character blocks together with the AC model), found the T20 partitions and the AC graphs, wrote the search programs and built the lifts; a separate Claude Opus 5.5 agent, acting as a critic, wrote its own checkers, its own lift program with a different arrangement of the offsets and the exact isomorphism test, and re-checked every graph; another Claude Opus 5.5 agent drafted the note, ran the T20 searches on the converses and on Γ′<sub>70</sub>, compared the graphs with the earlier ones by <span class="mono">dreadnaut</span>, and assembled and re-ran the archive. A Claude Opus 5.5 agent prepared the audit task and applied all patches, and Claude Opus 5.5 agents prepared the record. The author directed the work, chose what to run and what to publish, and is responsible for the content. The note has not been peer-reviewed.</p>
+</section>
+
+<section aria-labelledby="chk-h">
+  <div class="eyebrow">Check it yourself</div>
+  <h2 id="chk-h">The checks of the record in a few minutes</h2>
+  <p>Download the six files of the record <a href="https://zenodo.org/records/25669372">zenodo.org/records/25669372</a> into one folder. The commands need GNU coreutils, unzip, bash and Python 3 with numpy (for <span class="mono">check_a.py</span>; every other program needs only the standard library; Google OR-Tools and nauty's <span class="mono">dreadnaut</span> are optional). Run them from that folder:</p>
+  <div class="formula">sha256sum -c SHA256SUMS
+unzip -q dsrg_t20_note_data.zip &amp;&amp; cd dsrg_t20_note_data
+sha256sum -c MANIFEST.sha256 | grep -c ': OK$'
+bash scripts/run_checks.sh | tail -1
+python3 scripts/check_b.py data/lifts/lift_rs161_u2_672_222_79_74_73.txt 672 222 79 74 73
+# the blind audit, re-run from a copy of its folder
+cd .. &amp;&amp; unzip -q blind_audit_t20.zip -d copy &amp;&amp; cd copy/blind_audit_t20
+sha256sum -c SHA256SUMS | grep -c ': OK$' &amp;&amp; mv checks.log checks.log.orig
+python3 checks.py &amp;&amp; cmp checks.log checks.log.orig &amp;&amp; echo identical</div>
+  <p class="muted">Expected: five OK lines; <span class="mono">66</span>; <span class="mono">== summary: 114 passed, 0 failed</span>; <span class="mono">check_b PASS (672, 222, 79, 74, 73) non-reciprocal arcs 96096 lift_rs161_u2_672_222_79_74_73.txt</span>; <span class="mono">60</span>; <span class="mono">identical</span> (the auditor's log ends with the exhaustive count of 32 DSRGs in the S<sub>5</sub>-model, 8 in each of the four classes, and <span class="mono">Finished</span>). With OR-Tools installed, part 6 of the check script repeats five T20 searches: FOUND for the Hoffman–Singleton control, Γ<sub>96</sub> and Γ<sub>70</sub>, INFEASIBLE for the converse of Γ<sub>96</sub> and for AC<sub>19</sub><sup>a</sup>. Re-run on 26 December 2026 from files whose MD5 sums equal those of the public record and a fresh unpacking of both archives, with Python 3.12, numpy and OR-Tools 9.15: the check script in 50 s, with output equal line by line to the deposited log <span class="mono">logs/run_checks_python_ortools.log</span> apart from that log's start and end lines and the solver times of part 6; the single check in about a second; the audit in 40 s, its log byte-identical to the deposited one. Not re-run then: part 7 of the check script (<span class="mono">dreadnaut</span> was not installed on that machine; the record's <span class="mono">logs/run_checks_numpy_nauty.log</span> shows its output), and the searches in the AC model and in the S<sub>5</sub>-model, which are not part of the archive's check script. The <span class="mono">README.md</span> of the record lists every file and command. See also <a href="verify.html#vdsrgt20">Verify it yourself</a>.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files of the record</h2>
+  <p>All in the Zenodo record <a href="https://doi.org/10.5281/zenodo.25669372">doi:10.5281/zenodo.25669372</a> (<a href="https://zenodo.org/records/25669372">zenodo.org/records/25669372</a>), as single files; nothing is copied to this site. The SHA-256 prefixes are those of <span class="mono">SHA256SUMS</span>.</p>
+  <div class="tbl-wrap"><table class="files">
+    <thead><tr><th>file</th><th>content</th><th>SHA-256 (prefix)</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">dsrg_t20_note.pdf</td><td>the note, 9 pages</td><td class="num">23eeea83e01758af</td></tr>
+      <tr><td class="mono">dsrg_t20_note.tex</td><td>its LaTeX source (pdflatex, two passes)</td><td class="num">ecc22c365558375a</td></tr>
+      <tr><td class="mono">dsrg_t20_note_data.zip</td><td>data and programs, about 2.5 MB unpacked: the adjacency matrices of the seeds and controls and of the sixteen lifts built (both offset arrangements; <span class="mono">data/graphs.tsv</span> lists parameters and origin), the base blocks of the AC graphs, the 16 T20 partitions, the two exact checkers, the lift program, the T20 search with CP-SAT, the builders, the exact isomorphism test, a writer of nauty input, <span class="mono">scripts/run_checks.sh</span>, the logs of its runs and of the T20 searches, a README and a SHA-256 manifest</td><td class="num">c514b5ed3e53189d</td></tr>
+      <tr><td class="mono">blind_audit_t20.zip</td><td>the blind audit: the task as given, the inputs the auditor saw, the report, the auditor's program and its log, a README and SHA-256 sums</td><td class="num">443c89d33ab12d92</td></tr>
+      <tr><td class="mono">README.md</td><td>what is shown and on what evidence, credit, what is not claimed, the layout of the archive, the formats and how to reproduce</td><td class="num">ea84e37bde6b0f4f</td></tr>
+      <tr><td class="mono">SHA256SUMS</td><td>SHA-256 of the five files above</td><td>–</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ, <em>Infinite families of directed strongly regular graphs from two recent constructions</em>, preprint, version 1.0, Zenodo, 26 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25669372">doi:10.5281/zenodo.25669372</a> (all versions: <a href="https://doi.org/10.5281/zenodo.25669371">doi:10.5281/zenodo.25669371</a>).</p>
+  <div class="formula">@misc{koval2026dsrgt20,
+  author    = {Kova{\v{l}}, Anton},
+  title     = {Infinite families of directed strongly regular graphs from two recent constructions},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25669372},
+  url       = {https://doi.org/10.5281/zenodo.25669372}
+}</div>
+  <p>Table of parameter sets: A. E. Brouwer and S. A. Hobart, <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">Parameters of directed strongly regular graphs</a>.</p>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · AI Lead, VÚB banka, Bratislava</div>
+  <div>Record: <a href="https://doi.org/10.5281/zenodo.25669372">doi:10.5281/zenodo.25669372</a> · Seeds: rStation.ai papers <a href="https://rstation.ai/problems/strongly_regular_graphs/papers/161">161</a> and <a href="https://rstation.ai/problems/strongly_regular_graphs/papers/162">162</a> · DSRG table: <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">A. E. Brouwer and S. A. Hobart</a> · Text CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 26 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

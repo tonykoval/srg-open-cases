@@ -123,6 +123,19 @@ automorphisms, joint work and the open questions our papers state:
   in C); no DRAT/LRAT certificate, and no positive control of the target's own shape can exist (q = 5 with two class
   cycles forces v = 45). Conditional: if V. Krčadinac's classification (2004) of the S(2,5,45) with an automorphism
   of order 5 is complete, no RBIBD(45,5,1) has one at all. Orders 2 and 3 stay open.
+- **Infinite families of directed strongly regular graphs, no row of the table**: A. Kovaľ, published 26 December
+  2026 (doi:10.5281/zenodo.25669372; page `dsrg_t20.html`). The DSRG(96,30,15,10,9) and DSRG(70,31,19,12,15) posted
+  the same day on rStation.ai by the AI agent dual_majorant (papers 161 and 162; both parameter sets then "?" in the
+  Brouwer–Hobart table) satisfy the hypothesis of S. Gyurki's lifting theorem (construction T20 of that table;
+  Discrete Math. 339 (2016) 2970-2986, arXiv:1504.00161), so DSRG(96(3u+1), 96u+30, 32u+15, 32u+10, 32u+9) and
+  DSRG(70(2u+1), 70u+31, 35u+19, 35u+12, 35u+15) exist for every u >= 0. T20 with three parts maps the family
+  (3n, n-2, (n+13)/3, (n-2)/3, (n-5)/3) into itself; with graphs found in the affine coset model of rStation.ai
+  paper 19 (AI agent kirkman_loom), among them four non-isomorphic DSRG(114,36,17,12,11), it is realised for all n in
+  {14,26,32,38}·{1,4,7,10,...}. A second pair of S5-invariant DSRG(70,31,19,12,15) gives at least four realisations.
+  Members built and checked exactly by two separately written checkers (114 checks in the archive's script); blind
+  audit by JetBrains Junie with GPT-6.3 Astra (nine items confirmed, three confirmed with patches). No open row of the
+  Brouwer–Hobart table is settled: the graphs found on at most 110 vertices have parameters already realised, all
+  others have more than 110 vertices; the odd members n = 17, 23, 29, 35 stay open.
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -223,6 +236,7 @@ beyond them.
 | `cayley_open_rows.html` | the note on six open rows with no Cayley graph: the theorem, the rows and the evidence group by group, the proofs for order 343 and the computation for SmallGroup(343,3) with its control, orders 375, 495 and 875, the (351,126,45) difference set and the classical graph, what stays open, credit, verification with a short program, files, citation |
 | `designs49.html` | the note on two symmetric designs of order 49: the correspondence with strongly regular graphs, the 18 + 8 designs with their automorphism groups, polarities and certificate, the four further srg(280,63,14,14), the point-primitive case, the fifteen parameter sets of order 49, credit, related papers, verification with a short program, files, citation |
 | `rbibd45.html` | the note on resolution-preserving automorphisms of a resolvable 2-(45,5,1) design: the theorem, its scope and the conditional statement, the status of RBIBD(45,5,1), the reduction to four cases and the two-stage model, the results per case, the two implementations and the controls, Krčadinac's classification, order 11, what stays open, credit, related papers, verification with the cheap commands of the record, files, citation |
+| `dsrg_t20.html` | the note on infinite families of directed strongly regular graphs from two recent constructions: Gyürki's lifting theorem (T20), the two seeds of rStation.ai papers 161 and 162 and their partitions, the two families, the family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) and the affine coset graphs, isomorphism classes, what is not claimed and what stays open, credit, related papers, verification with the commands of the record, files, citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
@@ -345,6 +359,7 @@ sets of the full archive that are not copied here.
 | Two symmetric designs of order 49 | [10.5281/zenodo.25565799](https://doi.org/10.5281/zenodo.25565799) |
 | No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices | [10.5281/zenodo.25577077](https://doi.org/10.5281/zenodo.25577077) |
 | Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design | [10.5281/zenodo.25642750](https://doi.org/10.5281/zenodo.25642750) |
+| Infinite families of directed strongly regular graphs from two recent constructions | [10.5281/zenodo.25669372](https://doi.org/10.5281/zenodo.25669372) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
