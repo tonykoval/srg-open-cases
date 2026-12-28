@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Directed strongly regular graphs with parameters (63,24,18,9,9) and (85,32,16,12,12)</title>
+<meta name="description" content="A. Kovaľ, 28 December 2026. Directed strongly regular graphs with parameters (63,24,18,9,9) and (85,32,16,12,12) and their complements realise four open rows of the Brouwer–Hobart table. A partition and two uniform coverings give three infinite families.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a><a href="dsrg_t20.html">Directed srg by T20 lifts<small>infinite families from graphs on 96 and 70 vertices; no open row settled</small></a><a href="dsrg6385.html" aria-current="page">Directed srg on 63 and 85 vertices<small>four open rows of the Brouwer–Hobart table</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="cayley_open_rows.html">No Cayley graph on six open rows<small>343, 375, 495 and 875 vertices; the rows stay open</small></a><a href="gq.html">Generalized quadrangles</a><a href="rbibd45.html">Resolvable 2-(45,5,1) designs<small>no automorphism of order 5 preserving a resolution; no row of the table</small></a><div class="gh">Corollaries</div><a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a><a href="designs49.html">Symmetric designs of order 49<small>2-(280,63,14) and 2-(261,65,16); no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg460.html"><span class="pm">(460, 99, 18, 22)</span><small>more than 2³⁵³ graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-four Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Construction · four open rows of the Brouwer–Hobart table</div>
+<h1>Directed strongly regular graphs with parameters (63,24,18,9,9) and (85,32,16,12,12)</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <div class="eyebrow">Abstract</div>
+  <p class="lead">We construct directed strongly regular graphs with parameters (63,24,18,9,9) and (85,32,16,12,12). With their complements they realise four open rows of the Brouwer–Hobart table. On 63 vertices we obtain a pair of non-isomorphic converse digraphs on the points and certain frames of the affine plane of order three. On 85 vertices we obtain two such pairs on five directions and eighty marked planes in 𝔽<sub>16</sub>. We give the arc rules and distinguish the six classes by counts of common neighbours. A partition and two uniform coverings give infinite families of orders 63(3u+1), 63(7u+1) and 85(5u+1).</p>
+  <div class="chips">
+    <a class="chip ok" href="#frames-h">63 vertices · points and frames</a>
+    <a class="chip ok" href="#planes-h">85 vertices · directions and marked planes</a>
+    <a class="chip" href="#iso-h">44 matrices · six classes</a>
+    <a class="chip" href="#fam-h">three infinite families</a>
+    <a class="chip comp" href="#ev-h">independent checks and blind audit</a>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25713772">doi:10.5281/zenodo.25713772</a>
+    <span class="chip">preprint, version 1.0 · CC BY 4.0</span>
+    <span class="chip">AI-assisted · not peer reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">DSRG(63,24,18,9,9) and DSRG(85,32,16,12,12) with complements (63,38,32,22,24) and (85,52,36,31,33)</dd></div>
+<div><dt>Result</dt><dd>Construction · directed strongly regular graphs · four open rows of the Brouwer–Hobart table</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>28 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25713772">10.5281/zenodo.25713772</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>The two seeds and their complements realise four rows marked “?” in the Brouwer–Hobart table of directed strongly regular graphs on 28 December 2026.</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">computer-assisted</span><span class="chip">three independent programs</span><span class="chip">standalone checker</span><span class="chip">blind audit</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25713772">Paper and data</a><a href="papers.html#dsrg-h">Cite</a><a href="verify.html#vdsrg6385">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute · Theorem 1</div>
+  <h2 id="m1-h">Four open rows realised</h2>
+  <p>On 28 December 2026 the <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">table of A. E. Brouwer and S. A. Hobart</a> marked all four parameter sets below with “?”. The table below pairs each seed parameter set (v, k, t, λ, μ) with its complement.</p>
+  <div class="tbl-wrap"><table aria-label="Seed parameters, complements and numbers of classes">
+    <thead><tr><th>Seed parameters</th><th>Complement</th><th>Search matrices</th><th>Seed classes</th><th>Up to converse</th><th>Complement classes</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">(63,24,18,9,9)</td><td class="mono">(63,38,32,22,24)</td><td class="num">12</td><td class="num">2</td><td class="num">1</td><td>at least 2</td></tr>
+      <tr><td class="mono">(85,32,16,12,12)</td><td class="mono">(85,52,36,31,33)</td><td class="num">32</td><td class="num">4</td><td class="num">2</td><td>at least 4</td></tr>
+    </tbody>
+  </table></div>
+  <p>On 27 December 2026 a search for unions of orbits on ordered pairs under a group acting on two coset spaces G/H<sub>1</sub> ⊔ G/H<sub>2</sub> returned these 44 matrices. The note constructs Γ on 63 vertices and Δ<sub>A</sub>, Δ<sub>B</sub> on 85. Reversing all arcs gives the other three graphs. The counts classify the search output and give <strong>lower bounds</strong> for the parameter sets.</p>
+  <div class="m1 wide">
+    <div class="txt"><dl>
+      <div><dt>DSRG</dt><dd>In Duval's definition the digraph has v vertices, no loops and in- and out-degree k. At each vertex t outgoing arcs have reverses, with 0 &lt; t &lt; k. For distinct x and y the number of walks x → z → y is λ if x → y and μ otherwise. With A<sub>xy</sub> = 1 for x → y and J the all-ones matrix, AJ = JA = kJ and A² = tI + λA + μ(J − I − A).</dd></div>
+      <div><dt>Converse</dt><dd>Transposing A reverses the arcs and preserves the parameters.</dd></div>
+      <div><dt>Complement</dt><dd>J − I − A has parameters (v, v − k − 1, v − 2k + t − 1, v − 2k + μ − 2, v − 2k + λ). Complementation is an involution that commutes with reversal and relabelling.</dd></div>
+    </dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="frames-h">
+  <div class="eyebrow">Construction · Γ</div>
+  <h2 id="frames-h">63 vertices from points and frames</h2>
+  <p>Take the nine points of the affine plane 𝔽<sub>3</sub>² as row vectors. The other 54 vertices are frames F = (p, h, {±w}). Here p is a point, h = (e, 0) is a nonzero horizontal vector and {±w} consists of the two nonzero vectors of a non-horizontal direction. Normalise w = (c, 1) with c ∈ 𝔽<sub>3</sub>.</p>
+  <ul>
+    <li><strong>Between points.</strong> Put x → y when their second coordinates differ. This gives the undirected K<sub>3,3,3</sub>.</li>
+    <li><strong>From a point to a frame.</strong> Put x → F exactly when x − p ∈ {0, w, −w}.</li>
+    <li><strong>From a frame to a point.</strong> Put F → y exactly when y − p ∈ {w, −w, h}.</li>
+    <li><strong>Between frames.</strong> Put F → F′ exactly when a tuple (a, d, b, g) below and a common sign ε ∈ {1, −1} give the following normalised coordinates.</li>
+  </ul>
+  <div class="formula">p′ − p = ah + εbw,    h′ = dh,    w′ = w + εgh</div>
+  <div class="formula">(0,1,1,0)   (0,1,1,2)   (0,2,0,0)   (0,2,1,1)
+(1,1,0,1)   (1,2,0,1)   (1,2,1,0)   (2,1,0,0)
+(2,1,1,2)   (2,2,0,0)   (2,2,0,1)   (2,2,1,0)</div>
+  <p>For three tuples both signs give the same target, leaving 21 frame targets. The affine maps x ↦ xM + t with M invertible lower triangular preserve the rules. Normalising the image of w only changes the common sign.</p>
+</section>
+
+<section aria-labelledby="planes-h">
+  <div class="eyebrow">Construction · Δ<sub>A</sub> and Δ<sub>B</sub></div>
+  <h2 id="planes-h">85 vertices from directions and marked planes</h2>
+  <p>In 𝔽<sub>16</sub> = 𝔽<sub>2</sub>[z] with z⁴ = z + 1, encode ∑ a<sub>i</sub>z<sup>i</sup> for i = 0, …, 3 by the hexadecimal digit of ∑ a<sub>i</sub>2<sup>i</sup>. The five directions are the 𝔽<sub>4</sub>-lines D<sub>i</sub> = 𝔽<sub>4</sub>z<sup>i</sup> for i ∈ ℤ<sub>5</sub>.</p>
+  <p>A marked plane (P, u) consists of a plane P = y + K, with K of dimension two over 𝔽<sub>2</sub>, and a nonzero u ∈ K. Write the four digits of P in increasing order followed by the digit of u. Take the 80 marked planes in the orbit of P<sub>*</sub> = <span class="mono">01891</span> under the group</p>
+  <div class="formula">G = {x ↦ ax<sup>2<sup>r</sup></sup> + b : a⁵ = 1, 0 ≤ r &lt; 4, b ∈ 𝔽<sub>16</sub>}.</div>
+  <p>Apply the whole map to P and only the linear part to u and the directions. There are no arcs between directions.</p>
+  <ul>
+    <li><strong>From a direction to a plane.</strong> Put D<sub>i</sub> → (P, u) if D<sub>i</sub> ∩ K = {0}.</li>
+    <li><strong>From a plane to a direction.</strong> Let u ∈ D<sub>r</sub> and let D<sub>r+a</sub>, D<sub>r+b</sub> contain the other two nonzero vectors of K. Put (P, u) → D<sub>r+j</sub> if j² = 2ab in ℤ<sub>5</sub>. At P<sub>*</sub> the offsets 3 and 4 give the targets D<sub>2</sub> and D<sub>3</sub>.</li>
+    <li><strong>Between planes.</strong> For each entry Q in the row of the chosen graph, take all images of P<sub>*</sub> → Q under G. The columns group the representatives by orbit size under the stabiliser of P<sub>*</sub>.</li>
+  </ul>
+  <div class="tbl-wrap"><table aria-label="Marked plane targets from 01891 by stabiliser orbit size">
+    <thead><tr><th>Graph</th><th>Size 1</th><th>Size 2</th><th>Size 4</th></tr></thead>
+    <tbody>
+      <tr><td>Δ<sub>A</sub></td><td class="mono">23AB1 23AB8 45CD1 45CD8</td><td class="mono">028AA 048CC 078F8 078FF 23CDF<br>23EF1 26AEC 45EF1 46CEA</td><td class="mono">03CFC 05AFA</td></tr>
+      <tr><td>Δ<sub>B</sub></td><td class="mono">01898 23AB1 45CD1 67EF8</td><td class="mono">01AB1 01CD1 028AA 048CC 078F8<br>23CDF 25ADF 26AEC 46CEA</td><td class="mono">03CFC 05AFA</td></tr>
+    </tbody>
+  </table></div>
+  <p>Thus 4 + 9 · 2 + 2 · 4 = 30 out-neighbours of P<sub>*</sub> are marked planes. The tables defining the arcs in both constructions were computed from the search matrices.</p>
+</section>
+
+<section aria-labelledby="iso-h">
+  <div class="eyebrow">Proof of Theorem 1</div>
+  <h2 id="iso-h">How the six classes are distinguished</h2>
+  <p>Let R<sub>x</sub> be the out-neighbours of x and C<sub>y</sub> the in-neighbours of y. The size of R<sub>x</sub> ∩ C<sub>y</sub> counts the walks x → z → y. The arc rules give the following counts, with no vertex in its own row.</p>
+  <div class="tbl-wrap"><table aria-label="Degrees and two-step walk counts">
+    <thead><tr><th>Graph</th><th>Each degree</th><th>Walks to self</th><th>Walks to each other vertex</th><th>Ordered pairs with distinct ends</th><th>Square</th></tr></thead>
+    <tbody>
+      <tr><td>Γ</td><td class="num">24</td><td class="num">18</td><td class="num">9</td><td class="num">3906</td><td>9I + 9J</td></tr>
+      <tr><td>Δ<sub>A</sub>, Δ<sub>B</sub> (each)</td><td class="num">32</td><td class="num">16</td><td class="num">12</td><td class="num">7140</td><td>4I + 12J</td></tr>
+    </tbody>
+  </table></div>
+  <p>Now compare two rows. Over unordered pairs of distinct vertices, let m⁺ be the largest number of common out-neighbours and n⁺ the number of pairs with exactly two common out-neighbours. Define m⁻ and n⁻ in the same way using columns.</p>
+  <div class="tbl-wrap"><table aria-label="Common neighbours and numbers of search matrices in each converse pair">
+    <thead><tr><th>Graph</th><th>Max. common out</th><th>Max. common in</th><th>Pairs with two common out</th><th>Pairs with two common in</th><th>Matrices in this class</th><th>In the converse class</th></tr></thead>
+    <tbody>
+      <tr><td>Γ</td><td class="num">15</td><td class="num">12</td><td class="num">0</td><td class="num">0</td><td class="num">6</td><td class="num">6</td></tr>
+      <tr><td>Δ<sub>A</sub></td><td class="num">28</td><td class="num">24</td><td class="num">320</td><td class="num">240</td><td class="num">8</td><td class="num">8</td></tr>
+      <tr><td>Δ<sub>B</sub></td><td class="num">28</td><td class="num">24</td><td class="num">320</td><td class="num">280</td><td class="num">8</td><td class="num">8</td></tr>
+    </tbody>
+  </table></div>
+  <p>Reversal swaps the unequal maxima m⁺ and m⁻, so each graph is non-isomorphic to its converse. The count n⁻ separates Δ<sub>A</sub> from Δ<sub>B</sub>. The archive gives 44 explicit permutations from these graphs or their converses to the search matrices. Testing every permutation on all rows accounts for the entire search output.</p>
+  <p><strong>Spectra.</strong> Since λ = μ, A² = (t − μ)I + μJ. The spectrum of Γ is 24<sup>1</sup>, 3<sup>27</sup>, (−3)<sup>35</sup>. Both Δ graphs have spectrum 32<sup>1</sup>, 2<sup>34</sup>, (−2)<sup>50</sup>. Transposition preserves the spectra, and the lifts preserve the restricted eigenvalues.</p>
+</section>
+
+<section aria-labelledby="aut-h">
+  <div class="eyebrow">Symmetry</div>
+  <h2 id="aut-h">Full automorphism groups and orbits</h2>
+  <p>The affine actions in the constructions attain the full group orders. Each entry applies to a single graph, and reversal preserves the actions. Exponents on the arc lengths give the number of orbits of that length.</p>
+  <div class="tbl-wrap"><table aria-label="Full automorphism groups, vertex stabilisers and arc orbits">
+    <thead><tr><th>Graph</th><th>Order</th><th>Vertex orbits</th><th>Stabilisers in order</th><th>Arc orbits</th><th>Arc orbit lengths</th></tr></thead>
+    <tbody>
+      <tr><td>Γ</td><td class="num">108</td><td class="num">9 + 54</td><td>D<sub>12</sub> (dihedral of order 12), C<sub>2</sub></td><td class="num">17</td><td>54<sup>6</sup>, 108<sup>11</sup></td></tr>
+      <tr><td>Δ<sub>A</sub>, Δ<sub>B</sub> (each)</td><td class="num">320</td><td class="num">5 + 80</td><td>a group of order 64, C<sub>2</sub> × C<sub>2</sub></td><td class="num">19</td><td>80<sup>8</sup>, 160<sup>9</sup>, 320<sup>2</sup></td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>For Γ the group is (C<sub>3</sub>² ⋊ C<sub>3</sub>) ⋊ C<sub>2</sub>², identified by GAP as <span class="mono">SmallGroup(108,17)</span>.</li>
+    <li>For each Δ the group is (C<sub>2</sub>⁴ ⋊ C<sub>5</sub>) ⋊ C<sub>4</sub>, identified by GAP as <span class="mono">SmallGroup(320,1635)</span>.</li>
+  </ul>
+  <p>The exhaustive isomorphism test colours each ordered pair by equality, the two arc indicators and the counts of common out-neighbours, common in-neighbours and common neighbours joined in both directions. It groups vertices by their multisets of colours, tries each possible image of a vertex from a smallest non-singleton cell, then splits cells by colour and rejects mismatches. At a discrete partition it tests the permutation on every row. Each isomorphism follows exactly one branch, so testing a graph against itself counts its full group.</p>
+</section>
+
+<section aria-labelledby="fam-h">
+  <div class="eyebrow">Theorem 2</div>
+  <h2 id="fam-h">Three infinite families and their complements</h2>
+  <p>For every integer u ≥ 0 the following parameters and their complementary parameters are realised. At u = 0 take the seeds. F1 uses Š. Gyürki's lifting theorem (T20). F2 and F3 use the <a href="cover_pijoin.html">covering π-join</a>.</p>
+  <div class="tbl-wrap"><table aria-label="The three infinite families">
+    <thead><tr><th>Family</th><th>Seed</th><th>Parameters</th></tr></thead>
+    <tbody>
+      <tr><td>F1</td><td>Γ</td><td class="mono">(63(3u+1), 63u+24, 21u+18, 21u+9, 21u+9)</td></tr>
+      <tr><td>F2</td><td>Γ</td><td class="mono">(63(7u+1), 189u+24, 81u+18, 81u+9, 81u+9)</td></tr>
+      <tr><td>F3</td><td>Δ<sub>A</sub></td><td class="mono">(85(5u+1), 170u+32, 68u+16, 68u+12, 68u+12)</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Incoming arcs.</strong> Take q sets S<sub>i</sub> of size b, with 0 &lt; b &lt; v, covering every vertex exactly c times, where 1 ≤ c &lt; q. Then qb = cv. Each vertex y must receive λ + b − k arcs from S<sub>i</sub> if y belongs to that set, and μ otherwise. For c = 1 the sets form a partition.</p>
+  <p><strong>Joining copies.</strong> For u ≥ 1 take N = qu + 1 copies indexed by ℤ<sub>N</sub> and keep the seed arcs inside each copy. For g ≠ h put (x, g) → (y, h) precisely when y ∈ S<sub>i</sub>, choosing i by the offset below.</p>
+  <div class="formula">h − g ∈ (i − 1)u + {1, …, u}  (mod N)</div>
+  <p>The resulting parameters are (Nv, k + ucv, t + ubc, λ + ubc, μ + ubc). Complementing the lift amounts to complementing the seed and replacing each S<sub>i</sub> by its complement with the same offsets. The new multiplicity is q − c. The table gives the incoming counts and the first lifts at u = 1.</p>
+  <div class="tbl-wrap"><table aria-label="Covering data, incoming counts and first lifts">
+    <thead><tr><th>Family</th><th>Sets</th><th>Set size</th><th>Multiplicity</th><th>Inside</th><th>Outside</th><th>First lift</th><th>Its complement</th></tr></thead>
+    <tbody>
+      <tr><td>F1</td><td class="num">3</td><td class="num">21</td><td class="num">1</td><td class="num">6</td><td class="num">9</td><td class="mono">(252,87,39,30,30)</td><td class="mono">(252,164,116,106,108)</td></tr>
+      <tr><td>F2</td><td class="num">7</td><td class="num">27</td><td class="num">3</td><td class="num">12</td><td class="num">9</td><td class="mono">(504,213,99,90,90)</td><td class="mono">(504,290,176,166,168)</td></tr>
+      <tr><td>F3</td><td class="num">5</td><td class="num">34</td><td class="num">2</td><td class="num">14</td><td class="num">12</td><td class="mono">(510,202,84,80,80)</td><td class="mono">(510,307,189,184,186)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="sets-h">
+  <div class="eyebrow">The three set systems</div>
+  <h2 id="sets-h">One partition and two uniform coverings</h2>
+  <p>On 63 vertices the search used unions of orbits of subgroups of order three. On 85 vertices it required two points on each cycle of a fixed automorphism of order five. Row reduction modulo 103 left 28 free coordinates. The search filtered binary choices by the cycle sums and checked the sets over the integers. The proof uses the following explicit sets.</p>
+  <p><strong>F1.</strong> Write x = (x<sub>0</sub>, x<sub>1</sub>), p = (p<sub>0</sub>, p<sub>1</sub>) and w = (1, 1) + ah. For r = 0, 1, 2 put in S<sub>r+1</sub> the points with x<sub>1</sub> = r and the frames with a − p<sub>1</sub> = r − 1. Each part consists of a horizontal line of three points and 18 frames, one for each choice of p and h.</p>
+  <p><strong>F2.</strong> For r ∈ 𝔽<sub>3</sub> let X<sub>r</sub> contain the three points with x<sub>0</sub> = r and the six frames with p<sub>0</sub> = r and w = (0, 1). Let Y and Z contain the frames with w = (2, 1) and w = (1, 1), respectively. These five cells have sizes 9, 9, 9, 18, 18. Take X<sub>0</sub> ∪ X<sub>1</sub> ∪ X<sub>2</sub> and, for each r, both X<sub>r</sub> ∪ Y and X<sub>r</sub> ∪ Z. Each cell occurs three times.</p>
+  <p><strong>F3.</strong> In Δ<sub>A</sub> take τ(x) = z⁶x + z². Let S consist of D<sub>0</sub>, D<sub>2</sub> and the following 32 marked planes.</p>
+  <div class="formula">01CD1  028AA  03CFF  048C8  048CC  06ACA  06ACC  078F8
+12DEC  139B8  14BEA  14BEF  169E8  17BDA  17BDC  2389A
+23AB1  23AB8  23EFC  26AE8  278DF  369CA  37BFC  45891
+4589C  45CD8  45EFA  569AC  569AF  57DF8  57DFA  67EF1</div>
+  <p>The set S meets each of the 17 cycles of τ in two vertices. Thus the sets S<sub>i</sub> = τ<sup>i−1</sup>S for 1 ≤ i ≤ 5 cover each vertex twice. Summing the 34 rows of S gives 14 on S and 12 elsewhere. Since τ preserves arcs, the counts hold for all five sets.</p>
+</section>
+
+<section aria-labelledby="not-h">
+  <div class="eyebrow">Limits</div>
+  <h2 id="not-h">What is not claimed and what stays open</h2>
+  <ul>
+    <li><strong>Scope of the search.</strong> The classification covers only the 44 search matrices. There are at least two non-isomorphic realisations for each of the two rows on 63 vertices and at least four for each row on 85 vertices.</li>
+    <li><strong>Range of the table.</strong> Only the seeds and their complements address rows of the Brouwer–Hobart table. Every lift with u ≥ 1 has at least 252 vertices, beyond the table's range v ≤ 110.</li>
+    <li><strong>Earlier constructions.</strong> The note reports that its check of T1–T26 and M1–M20 found no realisation. Neither seed has t = μ as required by T10 or t = λ + 1 as required by T11.</li>
+  </ul>
+  <p>For λ = μ put s = √(t − μ). If s is integral, k = sk<sub>0</sub> and μ = s²μ<sub>0</sub> with k<sub>0</sub> and μ<sub>0</sub> positive integers, the parameters satisfy</p>
+  <div class="formula">v = (k₀² − 1)/μ₀
+(k, t, λ, μ) = (sk₀, s²(μ₀ + 1), s²μ₀, s²μ₀).</div>
+  <p>At s = 1 these are Jørgensen's T4 parameters. The triples (k<sub>0</sub>, μ<sub>0</sub>, s) here are (8, 1, 3) and (16, 3, 2). The scaling is purely arithmetic. The rule x → y if and only if x + k<sub>0</sub>y ∈ D on ℤ<sub>v</sub> would admit a translation of order k<sub>0</sub> + 1. The group of Γ has no element of order nine, and 17 does not divide 320, so these graphs cannot have that form.</p>
+  <p>Two existence questions remained open in the table as read on 28 December 2026.</p>
+  <ul>
+    <li>Does a <strong>DSRG(63,16,8,4,4)</strong> exist, with s = 2 for (8, 1)?</li>
+    <li>Does a <strong>DSRG(85,48,36,27,27)</strong> exist, with s = 3 for (16, 3)?</li>
+  </ul>
+</section>
+
+<section aria-labelledby="cr-h">
+  <div class="eyebrow">Credit</div>
+  <h2 id="cr-h">The constructions and the lifting theorems</h2>
+  <p>A. Kovaľ gives the arc rules for Γ, Δ<sub>A</sub> and Δ<sub>B</sub>, distinguishes the six classes and gives the three set systems. The definition follows A. M. Duval. The table and construction numbers are those of A. E. Brouwer and S. A. Hobart. F1 uses Š. Gyürki's lifting theorem, construction T20 in the table. F2 and F3 use Theorem 1 of A. Kovaľ's covering π-join paper.</p>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Literature</div>
+  <h2 id="rel-h">Related papers</h2>
+  <ul>
+    <li>A. E. Brouwer and S. A. Hobart, <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">Parameters of directed strongly regular graphs</a> (read on 28 December 2026), in particular Jørgensen's T4 and constructions T10, T11 and T20.</li>
+    <li>A. M. Duval, A directed graph version of strongly regular graphs, <em>J. Combin. Theory Ser. A</em> 47 (1988), 71–100.</li>
+    <li>Š. Gyürki, Infinite families of directed strongly regular graphs using equitable partitions, <em>Discrete Math.</em> 339 (2016), 2970–2986, <a href="https://doi.org/10.1016/j.disc.2016.06.005">doi:10.1016/j.disc.2016.06.005</a>.</li>
+    <li>A. Kovaľ, <a href="cover_pijoin.html">A covering version of the π-join and infinite families of directed strongly regular graphs</a>, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.25500929">doi:10.5281/zenodo.25500929</a>.</li>
+    <li>A. Kovaľ, <a href="dsrg_t20.html">Infinite families of directed strongly regular graphs from two recent constructions</a>, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.25669372">doi:10.5281/zenodo.25669372</a>.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How it was checked</h2>
+  <ul>
+    <li>The original integer NumPy check, GAP 4.16.1 with Digraphs and <span class="mono">bliss</span>, and a blind audit independently verified all 44 identities. GAP and the audit agreed on the classes and groups.</li>
+    <li>A fourth program, <span class="mono">verify.py</span>, checked all 278&#8239;828 entries of the squares and repeated the isomorphism and group computations.</li>
+    <li><span class="mono">rebuild.py</span> checks the counts for every set in all three constructions. At u = 1 all three lifts and their complements satisfy the DSRG identities by direct calculation.</li>
+  </ul>
+  <h3>Use of AI</h3>
+  <p class="muted">Claude (Anthropic) assisted with the search code, verification and constructions. GPT-6.3 Astra (OpenAI) carried out a blind audit of the 44 search matrices on 28 December 2026. Its independent code confirmed the identities, classes, converse pairs, groups and spectra. GPT-6.3 Astra also assisted with additional verification, data preparation and drafting. The author directed the work, checked the results and takes responsibility for the content.</p>
+</section>
+
+<section aria-labelledby="chk-h">
+  <div class="eyebrow">Check it yourself</div>
+  <h2 id="chk-h">Run the verifier</h2>
+  <p>Extract <span class="mono">data_dsrg6385.zip</span> from the <a href="https://doi.org/10.5281/zenodo.25713772">Zenodo record</a>. Run the following command with Python 3.10 or later. It uses only the standard library.</p>
+  <div class="formula">python3 -B verify.py</div>
+  <p>See also <a href="verify.html#vdsrg6385">Verify it yourself</a>.</p>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files of the record</h2>
+  <p>Zenodo · <a href="https://doi.org/10.5281/zenodo.25713772">doi:10.5281/zenodo.25713772</a> · <a href="https://zenodo.org/records/25713772">zenodo.org/records/25713772</a></p>
+  <div class="tbl-wrap"><table class="files">
+    <thead><tr><th>File</th><th>Content</th><th>Bytes</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">note_dsrg6385.pdf</td><td>Preprint, version 1.0</td><td class="num">568,097</td></tr>
+      <tr><td class="mono">note_dsrg6385.tex</td><td>LaTeX source</td><td class="num">22,879</td></tr>
+      <tr><td class="mono">data_dsrg6385.zip</td><td>The six digraphs as matrices and out-neighbour lists, 44 relabellings, the three set systems and lifts at u = 1, programs, logs and SHA-256 digests</td><td class="num">59,706</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ, <em>Directed strongly regular graphs with parameters (63,24,18,9,9) and (85,32,16,12,12)</em>, preprint, version 1.0, Zenodo, 28 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25713772">doi:10.5281/zenodo.25713772</a> (all versions <a href="https://doi.org/10.5281/zenodo.25713771">doi:10.5281/zenodo.25713771</a>).</p>
+  <div class="formula">@misc{koval2026dsrg6385,
+  author    = {Kova{\v{l}}, A.},
+  title     = {Directed strongly regular graphs with parameters (63,24,18,9,9) and (85,32,16,12,12)},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25713772},
+  url       = {https://doi.org/10.5281/zenodo.25713772}
+}</div>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>A. Kovaľ · AI Lead, VÚB banka, Bratislava, Slovakia</div>
+  <div><a href="https://doi.org/10.5281/zenodo.25713772">doi:10.5281/zenodo.25713772</a> · <a href="https://homepages.cwi.nl/~aeb/math/dsrg/dsrg.html">DSRG table of A. E. Brouwer and S. A. Hobart</a> · CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 28 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>

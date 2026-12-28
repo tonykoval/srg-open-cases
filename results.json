@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -44,6 +44,37 @@
   "sources-checked": "checked against the cited sources"
  },
  "results": [
+  {
+   "id": "dsrg6385",
+   "title": "Directed strongly regular graphs with parameters (63,24,18,9,9) and (85,32,16,12,12)",
+   "type": "construction",
+   "kind": "directed strongly regular graphs · four open rows of the Brouwer–Hobart table",
+   "authors": [
+    "A. Kovaľ"
+   ],
+   "rows": [],
+   "parameters": "DSRG(63,24,18,9,9) and DSRG(85,32,16,12,12) with complements (63,38,32,22,24) and (85,52,36,31,33)",
+   "date": "2026-12-28",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25713772",
+   "concept_doi": "10.5281/zenodo.25713771",
+   "method_tag": "two-coset-dsrg-search",
+   "badges": [
+    "computer-assisted",
+    "three-programs",
+    "standalone-checker",
+    "blind-audit"
+   ],
+   "status_current": "realised-by-us",
+   "brouwer": {
+    "mark": "?",
+    "date": "2026-12-28",
+    "note": "The two seeds and their complements realise four rows marked “?” in the Brouwer–Hobart table of directed strongly regular graphs on 28 December 2026."
+   },
+   "page": "dsrg6385.html",
+   "credit": "A. Kovaľ uses the definition of A. M. Duval, the parameter table of A. E. Brouwer and S. A. Hobart, Š. Gyürki’s lifting theorem (T20) for F1 and the covering π-join of A. Kovaľ for F2 and F3. Claude (Anthropic) assisted with the search code, verification and constructions. GPT-6.3 Astra (OpenAI) carried out a blind audit of the 44 search matrices on 28 December 2026. Its independent code confirmed the identities, classes, converse pairs, groups and spectra. GPT-6.3 Astra also assisted with additional verification, data preparation and drafting. The author directed the work, checked the results and takes responsibility for the content.",
+   "summary": "A search for unions of orbits on ordered pairs returned 12 matrices of order 63 and 32 of order 85. The points and frames of the affine plane of order three give one pair of non-isomorphic converse digraphs. Five directions and eighty marked planes in 𝔽₁₆ give two such pairs. The six classes account for all 44 matrices and give lower bounds for the parameter sets. The full automorphism groups have orders 108 and 320, respectively. A partition and two uniform coverings give infinite families of orders 63(3u+1), 63(7u+1) and 85(5u+1) for every integer u ≥ 0, with their complements. Only the seeds and their complements address the four open rows of the Brouwer–Hobart table."
+  },
   {
    "id": "dsrg_t20",
    "title": "Infinite families of directed strongly regular graphs from two recent constructions",
