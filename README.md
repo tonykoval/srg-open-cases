@@ -158,6 +158,16 @@ automorphisms, joint work and the open questions our papers state:
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
   A. Kovaľ and D. Plummer, public since 5 December 2026 (doi:10.5281/zenodo.24841496; page `lm.html`). No parameter
   set is realised or excluded.
+- **Hückel energy at t = 10, a joint corollary**. A. Kovaľ and D. Plummer, 28 December 2026, version 1.0
+  (doi:10.5281/zenodo.25724803, all versions doi:10.5281/zenodo.25724802, CC BY 4.0, page `hueckel_t10.html`).
+  Every srg(442,231,120,121) has Hückel energy 4862 and attains the bound of Ghorbani, Koolen and Yang.
+  Its complement has Hückel energy 4820. D. Plummer first found the graphs. The Plummer–Kovaľ census
+  gives at least 2356 pairwise non-isomorphic examples attaining the bound. The row was already known.
+  Both authors checked the adjacency and Seidel matrix identities on the full census. The programs
+  (Python 3 and NumPy) and outputs are in `hueckel_t10_data.zip`. The graph6 files are in
+  `koval/data/koval442_linepiece_2356.zip` in release v1.0.2 of the census (doi:10.5281/zenodo.24733527).
+  The smallest open case, t = 16, needs a conference graph on 1089 vertices. Such a conference graph
+  exists if and only if R(B_272,B_272) = 1090.
 - **New graphs, joint work**: 38 pairwise non-isomorphic srg(1296,481,172,182) of negative Latin square type
   NL_13(36), hence also graphs on the complementary row (1296,814,514,506): D. Plummer and A. Kovaľ, public since
   2 December 2026 (doi:10.5281/zenodo.24760712, https://github.com/dylan-plummer/nl13-36). The construction and the
@@ -257,6 +267,7 @@ beyond them.
 | `dsrg6385.html` | directed strongly regular graphs on 63 and 85 vertices, six open rows realised with complements, the seven-layer array, four converse pairs, groups and orbits, five infinite families, the remaining question, verification, changes in version 2, files and citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
+| `hueckel_t10.html` | the joint note with D. Plummer on equality in the Hückel energy bound at t = 10, the 442-vertex census, the open case t = 16, both authors' checks, credit, files and citation |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
 | `open.html` | open leads: every question our public papers state as open, with paper and section |
 | `papers.html` | every deposit with version and concept DOIs |
@@ -379,6 +390,7 @@ sets of the full archive that are not copied here.
 | Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design | [10.5281/zenodo.25642750](https://doi.org/10.5281/zenodo.25642750) |
 | Infinite families of directed strongly regular graphs from two recent constructions | [10.5281/zenodo.25669372](https://doi.org/10.5281/zenodo.25669372) |
 | Directed strongly regular graphs with parameters (63,24,18,9,9), (85,32,16,12,12) and (63,16,8,4,4) (v2.0) | [10.5281/zenodo.25721863](https://doi.org/10.5281/zenodo.25721863) |
+| A. Kovaľ and D. Plummer, The Hückel energy bound of Ghorbani, Koolen and Yang is attained for t = 10 | [10.5281/zenodo.25724803](https://doi.org/10.5281/zenodo.25724803) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 

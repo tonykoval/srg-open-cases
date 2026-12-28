@@ -46,6 +46,37 @@
  },
  "results": [
   {
+   "id": "hueckel_t10",
+   "title": "The Hückel energy bound of Ghorbani, Koolen and Yang is attained for t = 10",
+   "type": "joint",
+   "kind": "corollary · Hückel energy 4862",
+   "authors": [
+    "A. Kovaľ",
+    "D. Plummer"
+   ],
+   "rows": [],
+   "parameters": "srg(442,231,120,121) · complement srg(442,210,99,100)",
+   "date": "2026-12-28",
+   "date_precision": "published",
+   "doi": "10.5281/zenodo.25724803",
+   "concept_doi": "10.5281/zenodo.25724802",
+   "method_tag": "hueckel-energy-from-srg",
+   "badges": [
+    "computer-assisted",
+    "two-sides-independent-programs",
+    "sources-checked"
+   ],
+   "status_current": "no row decided",
+   "brouwer": {
+    "mark": null,
+    "date": null,
+    "note": "The table already lists (442,210,99,100) as existing, citing Plummer's October 2026 email. The case t = 16 stays open."
+   },
+   "page": "hueckel_t10.html",
+   "credit": "Ghorbani, Koolen and Yang proved the bound and characterised equality. D. Plummer first found the graphs on 442 vertices. The note connects the theorem with the census of Plummer and Kovaľ. Both authors used Claude Opus 5.5 (Anthropic), with separate code for the independent checks. Both are responsible for the content.",
+   "summary": "Every srg(442,231,120,121) has Hückel energy 4862 and attains the bound for t = 10. Its complement has Hückel energy 4820. The census gives at least 2356 pairwise non-isomorphic graphs attaining the bound. The smallest open case, t = 16, requires a conference graph on 1089 vertices. Such a conference graph exists if and only if R(B₂₇₂,B₂₇₂) = 1090."
+  },
+  {
    "id": "dsrg6385",
    "title": "Directed strongly regular graphs with parameters (63,24,18,9,9), (85,32,16,12,12) and (63,16,8,4,4)",
    "type": "construction",

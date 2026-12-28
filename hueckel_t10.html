@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Hückel energy bound of Ghorbani, Koolen and Yang is attained for t = 10</title>
+<meta name="author" content="Anton Kovaľ and Dylan Plummer">
+<meta name="keywords" content="Hückel energy, strongly regular graph, conference matrix">
+<meta name="description" content="A. Kovaľ and D. Plummer, 28 December 2026. All 2356 graphs in the census of srg(442,231,120,121) attain the Hückel energy bound of 4862. The smallest open case is t = 16.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a><a href="dsrg_t20.html">Directed srg by T20 lifts<small>infinite families from graphs on 96 and 70 vertices; no open row settled</small></a><a href="dsrg6385.html">Directed srg · three parameter sets<small>63 and 85 vertices · six open rows of the Brouwer–Hobart table</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="cayley_open_rows.html">No Cayley graph on six open rows<small>343, 375, 495 and 875 vertices; the rows stay open</small></a><a href="gq.html">Generalized quadrangles</a><a href="rbibd45.html">Resolvable 2-(45,5,1) designs<small>no automorphism of order 5 preserving a resolution; no row of the table</small></a><div class="gh">Corollaries</div><a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a><a href="designs49.html">Symmetric designs of order 49<small>2-(280,63,14) and 2-(261,65,16); no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg460.html"><span class="pm">(460, 99, 18, 22)</span><small>more than 2³⁵³ graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="hueckel_t10.html" aria-current="page">Hückel energy at t = 10<small>442 vertices · with D. Plummer</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-four Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Joint work · Anton Kovaľ and Dylan Plummer</div>
+<h1>The Hückel energy bound of Ghorbani, Koolen and Yang is attained for t = 10</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <div class="eyebrow">Abstract</div>
+  <p class="lead">Ghorbani, Koolen and Yang proved that a graph G on an even number n of vertices has Hückel energy HE(G) ≤ (n/2)(1 + √(n − 1)), with equality if and only if G is a strongly regular graph with parameters (4t² + 4t + 2, 2t² + 3t + 1, t² + 2t, t² + 2t + 1), and wrote that t = 10 seems the smallest open case. We record that this case is settled: the complements of the strongly regular graphs on 442 vertices first found by D. Plummer attain the bound, and we check this on all 2356 graphs of the census of Plummer and Kovaľ <a href="#pk">[PK]</a>. We also note that the Seidel matrix of such a graph is a symmetric conference matrix of order (2t + 1)² + 1. So the smallest case that is now open, t = 16, needs a conference graph on 1089 vertices, which exists if and only if R(B<sub>272</sub>,B<sub>272</sub>) = 1090. The theorem is that of Ghorbani, Koolen and Yang and the graphs are known; we only connect them.</p>
+  <div class="chips">
+    <a class="chip ok" href="#m1-h">t = 10 · HE = 4862</a>
+    <a class="chip" href="#graphs-h">2356 graphs on 442 vertices</a>
+    <a class="chip" href="#not-h">t = 16 stays open</a>
+    <a class="chip comp" href="#ev-h">independent checks</a>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25724803">doi:10.5281/zenodo.25724803</a>
+    <span class="chip">preprint, version 1.0 · CC BY 4.0</span>
+    <span class="chip">AI-assisted · not peer reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-yes" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">srg(442,231,120,121) · complement srg(442,210,99,100)</dd></div>
+<div><dt>Result</dt><dd>Joint work · corollary · Hückel energy 4862</dd></div>
+<div><dt>Authors</dt><dd>A. Kovaľ, D. Plummer</dd></div>
+<div><dt>Date</dt><dd>28 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25724803">10.5281/zenodo.25724803</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>The table already lists (442,210,99,100) as existing, citing Plummer's October 2026 email. The case t = 16 stays open.</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">computer-assisted</span><span class="chip">independent programs on two sides</span><span class="chip">checked against the cited sources</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25724803">Paper and data</a><a href="papers.html#joint-h">Cite</a><a href="verify.html#vhueckel">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute · Theorem 1.1 and Corollary 2.2</div>
+  <h2 id="m1-h">Which graph attains the bound?</h2>
+  <p>For a graph on n = 2r vertices, order the adjacency eigenvalues from largest to smallest. The Hückel energy HE(G) is twice the sum of the first r eigenvalues.</p>
+  <p><strong>Ghorbani, Koolen and Yang</strong> proved the following bound for even n. Equality holds exactly for the strongly regular graphs with the parameters below, for some positive integer t.</p>
+  <div class="formula">HE(G) ≤ (n/2)(1 + √(n − 1))
+(n, k, λ, μ) = (4t² + 4t + 2, 2t² + 3t + 1, t² + 2t, t² + 2t + 1)</div>
+  <p>At t = 10 the bound is <strong>221 · (1 + 21) = 4862</strong>. Every graph with parameters (442,231,120,121) attains it. Taking the complement lowers the energy to 4820.</p>
+  <div class="tbl-wrap"><table aria-label="Hückel energy for the complementary parameter sets at t = 10">
+    <thead><tr><th>Graph</th><th>Largest eigenvalue</th><th>Multiplicity of 10</th><th>Multiplicity of −11</th><th>Hückel energy</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">srg(442,231,120,121)</td><td class="num">231</td><td class="num">220</td><td class="num">221</td><td class="num"><strong>4862</strong></td></tr>
+      <tr><td class="mono">srg(442,210,99,100)</td><td class="num">210</td><td class="num">221</td><td class="num">220</td><td class="num">4820</td></tr>
+    </tbody>
+  </table></div>
+  <p>For the first graph the largest 221 eigenvalues are 231 and 220 copies of 10. Doubling their sum gives 4862. For the complement, the sum starts with 210 in place of 231.</p>
+  <div class="m1 wide">
+    <div class="txt"><dl>
+      <div><dt>In general</dt><dd>Put q = 2t + 1. Then n = q² + 1 and k = q(q + 1)/2. The other eigenvalues are t and −t − 1, with multiplicities (q² − 1)/2 and (q² + 1)/2.</dd></div>
+      <div><dt>Energy</dt><dd>The largest n/2 eigenvalues are k and (q² − 1)/2 copies of t. Doubling their sum gives HE(G) = (q + 1)(q² + 1)/2.</dd></div>
+      <div><dt>Complement</dt><dd>The degree drops to q(q − 1)/2. The largest n/2 eigenvalues still include (q² − 1)/2 copies of t, so the energy drops by 2q.</dd></div>
+    </dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="graphs-h">
+  <div class="eyebrow">The case t = 10 · Section 2</div>
+  <h2 id="graphs-h">How the 442-vertex census gives equality</h2>
+  <p>Ghorbani, Koolen and Yang gave a construction for prime powers q = 2t + 1. They wrote, “For t ≤ 9 they do exist and t = 10 seems the smallest open case.” At t = 10, q = 21 is not a prime power.</p>
+  <p>D. Plummer first found graphs with these parameters and reported an srg(442,210,99,100) to A. E. Brouwer in October 2026. Its complement has exactly the parameters required for equality. <a href="https://aeb.win.tue.nl/graphs/srg/srgtab.html">Brouwer's table</a> already marks the parameter set as existing.</p>
+  <p>The <a href="srg442.html">census of Plummer and Kovaľ</a> takes regular members of two regular two-graphs on 442 points, Mathon's conference two-graph and a variant. It keeps members of degree 231 and represents those of degree 210 by their complements. This gives <strong>at least 2356 pairwise non-isomorphic graphs</strong> attaining the bound.</p>
+</section>
+
+<section aria-labelledby="seidel-h">
+  <div class="eyebrow">Lemma 3.1 and Proposition 3.2</div>
+  <h2 id="seidel-h">From equality to a conference graph</h2>
+  <p>Let A be the adjacency matrix of a graph on q² + 1 vertices. Its Seidel matrix is S = J − I − 2A. For a graph attaining the bound or its complement, S² = q²I. Thus S is a symmetric conference matrix. Conversely, if S² = q²I and the graph is regular, its degree is q(q + 1)/2 or q(q − 1)/2 and it has the equality parameters or their complements.</p>
+  <p>Switch with respect to the neighbourhood of a vertex x. This isolates x. Deleting x then gives a conference graph on q² vertices with parameters</p>
+  <div class="formula">(q², (q² − 1)/2, (q² − 5)/4, (q² − 1)/4).</div>
+  <p>For a construction in the other direction, suppose the conference graph contains t pairwise disjoint cocliques of size q. Add an isolated vertex, switch with respect to the union of the cocliques and take the complement. The resulting graph attains the Hückel bound.</p>
+</section>
+
+<section aria-labelledby="not-h">
+  <div class="eyebrow">Limits · Section 4</div>
+  <h2 id="not-h">What is not claimed and what stays open</h2>
+  <p>The note connects a known theorem with known graphs. The authors claim no novelty for the switching construction. Their Table 1 covers t ≤ 17, using Brouwer's table as consulted on 23 December 2026. The smallest open case is <strong>t = 16</strong>, the only one with n ≤ 1300. The prime-power construction covers t = 1–6, 8, 9 and 11–15. The table marks t = 7, 10 and 17 with “+”.</p>
+  <h3>Does an srg(1090,561,288,289) exist?</h3>
+  <p>Here q = 33. Such a graph would give a conference graph on 1089 vertices. Existence of that conference graph is also open and is equivalent to R(B<sub>272</sub>,B<sub>272</sub>) = 1090. The conference graph would also give R(K<sub>2,273</sub>,K<sub>2,273</sub>) = 1090.</p>
+  <p>A sufficient condition for the Hückel case is a conference graph on 1089 vertices with <strong>16 pairwise disjoint cocliques of size 33</strong>. The switching construction then gives the required graph. See <a href="open.html#hueckelq">Open leads</a> and the <a href="books_ramsey.html">note on book and K<sub>2,n</sub> Ramsey numbers</a>.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">Exact identities and numerical checks</h2>
+  <p>Both authors checked the following two identities in exact integer arithmetic on every one of the 2356 graphs.</p>
+  <div class="formula">A² = 231I + 120A + 121(J − I − A)
+S² = 441I</div>
+  <p>The first author's check also switched off one vertex of each graph and deleted it, obtaining an srg(441,220,109,110). In double precision, LAPACK gave the spectrum {231<sup>1</sup>, 10<sup>220</sup>, (−11)<sup>221</sup>} to within 10<sup>−12</sup> in every case, with |HE(G) − 4862| &lt; 2 · 10<sup>−12</sup>. The second author's independent program checked the energy and the switching and deletion step on a random sample.</p>
+  <ul>
+    <li><strong>Negative controls.</strong> The complement gave HE = 4820. Moving one edge broke the identity and gave HE ≈ 4861.90.</li>
+    <li><strong>Paley controls.</strong> For q = 3, 5, …, 13, the Paley graphs on GF(q²) joined x and y when x − y was a non-square. The construction used t cosets of c GF(q). For c = 1 or a square c outside GF(q), the complements attained the bound. A non-square c made the cosets cliques. In that case, or with one coset replaced by a random q-set, the result was not strongly regular.</li>
+  </ul>
+  <h3>Use of AI</h3>
+  <p class="muted">On the first author's side, Claude Opus 5.5 (Anthropic) read the sources, ran the checks, drafted the note and checked the draft against the sources in a separate pass. The second author used Claude Opus 5.5 with separate code to check Theorem 3 and Section 4 of Ghorbani, Koolen and Yang, Proposition 2.1, Lemma 3.1 and Proposition 3.2 of the note, and the census graphs independently.</p>
+  <p class="muted">The first author checked the statements against the cited sources. The <a href="https://doi.org/10.5281/zenodo.25724803">note's “Use of AI” section</a> identifies the sources he checked through other authors' accounts. Both authors are responsible for the content.</p>
+</section>
+
+<section aria-labelledby="chk-h">
+  <div class="eyebrow">Check it yourself</div>
+  <h2 id="chk-h">The two sets of programs</h2>
+  <p>The <a href="https://doi.org/10.5281/zenodo.25724803">note's data archive</a> contains the Python 3 programs, their output and <span class="mono">SHA256SUMS</span>. The programs use only NumPy and need no network access. The graph6 census is in <span class="mono">koval/data/koval442_linepiece_2356.zip</span> in <a href="https://doi.org/10.5281/zenodo.24733527">release v1.0.2 of [PK]</a>.</p>
+  <div class="tbl-wrap"><table aria-label="Programs and checks in hueckel_t10_data.zip">
+    <thead><tr><th>Folder</th><th>Program</th><th>What it checks</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">check_first_author/</td><td class="mono">check_hueckel442.py</td><td>Both identities, switching, energy and spectrum for all 2356 graphs. Last line <span class="mono">RESULT PASS</span>.</td></tr>
+      <tr><td class="mono">check_first_author/</td><td class="mono">hueckel_controls.py</td><td>Arithmetic for t = 1, …, 17 and the Paley controls. Last line <span class="mono">CONTROLS PASS</span>.</td></tr>
+      <tr><td class="mono">check_second_author/</td><td class="mono">census.py</td><td>Both identities for every graph. Energy and Lemma 3.1(3) on a random sample.</td></tr>
+      <tr><td class="mono">check_second_author/</td><td class="mono">paley.py</td><td>Independent Paley controls for Proposition 3.2.</td></tr>
+    </tbody>
+  </table></div>
+  <p>See also <a href="verify.html#vhueckel">Verify it yourself</a>.</p>
+</section>
+
+<section aria-labelledby="cr-h">
+  <div class="eyebrow">Credit</div>
+  <h2 id="cr-h">The theorem, the graphs and the connection</h2>
+  <p>E. Ghorbani, J. H. Koolen and J. Y. Yang proved the bound and characterised equality. They give a construction communicated to them by W. H. Haemers, who attributes it to Seidel. D. Plummer first found the graphs on 442 vertices. A. Kovaľ and D. Plummer connect the equality case to the Plummer–Kovaľ census and check it on the census graphs.</p>
+  <p>The book Ramsey bound is due to C. C. Rousseau and J. Sheehan. Section 2 of <a href="#ko">[Ko]</a> proves its equality case and records the implication for K<sub>2,273</sub> from the theorem of G. Exoo, H. Harborth and I. Mengersen.</p>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Literature</div>
+  <h2 id="rel-h">Related papers</h2>
+  <ul>
+    <li>[GKY] E. Ghorbani, J. H. Koolen and J. Y. Yang, <a href="https://doi.org/10.37236/223">Bounds for the Hückel energy of a graph</a>, <em>Electron. J. Combin.</em> 16 (2009), #R134, <a href="https://arxiv.org/abs/0908.2667">arXiv:0908.2667</a>.</li>
+    <li id="pk">[PK] D. Plummer and A. Kovaľ, <a href="srg442.html">Strongly regular graphs on 442 points from line pieces in two conference two-graphs</a>, version 1.0.2, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.24733527">doi:10.5281/zenodo.24733527</a>.</li>
+    <li>[Ma] R. A. Mathon, Symmetric conference matrices of order pq² + 1, <em>Canad. J. Math.</em> 30 (1978), 321–331.</li>
+    <li>[BvM] A. E. Brouwer and H. Van Maldeghem, <em>Strongly Regular Graphs</em>, Encyclopedia of Mathematics and its Applications 182, Cambridge University Press, 2022.</li>
+    <li>[Br] A. E. Brouwer, <a href="https://aeb.win.tue.nl/graphs/srg/srgtab.html">Parameters of strongly regular graphs</a>, consulted 23 December 2026.</li>
+    <li id="ko">[Ko] A. Kovaľ, <a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers from conference graphs</a>, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.25546630">doi:10.5281/zenodo.25546630</a>.</li>
+    <li>[RS] C. C. Rousseau and J. Sheehan, On Ramsey numbers for books, <em>J. Graph Theory</em> 2 (1978), 77–87.</li>
+    <li>[EHM] G. Exoo, H. Harborth and I. Mengersen, On Ramsey number of K<sub>2,n</sub>, <em>Graph Theory, Combinatorics, Algorithms, and Applications</em>, SIAM, Philadelphia, 1991, 207–211.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files of the record</h2>
+  <p>Zenodo · <a href="https://doi.org/10.5281/zenodo.25724803">doi:10.5281/zenodo.25724803</a> · <a href="https://zenodo.org/records/25724803">zenodo.org/records/25724803</a></p>
+  <div class="tbl-wrap"><table class="files">
+    <thead><tr><th>File</th><th>Content</th><th>MD5</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">hueckel_t10.pdf</td><td>Preprint, version 1.0</td><td class="mono">343d65bc81657f506ec1e3e1695779da</td></tr>
+      <tr><td class="mono">hueckel_t10.tex</td><td>LaTeX source</td><td class="mono">9ced023cdb1c7d2b26291d127b10b9dc</td></tr>
+      <tr><td class="mono">hueckel_t10_data.zip</td><td>Both authors' programs and output, documentation and SHA-256 checksums</td><td class="mono">7a4a5d09db6fe671cc20db56a6f0eb3d</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ and D. Plummer, <em>The Hückel energy bound of Ghorbani, Koolen and Yang is attained for t = 10</em>, preprint, version 1.0, Zenodo, 28 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25724803">doi:10.5281/zenodo.25724803</a> (all versions <a href="https://doi.org/10.5281/zenodo.25724802">doi:10.5281/zenodo.25724802</a>).</p>
+  <div class="formula">@misc{kovalplummer2026hueckel,
+  author    = {Kova{\v{l}}, Anton and Plummer, Dylan},
+  title     = {The {H{\"u}ckel} energy bound of {Ghorbani}, {Koolen} and {Yang} is attained for {$t = 10$}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25724803},
+  url       = {https://doi.org/10.5281/zenodo.25724803}
+}</div>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>Anton Kovaľ · VÚB banka · ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a></div>
+  <div>Dylan Plummer · Case Western Reserve University · ORCID <a href="https://orcid.org/0000-0002-8901-5369">0000-0002-8901-5369</a></div>
+  <div><a href="https://doi.org/10.5281/zenodo.25724803">doi:10.5281/zenodo.25724803</a> · CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 28 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>
