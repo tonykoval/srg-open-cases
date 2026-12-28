@@ -136,16 +136,23 @@ automorphisms, joint work and the open questions our papers state:
   audit by JetBrains Junie with GPT-6.3 Astra (nine items confirmed, three confirmed with patches). No open row of the
   Brouwer–Hobart table is settled: the graphs found on at most 110 vertices have parameters already realised, all
   others have more than 110 vertices; the odd members n = 17, 23, 29, 35 stay open.
-- **Four open rows of the Brouwer–Hobart table of directed strongly regular graphs**. A. Kovaľ, 28 December 2026,
-  version 1.0 (doi:10.5281/zenodo.25713772, page `dsrg6385.html`). DSRG(63,24,18,9,9) and DSRG(85,32,16,12,12)
-  with their complements (63,38,32,22,24) and (85,52,36,31,33) realise four rows marked "?" on that date.
+- **Six open rows of the Brouwer–Hobart table of directed strongly regular graphs**. A. Kovaľ, 28 December 2026,
+  version 2.0 (doi:10.5281/zenodo.25721863, all versions doi:10.5281/zenodo.25713771, CC BY 4.0, page `dsrg6385.html`).
+  DSRG(63,24,18,9,9) and DSRG(85,32,16,12,12) with their complements (63,38,32,22,24) and (85,52,36,31,33)
+  realise four rows marked "?" on 28 December 2026. Version 2.0 answers the question in version 1.0
+  (doi:10.5281/zenodo.25713772) about DSRG(63,16,8,4,4). That row and its complement (63,46,38,33,35)
+  were marked "?" in the copy of 26 December 2026.
   Points and frames of the affine plane of order three give one pair of non-isomorphic converse digraphs.
-  Five directions and 80 marked planes in the field of sixteen elements give two such pairs. The 12 matrices of
-  order 63 and 32 of order 85 fall into six classes, giving lower bounds for the parameter sets. The full groups
-  have orders 108 and 320, respectively. Gyürki's lifting theorem (T20) and the covering π-join give families of
-  orders 63(3u+1), 63(7u+1) and 85(5u+1) for every integer u >= 0. After extracting `data_dsrg6385.zip`, run
-  `python3 -B verify.py` (Python 3.10 or later, standard library). The existence of DSRG(63,16,8,4,4) and
-  DSRG(85,48,36,27,27) remains open in the table as read on 28 December 2026.
+  Five directions and 80 marked planes in the field of sixteen elements give two such pairs. The full groups
+  have orders 108 and 320, respectively. The blind audit covered only the original 44 search matrices.
+  A three-orbit search stopped at the first solution, a graph Λ on seven copies of 𝔽₃². Its full group has
+  order 72 and vertex orbits of lengths 9, 18 and 36. Λ and its converse give a fourth pair of non-isomorphic
+  digraphs. The class counts are lower bounds.
+  Gyürki's lifting theorem (T20) gives F1 and the covering π-join gives F2–F5. The orders are 63(3u+1),
+  63(7u+1), 85(5u+1), 63(7u+1) and 63(9u+1), respectively, for every integer u >= 0. The new graph and its
+  converse admit double coverings for F4 and F5, respectively. Neither admits a partition for the lift.
+  After extracting `data_dsrg6385.zip`, run `python3 -B verify.py` (Python 3.10 or later, standard library).
+  The existence of DSRG(85,48,36,27,27) remains open in the table as read on 28 December 2026.
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -247,7 +254,7 @@ beyond them.
 | `designs49.html` | the note on two symmetric designs of order 49: the correspondence with strongly regular graphs, the 18 + 8 designs with their automorphism groups, polarities and certificate, the four further srg(280,63,14,14), the point-primitive case, the fifteen parameter sets of order 49, credit, related papers, verification with a short program, files, citation |
 | `rbibd45.html` | the note on resolution-preserving automorphisms of a resolvable 2-(45,5,1) design: the theorem, its scope and the conditional statement, the status of RBIBD(45,5,1), the reduction to four cases and the two-stage model, the results per case, the two implementations and the controls, Krčadinac's classification, order 11, what stays open, credit, related papers, verification with the cheap commands of the record, files, citation |
 | `dsrg_t20.html` | the note on infinite families of directed strongly regular graphs from two recent constructions: Gyürki's lifting theorem (T20), the two seeds of rStation.ai papers 161 and 162 and their partitions, the two families, the family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) and the affine coset graphs, isomorphism classes, what is not claimed and what stays open, credit, related papers, verification with the commands of the record, files, citation |
-| `dsrg6385.html` | directed strongly regular graphs on 63 and 85 vertices, the arc rules, four open rows realised with complements, six classes, groups and orbits, three infinite families, open questions, verification, credit, files and citation |
+| `dsrg6385.html` | directed strongly regular graphs on 63 and 85 vertices, six open rows realised with complements, the seven-layer array, four converse pairs, groups and orbits, five infinite families, the remaining question, verification, changes in version 2, files and citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `aut_orders.html`, `cayley_conference.html`, `gq.html` | the three notes of 29 November 2026: prime-order automorphisms, Cayley conference graphs, generalized quadrangles |
@@ -371,7 +378,7 @@ sets of the full archive that are not copied here.
 | No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices | [10.5281/zenodo.25577077](https://doi.org/10.5281/zenodo.25577077) |
 | Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design | [10.5281/zenodo.25642750](https://doi.org/10.5281/zenodo.25642750) |
 | Infinite families of directed strongly regular graphs from two recent constructions | [10.5281/zenodo.25669372](https://doi.org/10.5281/zenodo.25669372) |
-| Directed strongly regular graphs with parameters (63,24,18,9,9) and (85,32,16,12,12) | [10.5281/zenodo.25713772](https://doi.org/10.5281/zenodo.25713772) |
+| Directed strongly regular graphs with parameters (63,24,18,9,9), (85,32,16,12,12) and (63,16,8,4,4) (v2.0) | [10.5281/zenodo.25721863](https://doi.org/10.5281/zenodo.25721863) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
 
