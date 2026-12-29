@@ -1,6 +1,6 @@
 {
  "title": "Public results of the programme on open cases of Brouwer’s table of strongly regular graphs",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "One record per public paper or note. rows = one member (the smaller k) of each complementary pair of Brouwer’s table the result settles; restrictions and results outside the table have none. All results are preprints, not peer-reviewed; the papers are the authoritative versions.",
  "types": [
   "construction",
@@ -25,7 +25,7 @@
   "two-generators": "two independent generators",
   "two-derivations": "derived twice",
   "blind-audit": "blind audit",
-  "blind-audit-44": "blind audit of the original 44 matrices only",
+  "blind-audits-dsrg": "blind audits of the 44 matrices and, separately, Σ, Ξ and F6–F8",
   "two-audits": "two audits",
   "independent-audit": "independent audit",
   "blind-referee": "blind referee",
@@ -78,34 +78,35 @@
   },
   {
    "id": "dsrg6385",
-   "title": "Directed strongly regular graphs with parameters (63,24,18,9,9), (85,32,16,12,12) and (63,16,8,4,4)",
+   "title": "Directed strongly regular graphs for eight open parameter sets of the Brouwer–Hobart table",
    "type": "construction",
-   "kind": "directed strongly regular graphs · six open rows of the Brouwer–Hobart table · v2.0",
+   "kind": "directed strongly regular graphs · eight parameter sets · sixteen open rows with complements · v3.0",
    "authors": [
     "A. Kovaľ"
    ],
    "rows": [],
-   "parameters": "DSRG(63,24,18,9,9), DSRG(85,32,16,12,12) and DSRG(63,16,8,4,4) with complements (63,38,32,22,24), (85,52,36,31,33) and (63,46,38,33,35)",
-   "date": "2026-12-28",
-   "date_precision": "published (v2.0)",
-   "doi": "10.5281/zenodo.25721863",
+   "parameters": "DSRG(63,24,18,9,9), DSRG(85,32,16,12,12), DSRG(63,16,8,4,4), DSRG(85,48,36,27,27), DSRG(90,41,31,18,19), DSRG(81,30,20,11,11), DSRG(99,36,22,13,13), DSRG(99,30,18,9,9) with complements (63,38,32,22,24), (85,52,36,31,33), (63,46,38,33,35), (85,36,24,14,16), (90,48,38,25,26), (81,50,40,30,32), (99,62,48,38,40), (99,68,56,46,48)",
+   "date": "2026-12-29",
+   "date_precision": "published (v3.0)",
+   "doi": "10.5281/zenodo.25740788",
    "concept_doi": "10.5281/zenodo.25713771",
-   "method_tag": "two-and-three-orbit-dsrg-search",
+   "method_tag": "dsrg-orbits-and-linear-forms",
    "badges": [
     "computer-assisted",
     "standalone-checker",
-    "blind-audit-44"
+    "blind-audits-dsrg"
    ],
    "status_current": "realised-by-us",
    "brouwer": {
     "mark": "?",
-    "date": "2026-12-28",
-    "note": "The Brouwer–Hobart table marked the first two parameter sets and their complements “?” on 28 December 2026. The copy of 26 December marked (63,16,8,4,4) and its complement “?”."
+    "date": "2026-12-29",
+    "note": "The Brouwer–Hobart table marked the first two sets and their complements “?” on 28 December 2026, the third pair in the copy of 26 December and the last five pairs on 29 December."
    },
    "page": "dsrg6385.html",
-   "credit": "A. Kovaľ uses the definition of A. M. Duval, the parameter table of A. E. Brouwer and S. A. Hobart, Š. Gyürki’s lifting theorem (T20) for F1 and the covering π-join of A. Kovaľ for F2–F5. Claude (Anthropic) assisted with the search code, verification and constructions. GPT-6.3 Astra (OpenAI) carried out a blind audit on 28 December 2026 covering only the 44 matrices from the two-orbit search. Its independent code confirmed the identities, classes, converse pairs, groups and spectra. GPT-6.3 Astra also assisted with additional verification, data preparation and drafting. The author directed the work, checked the results and takes responsibility for the content.",
-   "summary": "Three parameter sets and their complements realise six open rows of the Brouwer–Hobart table. The original 44 matrices give one converse pair on points and frames of the affine plane of order three and two pairs on directions and marked planes in 𝔽₁₆. The full groups have orders 108 and 320, respectively. Version 2.0 answers the question about (63,16,8,4,4) with a graph Λ on seven copies of 𝔽₃². Its full group has order 72 and vertex orbits of lengths 9, 18 and 36. With the converse of Λ there are four pairs of non-isomorphic converse digraphs in all. The class counts are lower bounds. A partition and four uniform coverings give five infinite families and their complements. F1–F3 have orders 63(3u+1), 63(7u+1) and 85(5u+1). F4 and F5 use double coverings of Λ and its converse and have orders 63(7u+1) and 63(9u+1). Neither orientation admits a partition for the lift. The existence of DSRG(85,48,36,27,27) remains open.",
+   "credit": "A. Kovaľ follows Duval’s definition and uses the Brouwer–Hobart table, Š. Gyürki’s lifting theorem (T20) for F1 and F8–F10 and A. Kovaľ’s covering π-join for F2–F7. Claude (Anthropic) assisted with the search code, verification and constructions. GPT-6.3 Astra (OpenAI) carried out a blind audit of the 44 search matrices on 28 December 2026. Its independent code confirmed the identities, classes, converse pairs, groups and spectra. GPT-6.3 Astra also assisted with additional verification, data preparation and drafting. GPT-6.3 Astra, run through Codex, found Σ, Ξ, Φ, Ψ and Ω in a long autonomous search on 28–29 December 2026 and drafted their first descriptions, including the argument of Lemma 2. Claude checked all five graphs with code written separately from the search, found the set systems F6–F10 and drafted version 3. A separate blind audit by GPT-6.3 Astra confirmed the claims about Σ, Ξ and F6–F8. The author directed the work, checked the results and takes responsibility for the content.",
+   "summary": "Eight parameter sets and their complements realise sixteen rows marked “?” in the Brouwer–Hobart table. The note gives nine pairs of non-isomorphic converse digraphs and determines their full automorphism groups. Class counts are lower bounds. Version 3.0 answers the question about (85,48,36,27,27) with Σ on letters, ordered pairs and flags under A₅. Ξ uses ten layers over 𝔽₃². Φ, Ψ and Ω use linear forms on nine or eleven planes. Four partitions and six other uniform coverings give ten infinite families and their complements. The note gives no family for Ω.",
    "other_dois": {
+    "v2.0": "10.5281/zenodo.25721863",
     "v1.0": "10.5281/zenodo.25713772"
    }
   },

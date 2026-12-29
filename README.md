@@ -136,23 +136,26 @@ automorphisms, joint work and the open questions our papers state:
   audit by JetBrains Junie with GPT-6.3 Astra (nine items confirmed, three confirmed with patches). No open row of the
   Brouwer–Hobart table is settled: the graphs found on at most 110 vertices have parameters already realised, all
   others have more than 110 vertices; the odd members n = 17, 23, 29, 35 stay open.
-- **Six open rows of the Brouwer–Hobart table of directed strongly regular graphs**. A. Kovaľ, 28 December 2026,
-  version 2.0 (doi:10.5281/zenodo.25721863, all versions doi:10.5281/zenodo.25713771, CC BY 4.0, page `dsrg6385.html`).
-  DSRG(63,24,18,9,9) and DSRG(85,32,16,12,12) with their complements (63,38,32,22,24) and (85,52,36,31,33)
-  realise four rows marked "?" on 28 December 2026. Version 2.0 answers the question in version 1.0
-  (doi:10.5281/zenodo.25713772) about DSRG(63,16,8,4,4). That row and its complement (63,46,38,33,35)
-  were marked "?" in the copy of 26 December 2026.
-  Points and frames of the affine plane of order three give one pair of non-isomorphic converse digraphs.
-  Five directions and 80 marked planes in the field of sixteen elements give two such pairs. The full groups
-  have orders 108 and 320, respectively. The blind audit covered only the original 44 search matrices.
-  A three-orbit search stopped at the first solution, a graph Λ on seven copies of 𝔽₃². Its full group has
-  order 72 and vertex orbits of lengths 9, 18 and 36. Λ and its converse give a fourth pair of non-isomorphic
-  digraphs. The class counts are lower bounds.
-  Gyürki's lifting theorem (T20) gives F1 and the covering π-join gives F2–F5. The orders are 63(3u+1),
-  63(7u+1), 85(5u+1), 63(7u+1) and 63(9u+1), respectively, for every integer u >= 0. The new graph and its
-  converse admit double coverings for F4 and F5, respectively. Neither admits a partition for the lift.
-  After extracting `data_dsrg6385.zip`, run `python3 -B verify.py` (Python 3.10 or later, standard library).
-  The existence of DSRG(85,48,36,27,27) remains open in the table as read on 28 December 2026.
+- **Directed strongly regular graphs for eight open parameter sets of the Brouwer–Hobart table**. A. Kovaľ,
+  29 December 2026, version 3.0 (doi:10.5281/zenodo.25740788, CC BY 4.0, [result page](dsrg6385.html)).
+  Earlier versions are [2.0](https://doi.org/10.5281/zenodo.25721863) and [1.0](https://doi.org/10.5281/zenodo.25713772).
+  The DOI for all versions is 10.5281/zenodo.25713771.
+  Eight parameter sets and their complements realise sixteen rows marked "?".
+  DSRG(63,24,18,9,9) and DSRG(85,32,16,12,12) with their complements (63,38,32,22,24) and
+  (85,52,36,31,33) account for four rows on 28 December 2026. Version 2.0 added Λ on seven layers
+  and answered the version 1.0 question about (63,16,8,4,4). That row and its complement
+  (63,46,38,33,35) were marked "?" in the copy of 26 December.
+  Version 3.0 answers the question from version 2.0 with Σ, a DSRG(85,48,36,27,27) on letters,
+  ordered pairs and flags under A₅. Ξ, a DSRG(90,41,31,18,19), uses ten layers over 𝔽₃² and has
+  full group AΓL(1,9) × C₂ of order 288. Linear forms on nine or eleven planes give Φ (81,30,20,11,11),
+  Ψ (99,36,22,13,13) and Ω (99,30,18,9,9), each with full group of order two.
+  These five graphs and their [complements](dsrg6385.html#m1-h) realise ten more rows marked "?" on 29 December.
+  In all there are nine pairs of non-isomorphic converse digraphs. Class counts are lower bounds.
+  Gyürki's lifting theorem (T20) gives F1 and F8–F10. The covering π-join gives F2–F7.
+  The note gives no family for Ω. GPT-6.3 Astra carried out a blind audit of the original 44 matrices.
+  A separate blind audit by GPT-6.3 Astra confirmed the claims about Σ, Ξ and F6–F8.
+  After extracting `data_dsrg_v3.zip`, run `python3 -B verify.py` and `python3 -B verify_v3.py`
+  (Python 3.10 or later, standard library).
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
   in the model, and new Cayley graphs srg(768,312,136,120) on the Frobenius group 2^8:3, one with |Aut| = 7680:
@@ -264,7 +267,7 @@ beyond them.
 | `designs49.html` | the note on two symmetric designs of order 49: the correspondence with strongly regular graphs, the 18 + 8 designs with their automorphism groups, polarities and certificate, the four further srg(280,63,14,14), the point-primitive case, the fifteen parameter sets of order 49, credit, related papers, verification with a short program, files, citation |
 | `rbibd45.html` | the note on resolution-preserving automorphisms of a resolvable 2-(45,5,1) design: the theorem, its scope and the conditional statement, the status of RBIBD(45,5,1), the reduction to four cases and the two-stage model, the results per case, the two implementations and the controls, Krčadinac's classification, order 11, what stays open, credit, related papers, verification with the cheap commands of the record, files, citation |
 | `dsrg_t20.html` | the note on infinite families of directed strongly regular graphs from two recent constructions: Gyürki's lifting theorem (T20), the two seeds of rStation.ai papers 161 and 162 and their partitions, the two families, the family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) and the affine coset graphs, isomorphism classes, what is not claimed and what stays open, credit, related papers, verification with the commands of the record, files, citation |
-| `dsrg6385.html` | directed strongly regular graphs on 63 and 85 vertices, six open rows realised with complements, the seven-layer array, four converse pairs, groups and orbits, five infinite families, the remaining question, verification, changes in version 2, files and citation |
+| `dsrg6385.html` | eight DSRG parameter sets and their complements, sixteen open rows realised, nine converse pairs, groups and orbits, Lemma 2, ten infinite families, lifts of Ω, verification, changes in version 3, files and citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
 | `hueckel_t10.html` | the joint note with D. Plummer on equality in the Hückel energy bound at t = 10, the 442-vertex census, the open case t = 16, both authors' checks, credit, files and citation |
@@ -389,7 +392,7 @@ sets of the full archive that are not copied here.
 | No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices | [10.5281/zenodo.25577077](https://doi.org/10.5281/zenodo.25577077) |
 | Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design | [10.5281/zenodo.25642750](https://doi.org/10.5281/zenodo.25642750) |
 | Infinite families of directed strongly regular graphs from two recent constructions | [10.5281/zenodo.25669372](https://doi.org/10.5281/zenodo.25669372) |
-| Directed strongly regular graphs with parameters (63,24,18,9,9), (85,32,16,12,12) and (63,16,8,4,4) (v2.0) | [10.5281/zenodo.25721863](https://doi.org/10.5281/zenodo.25721863) |
+| Directed strongly regular graphs for eight open parameter sets of the Brouwer–Hobart table (v3.0) | [10.5281/zenodo.25740788](https://doi.org/10.5281/zenodo.25740788) |
 | A. Kovaľ and D. Plummer, The Hückel energy bound of Ghorbani, Koolen and Yang is attained for t = 10 | [10.5281/zenodo.25724803](https://doi.org/10.5281/zenodo.25724803) |
 
 Brouwer's table: <https://aeb.win.tue.nl/graphs/srg/>
