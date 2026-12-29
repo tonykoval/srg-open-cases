@@ -25,7 +25,7 @@
   "two-generators": "two independent generators",
   "two-derivations": "derived twice",
   "blind-audit": "blind audit",
-  "blind-audits-dsrg": "blind audits of the 44 matrices and, separately, Σ, Ξ and F6–F8",
+  "blind-audits-dsrg": "three blind audits covering the 44 matrices, Σ and Ξ, Φ, Ψ and Ω, Lemma 2 in version 3 and F6–F10",
   "two-audits": "two audits",
   "independent-audit": "independent audit",
   "blind-referee": "blind referee",
@@ -78,17 +78,17 @@
   },
   {
    "id": "dsrg6385",
-   "title": "Directed strongly regular graphs for eight open parameter sets of the Brouwer–Hobart table",
+   "title": "Directed strongly regular graphs for ten open parameter sets of the Brouwer–Hobart table",
    "type": "construction",
-   "kind": "directed strongly regular graphs · eight parameter sets · sixteen open rows with complements · v3.0",
+   "kind": "directed strongly regular graphs · ten parameter sets · twenty open rows with complements · eleven converse pairs · twelve infinite families · v4.0",
    "authors": [
     "A. Kovaľ"
    ],
    "rows": [],
-   "parameters": "DSRG(63,24,18,9,9), DSRG(85,32,16,12,12), DSRG(63,16,8,4,4), DSRG(85,48,36,27,27), DSRG(90,41,31,18,19), DSRG(81,30,20,11,11), DSRG(99,36,22,13,13), DSRG(99,30,18,9,9) with complements (63,38,32,22,24), (85,52,36,31,33), (63,46,38,33,35), (85,36,24,14,16), (90,48,38,25,26), (81,50,40,30,32), (99,62,48,38,40), (99,68,56,46,48)",
+   "parameters": "DSRG(63,24,18,9,9), DSRG(85,32,16,12,12), DSRG(63,16,8,4,4), DSRG(85,48,36,27,27), DSRG(90,41,31,18,19), DSRG(81,30,20,11,11), DSRG(99,36,22,13,13), DSRG(99,30,18,9,9), DSRG(90,51,45,30,27), DSRG(90,42,36,21,18) with complements (63,38,32,22,24), (85,52,36,31,33), (63,46,38,33,35), (85,36,24,14,16), (90,48,38,25,26), (81,50,40,30,32), (99,62,48,38,40), (99,68,56,46,48), (90,38,32,13,18), (90,47,41,22,27)",
    "date": "2026-12-29",
-   "date_precision": "published (v3.0)",
-   "doi": "10.5281/zenodo.25740788",
+   "date_precision": "published (v4.0)",
+   "doi": "10.5281/zenodo.25748674",
    "concept_doi": "10.5281/zenodo.25713771",
    "method_tag": "dsrg-orbits-and-linear-forms",
    "badges": [
@@ -100,12 +100,13 @@
    "brouwer": {
     "mark": "?",
     "date": "2026-12-29",
-    "note": "The Brouwer–Hobart table marked the first two sets and their complements “?” on 28 December 2026, the third pair in the copy of 26 December and the last five pairs on 29 December."
+    "note": "The Brouwer–Hobart table marked the first two sets and their complements “?” on 28 December 2026, the third pair in the copy of 26 December and the last seven pairs on 29 December."
    },
    "page": "dsrg6385.html",
-   "credit": "A. Kovaľ follows Duval’s definition and uses the Brouwer–Hobart table, Š. Gyürki’s lifting theorem (T20) for F1 and F8–F10 and A. Kovaľ’s covering π-join for F2–F7. Claude (Anthropic) assisted with the search code, verification and constructions. GPT-6.3 Astra (OpenAI) carried out a blind audit of the 44 search matrices on 28 December 2026. Its independent code confirmed the identities, classes, converse pairs, groups and spectra. GPT-6.3 Astra also assisted with additional verification, data preparation and drafting. GPT-6.3 Astra, run through Codex, found Σ, Ξ, Φ, Ψ and Ω in a long autonomous search on 28–29 December 2026 and drafted their first descriptions, including the argument of Lemma 2. Claude checked all five graphs with code written separately from the search, found the set systems F6–F10 and drafted version 3. A separate blind audit by GPT-6.3 Astra confirmed the claims about Σ, Ξ and F6–F8. The author directed the work, checked the results and takes responsibility for the content.",
-   "summary": "Eight parameter sets and their complements realise sixteen rows marked “?” in the Brouwer–Hobart table. The note gives nine pairs of non-isomorphic converse digraphs and determines their full automorphism groups. Class counts are lower bounds. Version 3.0 answers the question about (85,48,36,27,27) with Σ on letters, ordered pairs and flags under A₅. Ξ uses ten layers over 𝔽₃². Φ, Ψ and Ω use linear forms on nine or eleven planes. Four partitions and six other uniform coverings give ten infinite families and their complements. The note gives no family for Ω.",
+   "credit": "A. Kovaľ follows Duval’s definition and uses the Brouwer–Hobart table, Š. Gyürki’s lifting theorem (T20) for F1 and F8–F12 and A. Kovaľ’s covering π-join for F2–F7. Claude (Anthropic) assisted with the search code, verification and constructions. GPT-6.3 Astra (OpenAI) carried out a blind audit of the 44 search matrices on 28 December 2026. Its independent code confirmed the identities, classes, converse pairs, groups and spectra. GPT-6.3 Astra also assisted with additional verification, data preparation and drafting. GPT-6.3 Astra, run through Codex, found Σ, Ξ, Φ, Ψ and Ω in a long autonomous search on 28–29 December 2026 and drafted their first descriptions, including the argument of Lemma 2. Claude checked all five graphs with code written separately from the search, found the set systems F6–F10 and drafted version 3. GPT-6.3 Astra confirmed the claims about Σ, Ξ and F6–F8 in a second blind audit. A third blind audit by GPT-6.3 Astra confirmed the claims about Φ, Ψ, Ω, Lemma 2 in its version 3 form and F9–F10. The same search found Θ and Υ on 29 December 2026. Claude checked both graphs, generalised Lemma 2 and found F11 and F12 for version 4. The author directed the work, checked the results and takes responsibility for the content.",
+   "summary": "Ten parameter sets and their complements realise twenty rows marked “?” in the Brouwer–Hobart table. The note gives eleven pairs of non-isomorphic converse digraphs and determines their full automorphism groups. Class counts are lower bounds. Five graphs use linear forms on nine, ten or eleven planes. Version 4.0 adds Θ and Υ on ten planes with λ − μ = 3 and generalises Lemma 2 to arbitrary λ − μ. Six partitions and six other uniform coverings give twelve infinite families and their complements. The note gives no family for Ω.",
    "other_dois": {
+    "v3.0": "10.5281/zenodo.25740788",
     "v2.0": "10.5281/zenodo.25721863",
     "v1.0": "10.5281/zenodo.25713772"
    }
