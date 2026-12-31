@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Real equiangular tight frames with at most 1300 vectors: the open cases of the Fickus–Mixon tables in December 2026</title>
+<meta name="author" content="Anton Kovaľ">
+<meta name="keywords" content="equiangular tight frame, regular two-graph, strongly regular graph, Fickus–Mixon tables">
+<meta name="description" content="A. Kovaľ, 30 December 2026, version 1.0. Of the 44 real ETF pairs left undecided in the Fickus–Mixon tables of 2016, seven are now realised, one, (127,508), does not exist and 36 are open; five of the eleven undecided cases N = 2M ≤ 300 are realised.">
+<!-- shell:head -->
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pres.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t)}catch(e){}})()</script>
+<script src="assets/site.js" defer></script>
+<!-- /shell:head -->
+</head>
+<body>
+<!-- shell:top -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="var(--hand)" stroke-width="1.5"><path d="M16 3 28.4 12 23.6 26.5H8.4L3.6 12Z"/><path d="M16 3 23.6 26.5 3.6 12H28.4L8.4 26.5Z" stroke="var(--comp)" stroke-width="1.2"/></g><g fill="var(--fg)"><circle cx="16" cy="3" r="2.3"/><circle cx="28.4" cy="12" r="2.3"/><circle cx="23.6" cy="26.5" r="2.3"/><circle cx="8.4" cy="26.5" r="2.3"/><circle cx="3.6" cy="12" r="2.3"/></g></svg><span class="bt"><b>Open SRG Cases</b><small>Anton Kovaľ<span class="bt2"> · Brouwer's table</span></small></span></a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="site-nav" id="site-nav" aria-label="Site">
+<details class="menu mega cur" name="site-menu"><summary>Results</summary><div class="panel"><div class="col"><div class="gh">New graphs</div><a href="srg217.html"><span class="pm">(217, 66, 15, 22)</span></a><a href="srg288_112.html"><span class="pm">(288, 112, 36, 48)</span></a><a href="srg833.html"><span class="pm">(833, 416, 207, 208)</span></a><a href="srg381.html"><span class="pm">(381, 140, 55, 49)</span><small>and S(2,7,127)</small></a><a href="graphs.html">Eighteen further sets<small>160 to 1296 vertices</small></a><a href="srg243_22.html"><span class="pm">(243, 22, 1, 2)</span><small>found again</small></a><a href="dsrg85.html">Directed srg (85, 18, 6, 3, 4)<small>not a row of the table</small></a><a href="cover_pijoin.html">Covering π-join<small>infinite families of directed srg</small></a><a href="dsrg_t20.html">Directed srg by T20 lifts<small>infinite families from graphs on 96 and 70 vertices; no open row settled</small></a><a href="dsrg6385.html">Directed srg · twenty-four parameter sets<small>forty-eight open rows of the Brouwer–Hobart table</small></a></div><div class="col wide"><div class="gh">No graph exists</div><a href="srg69.html"><span class="pm">(69, 20, 7, 5)</span></a><a href="srg99_42.html"><span class="pm">(99, 42, 21, 15)</span></a><a href="srg105.html"><span class="pm">(105, 52, 21, 30)</span></a><a href="srg154.html"><span class="pm">(154, 72, 26, 40)</span></a><a href="srg162.html"><span class="pm">(162, 69, 36, 24)</span></a><a href="srg196.html"><span class="pm">(196, 81, 42, 27)</span></a><a href="srg288.html"><span class="pm">(288, 105, 52, 30)</span></a><a href="srg300.html"><span class="pm">(300, 117, 60, 36)</span></a><a href="srg405.html"><span class="pm">(405, 132, 63, 33)</span></a><a href="srg476.html"><span class="pm">(476, 133, 60, 28)</span></a><a href="bmv.html">70 pairs<small>one lattice condition</small></a></div><div class="col"><div class="gh">Uniqueness and restrictions</div><a href="twographs.html">Two-graphs on 126 and 176 points</a><a href="uniq243_253.html">srg on 243 and 253 vertices</a><a href="aut_orders.html">Prime-order automorphisms</a><a href="cayley_conference.html">Cayley conference graphs</a><a href="cayley_open_rows.html">No Cayley graph on six open rows<small>343, 375, 495 and 875 vertices; the rows stay open</small></a><a href="gq.html">Generalized quadrangles</a><a href="rbibd45.html">Resolvable 2-(45,5,1) designs<small>no automorphism of order 5 preserving a resolution; no row of the table</small></a><div class="gh">Corollaries</div><a href="books_ramsey.html">Book and K<sub>2,n</sub> Ramsey numbers<small>from conference graphs; no row of the table</small></a><a href="designs49.html">Symmetric designs of order 49<small>2-(280,63,14) and 2-(261,65,16); no row of the table</small></a><a href="etf_status.html" aria-current="page">Real equiangular tight frames<small>open cases of the Fickus–Mixon tables; no row of the table</small></a></div><div class="col"><div class="gh">Joint work</div><a href="srg232.html"><span class="pm">(232, 77, 36, 20)</span><small>no graph</small></a><a href="srg225_261.html"><span class="pm">(225, 96, 51, 33)</span><small>and (261, 84, 39, 21): no graph</small></a><a href="srg640_736.html"><span class="pm">(640, 243, 66, 108)</span><small>and three on 690, 726, 736: no graph</small></a><a href="srg189.html"><span class="pm">(189, 60, 27, 15)</span><small>no graph, no pg(8,15,6)</small></a><a href="gq412.html">No GQ(4,12)<small>srg(245,52,3,13) stays open</small></a><a href="srg196_75.html"><span class="pm">(196, 75, 26, 30)</span><small>six graphs</small></a><a href="srg460.html"><span class="pm">(460, 99, 18, 22)</span><small>more than 2³⁵³ graphs</small></a><a href="srg868.html"><span class="pm">(868, 300, 110, 100)</span><small>more than 2²⁰⁶ graphs</small></a><a href="srg1053.html"><span class="pm">(1053, 526, 262, 263)</span><small>at least 4216 graphs</small></a><a href="srg1296_nl13.html"><span class="pm">(1296, 481, 172, 182)</span><small>38 graphs</small></a><a href="srg442.html">442 points<small>census</small></a><a href="drg.html">Distance-regular graphs</a><a href="lm.html">Line-matching graphs<small>theory, 768 and 1024</small></a><a href="hueckel_t10.html">Hückel energy at t = 10<small>442 vertices · with D. Plummer</small></a><a href="conference_units.html">Conference graphs from weighing-matrix units<small>with J. Yip</small></a><a href="steiner22.html">Twenty-four Steiner systems<small>k = 8 and 9, with I. Hetman</small></a><div class="gh">Settled by another author</div><a href="srg85_42.html"><span class="pm">(85, 42, 20, 21)</span><small>confirmed</small></a></div><div class="all"><a href="papers.html">All papers and data →</a><a href="index.html#glance-h">Results at a glance →</a></div></div></details>
+<details class="menu" name="site-menu"><summary>Explore</summary><div class="panel"><a href="map.html">Map of Brouwer's table</a><a href="timeline.html">Timeline</a><a href="open.html">Open leads</a><a href="https://tonykoval.github.io/srg-database/">SRG Library<small>external</small></a></div></details>
+<details class="menu" name="site-menu"><summary>Method</summary><div class="panel"><a href="how.html">How we work</a><a href="method.html">Method</a><a href="verify.html">Verify it yourself</a></div></details>
+<a href="papers.html">Papers</a>
+<a href="about.html">About</a>
+</nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+</div>
+</header>
+<!-- /shell:top -->
+<main id="main">
+<header class="band no-art">
+<!-- shell:art -->
+
+<!-- /shell:art -->
+<div class="band-in">
+<div class="eyebrow">Corollary · equiangular tight frames, no row of the table</div>
+<h1>Real equiangular tight frames with at most 1300 vectors: the open cases of the Fickus–Mixon tables in December 2026</h1>
+</div>
+</header>
+<div class="wrap">
+<section class="intro has-facts" aria-label="Overview">
+<div class="intro-main">
+  <div class="eyebrow">Abstract</div>
+  <p class="lead">The tables of Fickus and Mixon (<a href="https://arxiv.org/abs/1504.00253">arXiv:1504.00253</a>, June 2016) list 79 pairs (M, N), 2M &lt; N ≤ 1300, for which a real equiangular tight frame (ETF) of N vectors in ℝ<sup>M</sup> passes the necessary conditions checked there; 44 were undecided. A real ETF with N ≠ 2M is a regular two-graph on N points, so strongly regular graphs found or excluded since then settle rows of the table. On 30 December 2026 seven of the 44 pairs are realised (A. C. Brady, J. Jasper, D. Plummer), one, (127,508), does not exist (by the author's computer-assisted exclusion of srg(507,240,106,120)), and 36 are open; five of the eleven undecided real cases with N = 2M ≤ 300 are realised. Four of the newly realised pairs are neither positive nor negative in the sense of Fickus and Jasper (Des. Codes Cryptogr., 2019), contrary to the real-case conjecture at the end of the arXiv version of that paper.</p>
+  <div class="chips">
+    <a class="chip ok" href="#m1-h">7 realised · 1 excluded · 36 open</a>
+    <a class="chip" href="#t44-h">the 44 pairs</a>
+    <a class="chip" href="#p508-h">no real ETF(127,508)</a>
+    <a class="chip" href="#conf-h">the case N = 2M</a>
+    <a class="chip" href="#types-h">types of Fickus and Jasper</a>
+    <a class="chip comp" href="#ev-h">checks</a>
+    <a class="chip" href="https://doi.org/10.5281/zenodo.25801319">doi:10.5281/zenodo.25801319</a>
+    <span class="chip">preprint, version 1.0 · CC BY 4.0</span>
+    <span class="chip">AI-assisted · not peer reviewed</span>
+  </div>
+</div>
+<!-- shell:facts -->
+<aside class="facts f-cor" aria-labelledby="facts-h">
+<h2 id="facts-h">Key facts</h2>
+<dl>
+<div><dt>Parameters</dt><dd class="pm">real ETF(M,N) with 2M &lt; N ≤ 1300: the 44 pairs undecided in Table 1 of Fickus and Mixon (2016), and the eleven real cases N = 2M ≤ 300 of their Table 3</dd></div>
+<div><dt>Result</dt><dd>Corollary · status of the real equiangular tight frames of the Fickus–Mixon tables, no row of the table</dd></div>
+<div><dt>Author</dt><dd>A. Kovaľ</dd></div>
+<div><dt>Date</dt><dd>30 December 2026 <span class="muted">· published</span></dd></div>
+<div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25801319">10.5281/zenodo.25801319</a></dd></div>
+<div><dt>Brouwer's table</dt><dd>Not a row of Brouwer’s table: the note reads the table (24 and 30 December 2026) back into the frame tables. Its one nonexistence statement, no real ETF(127,508), follows from the exclusion of srg(507,240,106,120) in version 1.2 of the lattice paper, one of its 70 pairs.</dd></div>
+<div><dt>Checked by</dt><dd><span class="chips"><span class="chip">derived twice</span><span class="chip">blind audit</span><span class="chip">checked against the cited sources</span></span></dd></div>
+</dl>
+<div class="acts"><a href="https://doi.org/10.5281/zenodo.25801319">Paper and data</a><a href="papers.html#etf-h">Cite</a><a href="verify.html">Verify</a></div>
+</aside>
+<!-- /shell:facts -->
+</section>
+
+<section aria-labelledby="m1-h">
+  <div class="eyebrow">In one minute · Introduction</div>
+  <h2 id="m1-h">From frames to strongly regular graphs</h2>
+  <p>The tables of Fickus and Mixon are the standard reference for the existence of equiangular tight frames. Their Table 1 lists the 79 pairs with 2M &lt; N ≤ 1300 that pass the necessary conditions checked there for a real ETF(M, N), with a Notes column naming a construction or a nonexistence result. For 44 pairs that column was empty. The tables seem not to have been updated since version 2 of 16 June 2016.</p>
+  <p>For 1 &lt; M &lt; N − 1 and N ≠ 2M a real ETF(M, N) exists if and only if a strongly regular graph exists with parameters</p>
+  <div class="formula">srg(N − 1, k, (3k − N)/2, k/2),    k = N/2 − 1 + (1 − N/(2M))S,    S = √(M(N − 1)/(N − M)),</div>
+  <p>where S is the inverse coherence (Fickus and Mixon, Theorem 2, there attributed to Waldron). This graph is a descendant of the corresponding regular two-graph on N points. The Naimark complement ETF(N − M, N) corresponds to the complementary two-graph and has the same status.</p>
+  <p>The note translates the results recorded in <a href="https://aeb.win.tue.nl/graphs/srg/srgtab.html">Brouwer's table</a>, read on 24 and again on 30 December 2026, back into the frame table and checks them against the primary sources. It contains <strong>no new construction</strong>. Its one nonexistence statement follows directly from a result already public in the language of graphs.</p>
+  <div class="m1 wide">
+    <div class="txt"><dl>
+      <div><dt>Realised</dt><dd>(37,148), (61,244), (231,484), (266,1008), (309,1030), (365,876) and (561,1156)</dd></div>
+      <div><dt>Excluded</dt><dd>(127,508), from the nonexistence of srg(507,240,106,120)</dd></div>
+      <div><dt>Open</dt><dd>36 pairs; the smallest are (57,190), (41,246), (42,288), (88,320) and (66,352)</dd></div>
+    </dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="t44-h">
+  <div class="eyebrow">Table I · Section 2</div>
+  <h2 id="t44-h">The 44 pairs open in 2016</h2>
+  <p>The pairs (M, N) of Table 1 of Fickus and Mixon with an empty note in June 2016 and their status on 30 December 2026. The graph is the descendant srg(N − 1, k, λ, μ) with k = 2μ; complements have the same status. The type is that of Fickus and Jasper (Definition 1.1) with S &gt; 0: K⁺ and K⁻ mean K-positive and K-negative.</p>
+  <div class="tbl-wrap"><table aria-label="The 44 undecided pairs of Table 1 of Fickus and Mixon and their status on 30 December 2026">
+    <thead><tr><th>M</th><th>N</th><th>S</th><th>Descendant graph</th><th>Type</th><th>Status</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td class="num">37</td><td class="num">148</td><td class="num">7</td><td class="mono">(147,66,25,33)</td><td>neither</td><td><span class="chip ok">exists</span></td><td>A. C. Brady</td></tr>
+      <tr><td class="num">41</td><td class="num">246</td><td class="num">7</td><td class="mono">(245,108,39,54)</td><td>7⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">42</td><td class="num">288</td><td class="num">7</td><td class="mono">(287,126,45,63)</td><td>6⁺, 8⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">45</td><td class="num">540</td><td class="num">7</td><td class="mono">(539,234,81,117)</td><td>14⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">46</td><td class="num">736</td><td class="num">7</td><td class="mono">(735,318,109,159)</td><td>14⁺</td><td>open</td><td></td></tr>
+      <tr><td class="num">57</td><td class="num">190</td><td class="num">9</td><td class="mono">(189,88,37,44)</td><td>3⁺</td><td>open</td><td></td></tr>
+      <tr><td class="num">61</td><td class="num">244</td><td class="num">9</td><td class="mono">(243,112,46,56)</td><td>neither</td><td><span class="chip ok">exists</span></td><td>J. Jasper (Brouwer’s table); D. Plummer</td></tr>
+      <tr><td class="num">66</td><td class="num">352</td><td class="num">9</td><td class="mono">(351,160,64,80)</td><td>6⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">69</td><td class="num">460</td><td class="num">9</td><td class="mono">(459,208,82,104)</td><td>6⁺</td><td>open</td><td></td></tr>
+      <tr><td class="num">71</td><td class="num">568</td><td class="num">9</td><td class="mono">(567,256,100,128)</td><td>9⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">72</td><td class="num">640</td><td class="num">9</td><td class="mono">(639,288,112,144)</td><td>8⁺, 10⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">75</td><td class="num">1000</td><td class="num">9</td><td class="mono">(999,448,172,224)</td><td>12⁺, 15⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">76</td><td class="num">1216</td><td class="num">9</td><td class="mono">(1215,544,208,272)</td><td>18⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">88</td><td class="num">320</td><td class="num">11</td><td class="mono">(319,150,65,75)</td><td>4⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">91</td><td class="num">364</td><td class="num">11</td><td class="mono">(363,170,73,85)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">101</td><td class="num">606</td><td class="num">11</td><td class="mono">(605,280,117,140)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">106</td><td class="num">848</td><td class="num">11</td><td class="mono">(847,390,161,195)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">109</td><td class="num">1090</td><td class="num">11</td><td class="mono">(1089,500,205,250)</td><td>11⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">110</td><td class="num">1200</td><td class="num">11</td><td class="mono">(1199,550,225,275)</td><td>10⁺, 12⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">117</td><td class="num">378</td><td class="num">13</td><td class="mono">(377,180,81,90)</td><td>3⁺</td><td>open</td><td></td></tr>
+      <tr><td class="num">127</td><td class="num">508</td><td class="num">13</td><td class="mono">(507,240,106,120)</td><td>neither</td><td><span class="chip kill">does not exist</span></td><td>A. Kovaľ</td></tr>
+      <tr><td class="num">130</td><td class="num">560</td><td class="num">13</td><td class="mono">(559,264,116,132)</td><td>4⁺</td><td>open</td><td></td></tr>
+      <tr><td class="num">141</td><td class="num">376</td><td class="num">15</td><td class="mono">(375,182,85,91)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">141</td><td class="num">846</td><td class="num">13</td><td class="mono">(845,396,171,198)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">143</td><td class="num">924</td><td class="num">13</td><td class="mono">(923,432,186,216)</td><td>6⁺, 7⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">145</td><td class="num">406</td><td class="num">15</td><td class="mono">(405,196,91,98)</td><td>3⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">148</td><td class="num">1184</td><td class="num">13</td><td class="mono">(1183,552,236,276)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">165</td><td class="num">616</td><td class="num">15</td><td class="mono">(615,294,133,147)</td><td>4⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">169</td><td class="num">676</td><td class="num">15</td><td class="mono">(675,322,145,161)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">177</td><td class="num">826</td><td class="num">15</td><td class="mono">(825,392,175,196)</td><td>5⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">185</td><td class="num">1036</td><td class="num">15</td><td class="mono">(1035,490,217,245)</td><td>6⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">217</td><td class="num">868</td><td class="num">17</td><td class="mono">(867,416,190,208)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">221</td><td class="num">936</td><td class="num">17</td><td class="mono">(935,448,204,224)</td><td>4⁺</td><td>open</td><td></td></tr>
+      <tr><td class="num">231</td><td class="num">484</td><td class="num">21</td><td class="mono">(483,240,118,120)</td><td>2⁺</td><td><span class="chip ok">exists</span></td><td>D. Plummer</td></tr>
+      <tr><td class="num">266</td><td class="num">1008</td><td class="num">19</td><td class="mono">(1007,486,225,243)</td><td>4⁻</td><td><span class="chip ok">exists</span></td><td>D. Plummer</td></tr>
+      <tr><td class="num">271</td><td class="num">1084</td><td class="num">19</td><td class="mono">(1083,522,241,261)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">276</td><td class="num">736</td><td class="num">21</td><td class="mono">(735,360,172,180)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">301</td><td class="num">946</td><td class="num">21</td><td class="mono">(945,460,217,230)</td><td>3⁺</td><td>open</td><td></td></tr>
+      <tr><td class="num">309</td><td class="num">1030</td><td class="num">21</td><td class="mono">(1029,500,235,250)</td><td>neither</td><td><span class="chip ok">exists</span></td><td>D. Plummer</td></tr>
+      <tr><td class="num">345</td><td class="num">990</td><td class="num">23</td><td class="mono">(989,484,231,242)</td><td>3⁻</td><td>open</td><td></td></tr>
+      <tr><td class="num">365</td><td class="num">876</td><td class="num">25</td><td class="mono">(875,432,210,216)</td><td>neither</td><td><span class="chip ok">exists</span></td><td>D. Plummer</td></tr>
+      <tr><td class="num">456</td><td class="num">1216</td><td class="num">27</td><td class="mono">(1215,598,289,299)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">493</td><td class="num">1190</td><td class="num">29</td><td class="mono">(1189,588,287,294)</td><td>neither</td><td>open</td><td></td></tr>
+      <tr><td class="num">561</td><td class="num">1156</td><td class="num">33</td><td class="mono">(1155,576,286,288)</td><td>2⁺</td><td><span class="chip ok">exists</span></td><td>D. Plummer</td></tr>
+    </tbody>
+  </table></div>
+  <p>For (46,736), Brouwer's nonexistence mark on srg(736,315,106,156) (<a href="srg640_736.html">D. Plummer and the author</a>) excludes only one possible regular graph in the switching class, not the two-graph: the descendant and the other possible regular member srg(736,371,162,212) are open. A real ETF(165,616) would follow from a T<sub>7</sub>-GDD(5<sup>15</sup>), a decomposition of the edges of K<sub>15×5</sub> into 25 copies of the triangular graph T(7), with a Hadamard matrix of order 8 (Zhang and Cao, Construction 2.1 and Section 4; Plummer, Proposition 7.3). Zhang and Cao name it the first open case of their construction for odd k &gt; 3.</p>
+  <h3>Sources of the realised pairs</h3>
+  <ul>
+    <li><strong>(37,148)</strong>: A. C. Brady (arXiv, June 2024), srg(147,66,25,33), the Cayley graph of a partial difference set found by local search; the paper does not mention frames.</li>
+    <li><strong>(61,244)</strong>: Brouwer's table credits srg(244,126,60,70), a regular graph in the switching class, to J. Jasper (email of 16 October 2026; no public data known to the author). D. Plummer (14 December 2026) constructed srg(243,112,46,56) and the first srg(244,108,42,52), with data, and records the credit to Jasper. The note has not compared the two two-graphs.</li>
+    <li><strong>(231,484)</strong> and <strong>(561,1156)</strong>: D. Plummer, symmetric Hadamard matrices with constant diagonal. Brouwer's pages still showed “?” for srg(483,240,118,120) and srg(1155,576,286,288).</li>
+    <li><strong>(266,1008)</strong> and <strong>(365,876)</strong>: D. Plummer, whose texts state these real ETFs.</li>
+    <li><strong>(309,1030)</strong>: D. Plummer, public repository (November 2026).</li>
+  </ul>
+  <p>The author's research programme has checked the public graphs of Brady and Plummer with its own verifier; the note holds no data for the graph credited to Jasper.</p>
+</section>
+
+<section aria-labelledby="p508-h">
+  <div class="eyebrow">Corollary 1 · Section 3</div>
+  <h2 id="p508-h">The pair (127,508)</h2>
+  <p><strong>There is no real ETF(127,508) and no real ETF(381,508).</strong> Equivalently, there is no regular two-graph on 508 points with Seidel eigenvalues 39 and −13, and no set of 508 equiangular lines in ℝ<sup>127</sup> with angle arccos(1/13).</p>
+  <p>Here S = √(127 · 507/381) = 13 and k = 253 − 13 = 240, so a real ETF(127,508) exists if and only if srg(507,240,106,120) exists, and this graph does not exist (<a href="bmv.html">the lattice condition</a>). (381,508) is the Naimark complement. For unit vectors the Gram matrix G of an ETF(127,508) has eigenvalues 4 and 0 with multiplicities 127 and 381, so the Seidel matrix Q = 13(G − I) has eigenvalues 39 and −13. Conversely, for a Seidel matrix with these two eigenvalues the trace forces the same multiplicities, and I + Q/13 is such a Gram matrix. Finally, 508 is the relative bound for this angle (Lemmens and Seidel), and equality in it forces the frame operator to be a multiple of the identity.</p>
+  <p>The nonexistence of srg(507,240,106,120) is <strong>computer-assisted</strong>: version 1.2 of the lattice paper lists it and srg(508,234,100,114), the parameters of a possible regular graph in such a switching class, among the 42 complementary pairs whose exclusion rests on exhaustive finite computations by at least two independent programs (grade C2 of its Table 1), an exact enumeration of finite quadratic modules with no certificate beyond rerunning it. The corollary has the same status. Within Table 1 of Fickus and Mixon it is the fourth pair known not to exist; the others are (19,76) and (20,96) (J. Azarija and T. Marc) and (47,1128) (A. A. Makhnev; another proof by E. Bannai, A. Munemasa and B. Venkov).</p>
+</section>
+
+<section aria-labelledby="conf-h">
+  <div class="eyebrow">Table II · Section 4</div>
+  <h2 id="conf-h">The case N = 2M</h2>
+  <p>For M &gt; 1 a real ETF(M, 2M) exists if and only if a symmetric conference matrix of order 2M exists, or a conference graph srg(2M − 1, M − 1, (M − 3)/2, (M − 1)/2). Of the eleven real cases left undecided in Table 3 of Fickus and Mixon (N = 2M ≤ 300), five now exist: N = 66 (O. Gritsenko), N = 86 (H. Verma, whose abstract states the ETF(43,86); see <a href="srg85_42.html">our confirmation</a>), and N = 118, 154 and 186, from communications to Brouwer of October 2026 that the note cites as recorded in his table and whose graphs it has not seen.</p>
+  <p><strong>Open:</strong> N = 146, 206, 222, 246, 262 and 266.</p>
+</section>
+
+<section aria-labelledby="types-h">
+  <div class="eyebrow">Table III · Section 5</div>
+  <h2 id="types-h">A remark on the types of Fickus and Jasper</h2>
+  <p>Fickus and Jasper say that (D, N), 1 &lt; D &lt; N, is of type (K, L, S) if D = (S/K)[S(K − 1) + L] and N = (S + L)[S(K − 1) + L] with integers K, S and L ∈ {1, −1}; (D, N) is K-positive or K-negative when L = 1 or L = −1. By their Theorem 3.1, S is then the inverse coherence and K = NS/(D(S + L)). Version 1 of their arXiv paper (March 2018), the only open text the note found, ends with</p>
+  <div class="formula">Conjecture 5.2: If N &gt; 2D &gt; 2 and a real ETF(D, N) exists, then (D, N) is positive or negative.</div>
+  <p>The real ETFs <strong>(37,148), (61,244), (309,1030) and (365,876)</strong> have N &gt; 2D &gt; 2 and are neither positive nor negative, so the conjecture as quoted does not hold. The earliest, Brady's graph, has been public since June 2024. The note checked only N ≤ 1300 and does not claim the first counterexamples. It cannot confirm that the journal version states the conjecture in the same words or under the same number, and the observation may well be known to the authors: Brouwer's table credits the 244-point graph to J. Jasper.</p>
+  <div class="tbl-wrap"><table aria-label="The eight settled pairs of Table I and their types">
+    <thead><tr><th>(D, N)</th><th>S</th><th>K for L = 1</th><th>K for L = −1</th><th>Type</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">(37,148)</td><td class="num">7</td><td class="num">7/2</td><td class="num">14/3</td><td>neither</td><td>exists</td></tr>
+      <tr><td class="mono">(61,244)</td><td class="num">9</td><td class="num">18/5</td><td class="num">9/2</td><td>neither</td><td>exists</td></tr>
+      <tr><td class="mono">(309,1030)</td><td class="num">21</td><td class="num">35/11</td><td class="num">7/2</td><td>neither</td><td>exists</td></tr>
+      <tr><td class="mono">(365,876)</td><td class="num">25</td><td class="num">30/13</td><td class="num">5/2</td><td>neither</td><td>exists</td></tr>
+      <tr><td class="mono">(266,1008)</td><td class="num">19</td><td class="num">18/5</td><td class="num">4</td><td>4⁻</td><td>exists</td></tr>
+      <tr><td class="mono">(231,484)</td><td class="num">21</td><td class="num">2</td><td class="num">11/5</td><td>2⁺</td><td>exists</td></tr>
+      <tr><td class="mono">(561,1156)</td><td class="num">33</td><td class="num">2</td><td class="num">17/8</td><td>2⁺</td><td>exists</td></tr>
+      <tr><td class="mono">(127,508)</td><td class="num">13</td><td class="num">26/7</td><td class="num">13/3</td><td>neither</td><td>does not exist</td></tr>
+    </tbody>
+  </table></div>
+  <p>The excluded pair (127,508) has no type either, consistent with the conjecture; after the four examples, however, having no type no longer indicates nonexistence. Of the 36 open pairs, 24 are positive or negative and 12 are of neither type: (91,364), (101,606), (106,848), (141,376), (141,846), (148,1184), (169,676), (217,868), (271,1084), (276,736), (456,1216) and (493,1190).</p>
+</section>
+
+<section aria-labelledby="cr-h">
+  <div class="eyebrow">Credit</div>
+  <h2 id="cr-h">Constructions, exclusions and the translation</h2>
+  <p>The constructions quoted are due to the authors named in the note's Credits: A. C. Brady, J. Jasper and D. Plummer for the pairs of Table I, O. Gritsenko, H. Verma and the authors of the communications to Brouwer for N = 2M. The earlier nonexistence results are due to J. Azarija and T. Marc, A. A. Makhnev, and E. Bannai, A. Munemasa and B. Venkov. The author contributed the translation, the checks, the result of the lattice paper and, with D. Plummer, that of the joint paper on 640–736 vertices. Most status information comes from Brouwer's table.</p>
+</section>
+
+<section aria-labelledby="ev-h">
+  <div class="eyebrow">Verification</div>
+  <h2 id="ev-h">How the status was checked</h2>
+  <ul>
+    <li><strong>Two derivations.</strong> One Claude session mapped Table 1 of Fickus and Mixon to Brouwer's table, computed the types and wrote the checking scripts. A separate Claude session re-derived the status of the rows with its own downloads and code and corrected several attributions.</li>
+    <li><strong>Blind audit.</strong> GPT-6.3 Astra, a different model family, audited the draft blind against Brouwer's table and the sources; a further Claude session checked its findings against the sources before the corrections were applied.</li>
+    <li><strong>Graphs.</strong> The public graphs of Brady and Plummer were checked earlier in the author's research programme with its own verifier. The note holds no data for the graph credited to Jasper and has not seen the graphs for N = 118, 154 and 186.</li>
+  </ul>
+  <h3>Use of AI</h3>
+  <p class="muted">This note was prepared with substantial assistance from AI systems. Sessions of Claude Opus (Anthropic) collected and read the sources, mapped Table 1 of Fickus and Mixon to Brouwer's table, computed the types, ran the citation searches, wrote the checking scripts and drafted the text; a separate Claude session re-derived the status of the rows with its own downloads and code and corrected several attributions. GPT-6.3 Astra (OpenAI, run through JetBrains Junie; a different model family) audited the draft blind against Brouwer's table and the sources; a further Claude session checked its findings against the sources before the corrections were applied. The earlier checks of the realised graphs were made in the author's research programme with programs written by AI systems. The AI systems are not authors; the author directed the work, checked the results and is responsible for all content.</p>
+</section>
+
+<section aria-labelledby="rel-h">
+  <div class="eyebrow">Literature</div>
+  <h2 id="rel-h">Related papers</h2>
+  <ul>
+    <li>M. Fickus and D. G. Mixon, Tables of the existence of equiangular tight frames, <a href="https://arxiv.org/abs/1504.00253">arXiv:1504.00253</a> (version 2, 16 June 2016).</li>
+    <li>M. Fickus and J. Jasper, Equiangular tight frames from group divisible designs, <em>Des. Codes Cryptogr.</em> 87 (2019), 1673–1697, <a href="https://doi.org/10.1007/s10623-018-0569-z">doi:10.1007/s10623-018-0569-z</a>; <a href="https://arxiv.org/abs/1803.07468">arXiv:1803.07468</a> (version 1, March 2018).</li>
+    <li>S. Waldron, On the construction of equiangular frames from graphs, <em>Linear Algebra Appl.</em> 431 (2009), 2228–2242, <a href="https://doi.org/10.1016/j.laa.2009.07.016">doi:10.1016/j.laa.2009.07.016</a>.</li>
+    <li>P. W. H. Lemmens and J. J. Seidel, Equiangular lines, <em>J. Algebra</em> 24 (1973), 494–512, <a href="https://doi.org/10.1016/0021-8693(73)90123-3">doi:10.1016/0021-8693(73)90123-3</a>.</li>
+    <li>A. C. Brady, New strongly regular graphs found via local search for partial difference sets, <em>Electron. J. Combin.</em> 32 (2025), P1.24, <a href="https://doi.org/10.37236/13296">doi:10.37236/13296</a>.</li>
+    <li>A. Kovaľ, <a href="bmv.html">The Bannai–Munemasa–Venkov lattice method for strongly regular graphs</a>, version 1.2, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.24449397">doi:10.5281/zenodo.24449397</a>.</li>
+    <li>D. Plummer and A. Kovaľ, <a href="srg640_736.html">Four strongly regular graphs excluded by theta series of even unimodular lattices</a>, Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.25258056">doi:10.5281/zenodo.25258056</a>.</li>
+    <li>D. Plummer, A strongly regular graph with parameters (244,108,42,52), Zenodo, 2026, <a href="https://doi.org/10.5281/zenodo.25176318">doi:10.5281/zenodo.25176318</a>; Strongly regular graphs on 1007 and 1008 vertices from a regular two-graph, <a href="https://doi.org/10.5281/zenodo.25230022">doi:10.5281/zenodo.25230022</a>; A negative regular symmetric Hadamard matrix of order 196 and an equiangular tight frame of 876 vectors, <a href="https://doi.org/10.5281/zenodo.25167340">doi:10.5281/zenodo.25167340</a>; Graphical Hadamard matrices of orders 484 and 1156 with sign eigenvectors of both signs, <a href="https://doi.org/10.5281/zenodo.25493726">doi:10.5281/zenodo.25493726</a>; Strongly regular graphs on 1029 and 1030 vertices, <a href="https://github.com/dylan-plummer/srg1029">github.com/dylan-plummer/srg1029</a>.</li>
+    <li>Y. Zhang and H. Cao, Complex equiangular tight frames from group divisible T<sub>k</sub>-designs, <a href="https://arxiv.org/abs/2612.40311">arXiv:2612.40311</a> (December 2026).</li>
+    <li>A. E. Brouwer, <a href="https://aeb.win.tue.nl/graphs/srg/srgtab.html">Parameters of strongly regular graphs</a>, read 24 and 30 December 2026.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="files-h">
+  <div class="eyebrow">Data</div>
+  <h2 id="files-h">Files of the record</h2>
+  <p>Zenodo · <a href="https://doi.org/10.5281/zenodo.25801319">doi:10.5281/zenodo.25801319</a> · <a href="https://zenodo.org/records/25801319">zenodo.org/records/25801319</a></p>
+  <div class="tbl-wrap"><table class="files">
+    <thead><tr><th>File</th><th>Content</th><th>Bytes</th><th>MD5</th></tr></thead>
+    <tbody>
+      <tr><td class="mono"><a href="https://zenodo.org/records/25801319/files/etf_status.pdf">etf_status.pdf</a></td><td>Preprint, version 1.0</td><td class="num">347,781</td><td class="mono">537b4f76f0b3b55aba652c73d6f46e33</td></tr>
+      <tr><td class="mono"><a href="https://zenodo.org/records/25801319/files/etf_status.tex">etf_status.tex</a></td><td>LaTeX source</td><td class="num">26,273</td><td class="mono">4d5d363eec1ca85d4c49202205b6937c</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="cite-h">
+  <div class="eyebrow">Record</div>
+  <h2 id="cite-h">Citation</h2>
+  <p>A. Kovaľ, <em>Real equiangular tight frames with at most 1300 vectors: the open cases of the Fickus–Mixon tables in December 2026</em>, preprint, version 1.0, Zenodo, 30 December 2026, CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.25801319">doi:10.5281/zenodo.25801319</a>.</p>
+  <div class="formula">@misc{koval2026etf,
+  author    = {Kova{\v{l}}, Anton},
+  title     = {Real equiangular tight frames with at most 1300 vectors: the open cases of the {Fickus--Mixon} tables in {December} 2026},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25801319},
+  url       = {https://doi.org/10.5281/zenodo.25801319}
+}</div>
+</section>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="page-foot">
+  <div>A. Kovaľ · AI Lead, VÚB banka, Bratislava, Slovakia</div>
+  <div><a href="https://doi.org/10.5281/zenodo.25801319">doi:10.5281/zenodo.25801319</a> · <a href="https://aeb.win.tue.nl/graphs/srg/srgtab.html">Brouwer's table</a> · CC BY 4.0</div>
+</div>
+<!-- shell:foot -->
+<div class="foot-grid">
+<div class="who"><b>Open SRG Cases</b><span>Last updated 31 December 2026</span><span>ORCID <a href="https://orcid.org/0009-0009-3182-6626">0009-0009-3182-6626</a> · <a href="https://zenodo.org/search?q=creators.name%3A%22Kova%C4%BE%2C%20Anton%22&amp;l=list&amp;p=1&amp;s=25&amp;sort=newest">Zenodo</a> · <a href="https://github.com/tonykoval/srg-open-cases">GitHub</a></span></div>
+<div><div class="fh">Results</div><ul><li><a href="papers.html">All papers and data</a></li><li><a href="graphs.html">New graphs</a></li><li><a href="bmv.html">70 pairs, one condition</a></li><li><a href="open.html">Open leads</a></li></ul></div>
+<div><div class="fh">Explore</div><ul><li><a href="map.html">Map of Brouwer's table</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="https://tonykoval.github.io/srg-database/">SRG Library</a></li><li><a href="https://aeb.win.tue.nl/graphs/srg/">Brouwer's table</a></li></ul></div>
+<div><div class="fh">Method</div><ul><li><a href="how.html">How we work</a></li><li><a href="method.html">Method</a></li><li><a href="verify.html">Verify it yourself</a></li><li><a href="about.html">About</a></li></ul></div>
+</div>
+<div class="foot-note"><p>All results are preprints, not yet peer-reviewed; the papers are the authoritative versions. The work was done with substantial assistance from AI systems, coordinated and checked by the author, who is responsible for all content (<a href="about.html">About</a>). Text CC BY 4.0.</p></div>
+<!-- /shell:foot -->
+</div>
+</footer>
+</body>
+</html>
