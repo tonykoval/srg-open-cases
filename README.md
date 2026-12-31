@@ -147,16 +147,17 @@ automorphisms, joint work and the open questions our papers state:
   audit by JetBrains Junie with GPT-6.3 Astra (nine items confirmed, three confirmed with patches). No open row of the
   Brouwer–Hobart table is settled: the graphs found on at most 110 vertices have parameters already realised, all
   others have more than 110 vertices; the odd members n = 17, 23, 29, 35 stay open.
-- **Directed strongly regular graphs for twenty-four open parameter sets of the Brouwer–Hobart table**. A. Kovaľ,
-  31 December 2026, version 8.0 (doi:10.5281/zenodo.25824042, CC BY 4.0, [result page](dsrg6385.html)).
-  Earlier versions are [7.0](https://doi.org/10.5281/zenodo.25790343),
+- **Directed strongly regular graphs for twenty-five open parameter sets of the Brouwer–Hobart table**. A. Kovaľ,
+  31 December 2026, version 9.0 (doi:10.5281/zenodo.25827618, CC BY 4.0, [result page](dsrg6385.html)).
+  Earlier versions are [8.0](https://doi.org/10.5281/zenodo.25824042),
+  [7.0](https://doi.org/10.5281/zenodo.25790343),
   [6.0](https://doi.org/10.5281/zenodo.25771099),
   [5.0](https://doi.org/10.5281/zenodo.25762912),
   [4.0](https://doi.org/10.5281/zenodo.25748674),
   [3.0](https://doi.org/10.5281/zenodo.25740788),
   [2.0](https://doi.org/10.5281/zenodo.25721863) and [1.0](https://doi.org/10.5281/zenodo.25713772).
   The DOI for all versions is 10.5281/zenodo.25713771.
-  Twenty-four parameter sets and their complements realise forty-eight rows marked "?".
+  Twenty-five parameter sets and their complements realise fifty rows marked "?".
   DSRG(63,24,18,9,9) and DSRG(85,32,16,12,12) with their complements (63,38,32,22,24) and
   (85,52,36,31,33) account for four rows on 28 December 2026. Version 2.0 added Λ on seven layers
   and answered the version 1.0 question about (63,16,8,4,4). That row and its complement
@@ -197,7 +198,13 @@ automorphisms, joint work and the open questions our papers state:
   rows of a block by an automorphism of its source layer gives another DSRG; samples gave several hundred pairwise
   non-isomorphic graphs. The row and its complement (102,64,46,39,42) were marked "?" on 31 December, in the table's
   version of 30 December.
-  In all there are twenty-nine pairs of non-isomorphic converse digraphs. Class counts are lower bounds.
+  Version 9.0 adds R₉₀, a DSRG(90,16,5,2,3) from [five copies of Duval's graph](dsrg6385.html#duval-h):
+  copies of Duval's DSRG(18,4,3,0,1) are glued by blocks that are sums of three rectangles. The full group has
+  order 5 and R₉₀ is not isomorphic to its converse; the spectrum is 16^1, 1^54, (−2)^35. Theorem 19, proved by hand,
+  gives a DSRG(18(2μ−1), 6μ−2, μ+2, μ−1, μ) for every μ ≥ 1, and balance of the block types is necessary and
+  sufficient; this is the family F22. Forty random balanced choices gave forty pairwise non-isomorphic graphs with
+  trivial group. The row and its complement (90,73,62,59,60) were marked "?" on 31 December.
+  In all there are thirty pairs of non-isomorphic converse digraphs. Class counts are lower bounds.
   Gyürki's lifting theorem (T20) gives F1, F8–F14 and F18–F21. The covering π-join gives F2–F7 and F15–F17.
   The note gives no family for Ω. GPT-6.3 Astra carried out a blind audit of the original 44 matrices.
   A separate blind audit by GPT-6.3 Astra confirmed the claims about Σ, Ξ and F6–F8.
@@ -208,10 +215,11 @@ automorphisms, joint work and the open questions our papers state:
   The audit of Section 11 corrected a count of set systems and that of Section 12 a typesetting error.
   A separate blind audit by GPT-6.3 Astra confirmed the claims of Section 13 and F21.
   Another Claude agent audited the graphs of Section 14, their groups and Corollary 16 blind, from the matrices alone.
-  After extracting `data_dsrg_v8.zip`, run `python3 -B verify.py`, `python3 -B verify_v3.py`,
+  Two further Claude agents audited R₉₀ blind from its matrices alone and proved Theorem 19 independently.
+  After extracting `data_dsrg_v9.zip`, run `python3 -B verify.py`, `python3 -B verify_v3.py`,
   `python3 -B verify_v5.py`, `python3 -B verify_v5b.py`, `python3 -B verify_v5c.py`,
-  `python3 -B verify_v6.py`, `python3 -B verify_v6b.py`, `python3 -B verify_v6c.py`, `python3 -B verify_v7.py`
-  and `python3 -B verify_v8.py`
+  `python3 -B verify_v6.py`, `python3 -B verify_v6b.py`, `python3 -B verify_v6c.py`, `python3 -B verify_v7.py`,
+  `python3 -B verify_v8.py` and `python3 -B verify_v9.py`
   (Python 3.10 or later, standard library). The second program covers versions 3 and 4.
 - **Related joint paper, no row decided**: line-matching strongly regular graphs over GF(Q)^2 (the template of
   D. Plummer's srg(768,312,136,120)): a uniformity theorem and the complete list of their parameter sets, obstructions
@@ -339,7 +347,7 @@ beyond them.
 | `designs49.html` | the note on two symmetric designs of order 49: the correspondence with strongly regular graphs, the 18 + 8 designs with their automorphism groups, polarities and certificate, the four further srg(280,63,14,14), the point-primitive case, the fifteen parameter sets of order 49, credit, related papers, verification with a short program, files, citation |
 | `rbibd45.html` | the note on resolution-preserving automorphisms of a resolvable 2-(45,5,1) design: the theorem, its scope and the conditional statement, the status of RBIBD(45,5,1), the reduction to four cases and the two-stage model, the results per case, the two implementations and the controls, Krčadinac's classification, order 11, what stays open, credit, related papers, verification with the cheap commands of the record, files, citation |
 | `dsrg_t20.html` | the note on infinite families of directed strongly regular graphs from two recent constructions: Gyürki's lifting theorem (T20), the two seeds of rStation.ai papers 161 and 162 and their partitions, the two families, the family (3n, n−2, (n+13)/3, (n−2)/3, (n−5)/3) and the affine coset graphs, isomorphism classes, what is not claimed and what stays open, credit, related papers, verification with the commands of the record, files, citation |
-| `dsrg6385.html` | twenty-four DSRG parameter sets and their complements, forty-eight open rows realised, twenty-nine converse pairs, groups and orbits, twenty-one lifting families and two direct families, lifts of Ω, verification, changes in version 8, files and citation |
+| `dsrg6385.html` | twenty-five DSRG parameter sets and their complements, fifty open rows realised, thirty converse pairs, groups and orbits, twenty-one lifting families, the family F22 and two direct families, lifts of Ω, verification, changes in version 9, files and citation |
 | `etf_status.html` | the note on the open real cases of the Fickus–Mixon tables of equiangular tight frames: the translation to strongly regular graphs, the 44 undecided pairs and their status, no real ETF(127,508), the case N = 2M, the types of Fickus and Jasper, credit, checks, files, citation |
 | `conference_units.html` | the joint paper with J. Yip on conference graphs from signed weighing-matrix units: results, credit, files, BibTeX |
 | `lm.html` | the joint paper with D. Plummer on line-matching strongly regular graphs over GF(Q)^2: results, the rows of the series up to 1300, attribution, files, BibTeX |
@@ -467,7 +475,7 @@ sets of the full archive that are not copied here.
 | No Cayley strongly regular graphs for six open parameter sets on 343, 375, 495 and 875 vertices | [10.5281/zenodo.25577077](https://doi.org/10.5281/zenodo.25577077) |
 | Resolution-preserving automorphisms of a resolvable 2-(45,5,1) design | [10.5281/zenodo.25642750](https://doi.org/10.5281/zenodo.25642750) |
 | Infinite families of directed strongly regular graphs from two recent constructions | [10.5281/zenodo.25669372](https://doi.org/10.5281/zenodo.25669372) |
-| Directed strongly regular graphs for twenty-four open parameter sets of the Brouwer–Hobart table (v8.0) | [10.5281/zenodo.25824042](https://doi.org/10.5281/zenodo.25824042) |
+| Directed strongly regular graphs for twenty-five open parameter sets of the Brouwer–Hobart table (v9.0) | [10.5281/zenodo.25827618](https://doi.org/10.5281/zenodo.25827618) |
 | Real equiangular tight frames with at most 1300 vectors: the open cases of the Fickus–Mixon tables in December 2026 | [10.5281/zenodo.25801319](https://doi.org/10.5281/zenodo.25801319) |
 | A. Kovaľ and D. Plummer, The Hückel energy bound of Ghorbani, Koolen and Yang is attained for t = 10 | [10.5281/zenodo.25724803](https://doi.org/10.5281/zenodo.25724803) |
 
